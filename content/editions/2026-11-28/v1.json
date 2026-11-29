@@ -1,0 +1,586 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-28",
+  "cutoff": "2026-11-28T22:59:59Z",
+  "recordedAt": "2026-11-29T07:56:50.115Z",
+  "kind": "daily",
+  "timezone": "Europe/Paris",
+  "selectionSummary": "Selected distinct developments for cross-border consequences, human or economic significance, breadth of independent reporting and enduring institutional relevance: humanitarian protection in Gaza, energy security in Taiwan and disputed offshore resources in the South Atlantic.",
+  "snapshot": {
+    "summary": "Three developments concern contested authority over humanitarian protection, energy policy and offshore resources. In each, a statement, vote or provisional ruling establishes less than the ultimate outcome.",
+    "connections": [
+      "Humanitarian and territorial disputes raise questions of legal authority and accountability.",
+      "Taiwan's energy choice and South Atlantic oil development have consequences for investment and energy security."
+    ],
+    "uncertainties": [
+      "Independent evidence concerning the Gaza victims' status, Taiwan's implementation of the referendum and resolution of the underlying maritime dispute remained outstanding."
+    ]
+  },
+  "stories": [
+    {
+      "id": "gaza-msf-staff-strike-nov28",
+      "eventId": "me-gaza-msf-clinic-strike-2026",
+      "title": "Doctors Without Borders condemns fatal Gaza strike; Israeli military alleges Hamas affiliation",
+      "summary": "Doctors Without Borders (MSF) reported that two of its staff guards were killed in an Israeli strike and condemned the incident. Israel's military acknowledged the strike but alleged that the two were Hamas members; MSF described them as unarmed. Independent evidence establishing their alleged affiliation was not provided in the selected reports.",
+      "whyItMatters": "Protection of medical and humanitarian personnel affects the ability to provide essential care in Gaza and the application of international humanitarian law.",
+      "region": "Middle East / Gaza",
+      "tags": [
+        "Gaza",
+        "Israel",
+        "MSF",
+        "humanitarian aid",
+        "civilian protection"
+      ],
+      "selectionRationale": "International humanitarian access and accountability, with competing claims from the military and an international medical organization.",
+      "evidenceNote": "The reports corroborate the occurrence of the strike and the competing statements; they do not independently establish the victims' alleged affiliation or the legality of the strike.",
+      "articles": [
+        {
+          "id": "g28-r",
+          "role": "reference",
+          "headline": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic",
+          "url": "https://www.reuters.com/world/middle-east/israeli-strike-killed-two-staff-outside-gaza-clinic-msf-says-2026-11-28/",
+          "publishedAt": "2026-11-28T08:04:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original news dispatch by Emma Farge and Nidal Al-Mughrabi",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters Corporation",
+            "ownershipGroup": "thomson-reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Reference: incident and conflicting accounts",
+            "rationale": "Reports MSF's account, the military's allegation and independently observed damage without establishing the alleged affiliation."
+          },
+          "summary": "MSF condemned the killing of two guards; the military asserted that they were Hamas members.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-11-29T07:56:50.115Z",
+            "method": "research-tool",
+            "note": "Full dispatch readable; original publication 08:04 UTC November 28."
+          },
+          "provenance": {
+            "retrievedAt": "2026-11-29T07:56:50.115Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research session; session verification recorded at 2026-11-29T07:56:50.115Z. Current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "g28-a",
+          "role": "contrast_a",
+          "headline": "IDF says Gaza strike killed two terror operatives working for Doctors Without Borders",
+          "url": "https://www.timesofisrael.com/idf-says-gaza-strike-killed-two-terror-operatives-working-for-doctors-without-borders/",
+          "publishedAt": "2026-11-28",
+          "publishedPrecision": "date",
+          "genre": "Original news report by Emanuel Fabian",
+          "outlet": {
+            "name": "The Times of Israel",
+            "domain": "timesofisrael.com",
+            "country": "Israel",
+            "ownership": "The Times of Israel (private publisher)",
+            "ownershipGroup": "times-of-israel",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Israeli military's targeting justification",
+            "rationale": "Foregrounds the military's allegation of Hamas affiliation and threat; the headline attributes the assertion to the military."
+          },
+          "summary": "The military claims the two staff members were affiliated with Hamas and describes them as legitimate targets.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-11-29T07:56:50.115Z",
+            "method": "research-tool",
+            "note": "Readable; November 28 10:52 am displayed, timezone not explicitly verified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-11-29T07:56:50.115Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research session; session verification recorded at 2026-11-29T07:56:50.115Z. Current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "g28-b",
+          "role": "contrast_b",
+          "headline": "Israeli ‘direct hit ‘on Doctors Without Borders Gaza clinic kills 2 staff",
+          "url": "https://www.aljazeera.com/news/2026/11/28/israeli-strike-on-doctors-without-borders-clinic-in-gaza-kills-two-staff",
+          "publishedAt": "2026-11-28",
+          "publishedPrecision": "date",
+          "genre": "Original newsroom report",
+          "outlet": {
+            "name": "Al Jazeera",
+            "domain": "aljazeera.com",
+            "country": "Qatar",
+            "ownership": "Al Jazeera Media Network",
+            "ownershipGroup": "al-jazeera-media-network",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Humanitarian organization's objection",
+            "rationale": "Foregrounds MSF's condemnation and accounts disputing the military's justification."
+          },
+          "summary": "MSF describes the guards as unarmed, rejects the justification and calls for accountability; mourners dispute the allegation.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-11-29T07:56:50.115Z",
+            "method": "research-tool",
+            "note": "Full article readable; November 28 original date, exact original clock and zone not verified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-11-29T07:56:50.115Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research session; session verification recorded at 2026-11-29T07:56:50.115Z. Current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "MSF reported that two of its staff guards were killed in an Israeli strike.",
+          "sourceIds": [
+            "g28-r",
+            "g28-a",
+            "g28-b"
+          ]
+        },
+        {
+          "text": "The Israeli military acknowledged the strike and alleged the two were affiliated with Hamas; that allegation is not independent proof.",
+          "sourceIds": [
+            "g28-r",
+            "g28-a",
+            "g28-b"
+          ]
+        },
+        {
+          "text": "MSF condemned the incident and described its staff as unarmed.",
+          "sourceIds": [
+            "g28-r",
+            "g28-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: was the strike justified as targeting military threats or was it an unjustified attack on humanitarian staff? Position A: the Israeli military, reported by g28-a, alleges Hamas affiliation and threatening activity. Position B: MSF and accounts reported by g28-b dispute the justification, citing the guards' humanitarian employment and unarmed status. These are attributed positions, not the newsrooms' own factual findings.",
+          "sourceIds": [
+            "g28-a",
+            "g28-b"
+          ]
+        },
+        {
+          "text": "The selected accounts converge on the occurrence of the strike and two reported staff deaths. Reuters documents the opposing accounts and observed damage; none provides conclusive independent evidence of the alleged affiliation or a judicial finding on legality. Employment alone does not establish or disprove affiliation.",
+          "sourceIds": [
+            "g28-r",
+            "g28-a",
+            "g28-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Independent determination of the victims' alleged affiliation and the circumstances of the strike.",
+        "Legal accountability and the future operation of MSF services."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "The Israeli military alleges both victims were Hamas members.",
+          "sourceIds": [
+            "g28-a",
+            "g28-r"
+          ],
+          "reason": "No independently verified proof of affiliation in the selected reports."
+        },
+        {
+          "text": "MSF describes the staff as unarmed and rejects the military's justification.",
+          "sourceIds": [
+            "g28-r",
+            "g28-b"
+          ],
+          "reason": "Attributed account; independent evidence resolving the disputed circumstances remains insufficient."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "In a post reproduced by The Times of Israel rather than obtained through direct X access, Joe Truzman highlighted the military allegation and pointed to a photograph of someone with a matching name. This fragment does not independently verify identity or armed-group membership.",
+        "examples": [
+          "https://x.com/JoeTruzman/status/2126477554823692584"
+        ]
+      }
+    },
+    {
+      "id": "taiwan-nuclear-referendum-nov28",
+      "eventId": "as-taiwan-nuclear-referendum-2026",
+      "title": "Taiwan's nuclear-policy referendum crosses the approval threshold",
+      "summary": "Taiwanese voters backed abandoning the nuclear-free homeland policy in a referendum alongside local elections. Provisional results crossed the statutory approval threshold. The opposition interpreted the vote as a mandate to change energy policy, while environmental campaigners argued before the vote that nuclear power would not resolve near-term electricity needs.",
+      "whyItMatters": "Taiwan's energy security and electricity reliability matter to its semiconductor industry and global technology supply chains. Nuclear policy also involves seismic risks, waste and long-term investment.",
+      "region": "East Asia / Taiwan",
+      "tags": [
+        "Taiwan",
+        "nuclear power",
+        "referendum",
+        "energy security",
+        "semiconductors",
+        "renewables"
+      ],
+      "selectionRationale": "A consequential public decision on energy policy in a critical global technology economy.",
+      "evidenceNote": "The referendum result establishes voter approval, not a reactor restart or a verified solution to electricity demand. The anti-nuclear report is a pre-vote account within the 72-hour window.",
+      "articles": [
+        {
+          "id": "t28-r",
+          "role": "reference",
+          "headline": "Abolition of nuclear-free homeland referendum passes eligibility threshold",
+          "url": "https://www.taiwannews.com.tw/news/6482182",
+          "publishedAt": "2026-11-28",
+          "publishedPrecision": "date",
+          "genre": "Original news report",
+          "outlet": {
+            "name": "Taiwan News",
+            "domain": "taiwannews.com.tw",
+            "country": "Taiwan",
+            "ownership": "Taiwan News (publisher)",
+            "ownershipGroup": "taiwan-news",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Reference: vote and threshold",
+            "rationale": "Describes the provisional referendum results and eligibility threshold."
+          },
+          "summary": "The referendum on abolishing the nuclear-free homeland policy crossed the required support threshold.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-11-29T07:56:50.115Z",
+            "method": "research-tool",
+            "note": "Readable; November 28 23:01 displayed, date precision retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-11-29T07:56:50.115Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research session; session verification recorded at 2026-11-29T07:56:50.115Z. Current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "t28-a",
+          "role": "contrast_a",
+          "headline": "Lai hails democratic process; KMT pledges self-review after local elections",
+          "url": "https://focustaiwan.tw/politics/202611290002",
+          "publishedAt": "2026-11-28T16:22:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original Central News Agency report by Joseph Yeh and Chao Yen-hsiang",
+          "outlet": {
+            "name": "Focus Taiwan",
+            "domain": "focustaiwan.tw",
+            "country": "Taiwan",
+            "ownership": "Central News Agency (Taiwan public news agency)",
+            "ownershipGroup": "central-news-agency",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "KMT's nuclear-policy mandate argument",
+            "rationale": "Reports KMT chair Cheng Li-wun's interpretation that the result calls for a change in energy policy to support AI demand."
+          },
+          "summary": "Cheng interprets the referendum as a mandate to reconsider nuclear policy and meet electricity needs.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-11-29T07:56:50.115Z",
+            "method": "research-tool",
+            "note": "Readable; original Taipei time November 29 00:22 (UTC+8), corresponding to November 28 17:22 Paris."
+          },
+          "provenance": {
+            "retrievedAt": "2026-11-29T07:56:50.115Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research session; session verification recorded at 2026-11-29T07:56:50.115Z. Current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "t28-b",
+          "role": "contrast_b",
+          "headline": "Anti-nuclear coalition urges voters to reject nuclear restart in referendum",
+          "url": "https://election2026.rti.org.tw/en/news/1053821.html",
+          "publishedAt": "2026-11-26T06:16:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original RTI report by Tomasz Koper",
+          "outlet": {
+            "name": "Radio Taiwan International",
+            "domain": "rti.org.tw",
+            "country": "Taiwan",
+            "ownership": "Radio Taiwan International (public broadcaster)",
+            "ownershipGroup": "radio-taiwan-international",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Environmental coalition's objections",
+            "rationale": "Reports the coalition's argument that nuclear revival cannot meet near-term demand quickly enough, citing safety and waste issues."
+          },
+          "summary": "Campaigners argue for renewables and oppose nuclear revival on timing, safety and waste grounds.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-11-29T07:56:50.115Z",
+            "method": "research-tool",
+            "note": "Readable; original November 26 14:16 GMT+8, pre-vote coverage."
+          },
+          "provenance": {
+            "retrievedAt": "2026-11-29T07:56:50.115Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research session; session verification recorded at 2026-11-29T07:56:50.115Z. Current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "A referendum on ending the nuclear-free homeland policy accompanied Taiwan's local elections.",
+          "sourceIds": [
+            "t28-r",
+            "t28-a",
+            "t28-b"
+          ]
+        },
+        {
+          "text": "The results reported by Taiwan News and CNA showed voter support sufficient to pass the referendum threshold.",
+          "sourceIds": [
+            "t28-r",
+            "t28-a"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should Taiwan prioritize nuclear revival to meet growing AI-related electricity demand? Position A: KMT chair Cheng Li-wun, reported in t28-a, interprets voter approval as a mandate to change energy policy. Position B: Green Citizens' Action Alliance representative Lin Cheng-yuan and allied campaigners, reported in t28-b, argue nuclear revival cannot meet near-term AI demand quickly enough and cite renewable deployment, seismic and waste concerns.",
+          "sourceIds": [
+            "t28-a",
+            "t28-b"
+          ]
+        },
+        {
+          "text": "The vote establishes public approval of the policy change, not the feasibility, speed or cost of restarting reactors. The opposition's policy interpretation and the coalition's pre-vote objections address the same proposed action; they are not opposing descriptions of the vote tally.",
+          "sourceIds": [
+            "t28-r",
+            "t28-a",
+            "t28-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Final official vote certification and subsequent policy implementation.",
+        "Licensing, safety and waste arrangements for any nuclear restart.",
+        "Future electricity demand, costs and reliability."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "The KMT argues that a changed energy policy is needed to meet AI electricity needs.",
+          "sourceIds": [
+            "t28-a"
+          ],
+          "reason": "Policy interpretation, not a demonstrated electricity outcome."
+        },
+        {
+          "text": "The anti-nuclear coalition argues that nuclear revival would be too slow to meet near-term demand.",
+          "sourceIds": [
+            "t28-b"
+          ],
+          "reason": "Forecast and policy judgment, not a demonstrated future outcome."
+        }
+      ]
+    },
+    {
+      "id": "falklands-oil-tribunal-nov28",
+      "eventId": "sa-uk-argentina-falklands-oil-arbitration-2026",
+      "title": "International tribunal rejects Argentina's bid to suspend Falklands oil development",
+      "summary": "The International Tribunal for the Law of the Sea rejected Argentina's request for provisional measures against oil development near the UK-administered Falkland Islands (Malvinas). The decision did not resolve the underlying sovereignty dispute. British officials welcomed the result; Argentina maintained its objections and announced further sanctions.",
+      "whyItMatters": "The dispute concerns offshore energy investment, maritime resource rights and the relationship between the United Kingdom and Argentina, with implications for the rules governing disputed waters.",
+      "region": "South Atlantic / Argentina / Falkland Islands",
+      "tags": [
+        "Falklands",
+        "Malvinas",
+        "Argentina",
+        "United Kingdom",
+        "oil",
+        "maritime law"
+      ],
+      "selectionRationale": "An international tribunal's decision affecting a long-running territorial dispute and cross-border energy investment.",
+      "evidenceNote": "The ruling concerns provisional relief, not a final determination of sovereignty or the merits. The governments' positions are attributed.",
+      "articles": [
+        {
+          "id": "f28-r",
+          "role": "reference",
+          "headline": "Argentina's bid to stop UK oil activity near Falklands rejected by international court",
+          "url": "https://www.reuters.com/business/energy/international-court-rejects-argentinas-request-stop-uk-oil-activity-near-2026-11-28/",
+          "publishedAt": "2026-11-28T12:23:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original news dispatch by Sam Tobin and Leila Miller",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters Corporation",
+            "ownershipGroup": "thomson-reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Reference: ruling and project timeline",
+            "rationale": "Reports the 18–3 rejection of provisional measures and the competing legal positions."
+          },
+          "summary": "The tribunal refused Argentina's provisional request without prejudging the underlying case.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-11-29T07:56:50.115Z",
+            "method": "research-tool",
+            "note": "Full article readable; November 28 original publication 12:23 UTC."
+          },
+          "provenance": {
+            "retrievedAt": "2026-11-29T07:56:50.115Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research session; session verification recorded at 2026-11-29T07:56:50.115Z. Current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "f28-a",
+          "role": "contrast_a",
+          "headline": "Argentina fails to block oil drilling off Falkland Islands",
+          "url": "https://www.theguardian.com/uk-news/2026/nov/28/argentina-oil-drilling-falkland-islands-international-tribunal",
+          "publishedAt": "2026-11-28T12:11:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original report by Daniel Boffey",
+          "outlet": {
+            "name": "The Guardian",
+            "domain": "theguardian.com",
+            "country": "United Kingdom",
+            "ownership": "Guardian Media Group / Scott Trust",
+            "ownershipGroup": "guardian-media-group",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "UK and islanders' self-determination argument",
+            "rationale": "Reports the UK position that islanders have resource rights and that suspension would harm their economy."
+          },
+          "summary": "British officials welcome the ruling and defend the islanders' right to develop resources.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-11-29T07:56:50.115Z",
+            "method": "research-tool",
+            "note": "Full article readable; first published 07:11 EST, modified 08:22 EST November 28, both before cutoff."
+          },
+          "provenance": {
+            "retrievedAt": "2026-11-29T07:56:50.115Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research session; session verification recorded at 2026-11-29T07:56:50.115Z. Current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "f28-b",
+          "role": "contrast_b",
+          "headline": "Argentina loses bid to halt oil drilling off nearby UK-held Falkland Islands",
+          "url": "https://apnews.com/article/britain-argentina-falklands-drilling-oil-0ebac77a05fb8933c371b7c898e80155",
+          "publishedAt": "2026-11-28",
+          "publishedPrecision": "date",
+          "genre": "Original AP report by Pan Pylas and Isabel Debre",
+          "outlet": {
+            "name": "Associated Press",
+            "domain": "apnews.com",
+            "country": "United States",
+            "ownership": "Not-for-profit news cooperative",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Argentina's sovereignty and resource objection",
+            "rationale": "Documents Argentina's argument that exploitation of disputed resources should not proceed and its rejection of the islanders' referendum as resolving sovereignty."
+          },
+          "summary": "Argentina maintains its sovereignty claim and opposes unilateral exploitation while the dispute persists.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-11-29T07:56:50.115Z",
+            "method": "research-tool",
+            "note": "Full AP page readable; original November 28 date corroborated by matching AP dispatch; exact original clock and zone not verified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-11-29T07:56:50.115Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research session; session verification recorded at 2026-11-29T07:56:50.115Z. Current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "The tribunal rejected Argentina's request for provisional measures to halt oil activity near the Falklands.",
+          "sourceIds": [
+            "f28-r",
+            "f28-a",
+            "f28-b"
+          ]
+        },
+        {
+          "text": "The decision does not settle the underlying sovereignty dispute.",
+          "sourceIds": [
+            "f28-r",
+            "f28-a",
+            "f28-b"
+          ]
+        },
+        {
+          "text": "The UK administers the islands and Argentina claims sovereignty over them.",
+          "sourceIds": [
+            "f28-r",
+            "f28-a",
+            "f28-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should oil development proceed under UK and islander authority or be suspended pending the sovereignty dispute? Position A: British officials in f28-a cite islanders' self-determination and potential economic harm from suspension. Position B: Argentina's government in f28-b argues unilateral exploitation deprives Argentina of disputed resources and rejects the referendum as resolving sovereignty.",
+          "sourceIds": [
+            "f28-a",
+            "f28-b"
+          ]
+        },
+        {
+          "text": "The reports converge on the refusal of provisional relief. The tribunal's decision permits the situation to continue without granting Argentina's requested suspension; it does not adjudicate sovereign title or finally establish the merits of either government's position.",
+          "sourceIds": [
+            "f28-r",
+            "f28-a",
+            "f28-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Jurisdiction and merits of the underlying arbitration.",
+        "Implementation of Argentina's announced sanctions and diplomatic consequences.",
+        "Project timing and commercial feasibility."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "British officials argue that suspension would harm the islands' economy.",
+          "sourceIds": [
+            "f28-a"
+          ],
+          "reason": "Predicted economic effect, not demonstrated at cutoff."
+        },
+        {
+          "text": "Argentina argues that development unlawfully deprives it of resources.",
+          "sourceIds": [
+            "f28-b"
+          ],
+          "reason": "Contested legal and economic claim not resolved by the provisional decision."
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-11-29T07:56:50.115Z",
+    "author": "ChatGPT",
+    "reason": "Initial publication of November 28 Paris-day edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Nine originating journalistic reports inspected without payment or login in the November 29 research session; session verification time 2026-11-29T07:56:50.115Z. Dates, headlines, genres, originating newsrooms and access reviewed. Date precision retained where an original clock or zone could not be established. CNA November 29 00:22 Taipei time falls within November 28 Paris. A separate AP Taiwan candidate was not selected because its original pre-cutoff publication time could not be established from the available syndicated timestamp; Taiwan News, CNA and RTI were used instead. No historical captures or content fingerprints verified. X observation session November 29, recorded 2026-11-29T07:56:50.115Z; no historical volume signal established for any story, so xAttention omitted independently. Gaza: native X search for MSF Gaza clinic returned DisabledError; wider searches used MSF, Gaza clinic, Tedros, status and staff terms. Direct https://x.com/JoeTruzman/status/2126477554823692584 returned 403; contemporaneous reproduction https://www.timesofisrael.com/idf-says-gaza-strike-killed-two-terror-operatives-working-for-doctors-without-borders/ identifies Joe Truzman, reproduces relevant text and links the original status. Snowflake decoded 2026-11-28T00:45:31.769Z, Paris 01:45:31.769, eligible. The excerpt is limited; WHO-related leads lacked an exact attributable status link. Taiwan: native X search disabled; wider English and Chinese queries included Taiwan nuclear referendum, Cheng Li-wun, 核電 公投 and status terms; no usable contemporaneous reproduction with identifiable text and exact status link found, older background reports excluded. Falklands: native X search disabled; wider English and Spanish searches used Falklands/Malvinas, tribunal, oil/petróleo, Argentina and UK official statements. https://www.clarin.com/politica/malvinas-tribunal-mar-rechazo-pedido-argentina-reino-unido-frene-actividades-petroleras_0_lfHruNQtGQ.html linked image-based statements and a Miliband post with only a statement introduction, without sufficiently observable substantive post text for the proposed discourse note; not used. Infobae referenced X without an exact status link; EFE reproduction inaccessible. No eligible content established for Taiwan or Falklands; xDiscourse omitted for these stories, not evidence of no discussion. Reproduction is a current retrieval, not an immutable historical capture; subsequent edits cannot be excluded. X is discourse only, not news evidence or platform-wide opinion. Agent review, not human review."
+  }
+}
