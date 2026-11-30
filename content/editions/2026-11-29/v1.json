@@ -1,0 +1,581 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-29",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-11-29T22:59:59Z",
+  "recordedAt": "2026-11-30T08:25:45.235Z",
+  "kind": "daily",
+  "selectionSummary": "Broad international review prioritized developments with cross-border consequences, durable institutional or security effects, and independently inspectable substantive disagreement. Spain's election, Taiwan's cross-strait response and Israel's coalition negotiations met the criterion. This is an editorial selection, not an objective ranking.",
+  "snapshot": {
+    "summary": "Three political developments illustrate the difference between election outcomes, diplomatic interpretations and the ability to form governments or implement policy.",
+    "connections": [
+      "Spain and Israel face coalition choices with international implications.",
+      "Taiwan's local election prompted competing cross-strait political frameworks, neither established as a sovereignty mandate."
+    ],
+    "uncertainties": [
+      "Spain's investiture and policy direction; Taiwan's future dialogue conditions; Israel's coalition viability and policy consequences."
+    ]
+  },
+  "stories": [
+    {
+      "id": "spain-election-right-bloc-2026-11-29",
+      "eventId": "eu-spain-general-election-2026",
+      "title": "Spain's right bloc approaches a parliamentary majority as Sánchez concedes",
+      "summary": "With counting well advanced, Spain's conservative People's Party (PP) and far-right Vox were on course for a combined majority. Prime Minister Pedro Sánchez conceded and accepted the result. The PP's Alberto Núñez Feijóo stood in position to negotiate a government, but a coalition was not yet agreed.",
+      "whyItMatters": "Spain's prospective change of government could alter the EU's political balance, migration and social policy, and Madrid's international relationships ahead of major European elections in 2027.",
+      "region": "Europe",
+      "tags": [
+        "Spain",
+        "elections",
+        "European Union",
+        "coalitions",
+        "housing",
+        "migration"
+      ],
+      "selectionRationale": "A national election in a large EU economy with broad cross-border political implications and independent contemporary reporting.",
+      "evidenceNote": "Use election-night partial results, not final seat totals reported after the Paris cutoff. The Guardian liveblog was updated after cutoff; only its independently authored, timestamped pre-cutoff entries are used. Euronews's selected article predates the result.",
+      "articles": [
+        {
+          "id": "es-r",
+          "role": "reference",
+          "headline": "Spain's PM Sanchez concedes defeat in election, EFE reports",
+          "url": "https://www.reuters.com/world/europe/spains-pm-sanchez-concedes-defeat-election-efe-reports-2026-11-29/",
+          "publishedAt": "2026-11-29T21:58:00Z",
+          "genre": "Wire news report",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "thomson-reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Election result and concession",
+            "rationale": "A short dispatch reports the concession call via EFE and the projected parliamentary majority from the partial count."
+          },
+          "summary": "Sánchez conceded to Feijóo while the count indicated a combined PP–Vox majority.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-11-30T08:25:45.235Z",
+            "method": "research-tool",
+            "note": "Original Reuters dispatch readable; explicit UTC publication time. EFE is attributed for the call, independently confirmed by the Guardian."
+          },
+          "provenance": {
+            "retrievedAt": "2026-11-30T08:25:45.235Z",
+            "contentHash": null,
+            "evidenceNote": "Original publisher page inspected in this research session; session completion timestamp, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "es-a",
+          "role": "contrast_a",
+          "headline": "Spain starts to vote in an election focused on housing issues and potential conservative gains",
+          "url": "https://www.euronews.com/2026/11/29/spain-starts-to-vote-in-an-election-focused-on-housing-issues-and-potential-far-right-gain",
+          "publishedAt": "2026-11-29T09:47:00Z",
+          "genre": "Original election news report by Gael Camba",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "Euronews",
+            "domain": "euronews.com",
+            "country": "France / European newsroom",
+            "ownership": "Euronews",
+            "ownershipGroup": "euronews",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Opposition case for change",
+            "rationale": "Reports Feijóo's criticism of the incumbent's record and the campaign's housing concerns; also includes Sánchez's warning against a conservative government."
+          },
+          "summary": "Feijóo challenges the incumbent over corruption scandals, separatist concessions and infrastructure failures. Vox connects immigration to housing concerns; the article does not independently establish that causal claim.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-11-30T08:25:45.235Z",
+            "method": "research-tool",
+            "note": "Readable named-byline report; published 10:47 CET, updated 10:50 CET, both before cutoff."
+          },
+          "provenance": {
+            "retrievedAt": "2026-11-30T08:25:45.235Z",
+            "contentHash": null,
+            "evidenceNote": "Original publisher page inspected in this research session; session completion timestamp, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "es-b",
+          "role": "contrast_b",
+          "headline": "Sánchez says it is a ‘sad night’ for Spain as he concedes defeat to rightwing parties – as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/nov/29/spain-snap-elections-pedro-sanchez-alberto-nunez-feijoo-santiago-abascal-vox-far-right-franco-latest-news-updates",
+          "publishedAt": "2026-11-29T16:00:00Z",
+          "genre": "Original live reporting by Jakub Krupa",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "The Guardian",
+            "domain": "theguardian.com",
+            "country": "United Kingdom",
+            "ownership": "Guardian Media Group / Scott Trust",
+            "ownershipGroup": "guardian-media-group",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Progressive policy defence",
+            "rationale": "The independently reported concession and 23:36 CET remarks foreground Sánchez's defence of public services and social rights against his anticipated opponents' policies."
+          },
+          "summary": "Sánchez accepts the electoral defeat while pledging to oppose privatization and protect his government's labour, climate and equality policies.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-11-30T08:25:45.235Z",
+            "method": "research-tool",
+            "note": "Readable. First published 17:00 CET, last visible update Nov 30 00:47 CET. Used 23:07, 23:26 and 23:36 CET entries, updated by 23:39 CET, not post-cutoff closing material. Current page headline retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-11-30T08:25:45.235Z",
+            "contentHash": null,
+            "evidenceNote": "Original publisher page inspected in this research session; session completion timestamp, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Spain held a parliamentary election on November 29, with the PP and Vox seeking to replace the Socialist-led government.",
+          "sourceIds": [
+            "es-r",
+            "es-a",
+            "es-b"
+          ]
+        },
+        {
+          "text": "Late partial returns indicated that the PP and Vox together were on course for a majority; Sánchez conceded to Feijóo.",
+          "sourceIds": [
+            "es-r",
+            "es-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: was replacing Sánchez's progressive government the needed remedy for Spain's problems, or a threat to social gains? Position A: Feijóo's campaign, reported by Euronews, argues for change citing corruption controversies, political concessions and infrastructure failures; the report also describes housing grievances. Position B: Sánchez, in the Guardian's concession coverage, argues that the incoming right should be resisted where it would undermine public services and labour, climate and equality protections.",
+          "sourceIds": [
+            "es-a",
+            "es-b"
+          ]
+        },
+        {
+          "text": "The count and concession establish electoral defeat, not that any particular policy caused it or that a prospective coalition would improve or worsen living standards. Euronews reports pre-vote arguments; Reuters and the Guardian corroborate the late electoral development.",
+          "sourceIds": [
+            "es-r",
+            "es-a",
+            "es-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Final certified seat totals and investiture outcome.",
+        "Terms of any PP–Vox agreement, and implications for housing, migration, public services and foreign policy."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Vox's campaign connects immigration to the housing crisis.",
+          "sourceIds": [
+            "es-a"
+          ],
+          "reason": "A political causal assertion; these reports do not establish its causal magnitude or validity."
+        },
+        {
+          "text": "Sánchez anticipates cuts or privatization of public services and reversal of progressive policy.",
+          "sourceIds": [
+            "es-b"
+          ],
+          "reason": "An attributed prediction about an incoming government, not an observed outcome."
+        }
+      ]
+    },
+    {
+      "id": "taiwan-cross-strait-election-response-2026-11-29",
+      "eventId": "as-taiwan-local-elections-2026",
+      "title": "Beijing and Taipei dispute the implications of Taiwan's local elections",
+      "summary": "After Taiwan's November 28 local elections, Beijing renewed its insistence on eventual unification while Taiwan's Mainland Affairs Council urged respect for voters' choices and dialogue without preconditions. The governing Democratic Progressive Party (DPP) expanded its local-government representation, while the Kuomintang (KMT) retained Taipei.",
+      "whyItMatters": "The basis of dialogue across the Taiwan Strait affects regional security, US–China relations and economic stability in a major technology supply-chain hub.",
+      "region": "East Asia",
+      "tags": [
+        "Taiwan",
+        "China",
+        "elections",
+        "cross-strait relations",
+        "diplomacy",
+        "security"
+      ],
+      "selectionRationale": "A consequential cross-border reaction to an election in a strategically sensitive region, distinct from the November 28 nuclear-policy referendum.",
+      "evidenceNote": "The local elections are not a referendum on Taiwan's sovereign status. Chinese and Taiwanese official claims about public opinion are not established by the election result.",
+      "articles": [
+        {
+          "id": "tw-r",
+          "role": "reference",
+          "headline": "China responds to Taiwan local elections with new call for 'reunification'",
+          "url": "https://www.reuters.com/world/china/china-says-reunification-cannot-be-stopped-after-taiwan-election-2026-11-29/",
+          "publishedAt": "2026-11-29",
+          "genre": "Wire news report by Ben Blanchard and Taipei newsroom",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "thomson-reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Election and diplomatic response",
+            "rationale": "Reports the electoral outcome and opposing government statements, noting that China ties were not a central campaign issue."
+          },
+          "summary": "Beijing reiterates unification; Taiwan's government asks for respect for voters and equal dialogue. DPP gains local offices but KMT retains Taipei.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-11-30T08:25:45.235Z",
+            "method": "research-tool",
+            "note": "Full originating Reuters report accessible. Original November 29 date verified; date precision retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-11-30T08:25:45.235Z",
+            "contentHash": null,
+            "evidenceNote": "Original publisher page inspected in this research session; session completion timestamp, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "tw-a",
+          "role": "contrast_a",
+          "headline": "People across Taiwan Strait share aspiration for exchanges, cooperation: mainland spokesperson",
+          "url": "https://english.news.cn/20261129/059b739f686841c8b7e28996c3f60d60/c.html",
+          "publishedAt": "2026-11-29",
+          "genre": "State news agency dispatch",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Xinhua",
+            "domain": "news.cn",
+            "country": "China",
+            "ownership": "Chinese state news agency",
+            "ownershipGroup": "xinhua",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Beijing's political framework",
+            "rationale": "Foregrounds Taiwan Affairs Office spokesperson Zhang Han's assertion of common aspirations and inevitable unification, under Beijing's prescribed political framework."
+          },
+          "summary": "Zhang says local political changes cannot halt unification and argues for exchanges under the one-China principle and 1992 consensus.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-11-30T08:25:45.235Z",
+            "method": "research-tool",
+            "note": "Original Xinhua article fully readable; shows November 29 10:08:15 without explicit time zone. Claims attributed to the spokesperson."
+          },
+          "provenance": {
+            "retrievedAt": "2026-11-30T08:25:45.235Z",
+            "contentHash": null,
+            "evidenceNote": "Original publisher page inspected in this research session; session completion timestamp, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "tw-b",
+          "role": "contrast_b",
+          "headline": "2026 ELECTIONS/Taiwan calls on Beijing to respect voters' choices after local elections",
+          "url": "https://focustaiwan.tw/politics/202611290008",
+          "publishedAt": "2026-11-29",
+          "genre": "Original Central News Agency report by Sunny Lai",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Focus Taiwan",
+            "domain": "focustaiwan.tw",
+            "country": "Taiwan",
+            "ownership": "Central News Agency",
+            "ownershipGroup": "central-news-agency",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Taipei's democratic-choice argument",
+            "rationale": "Foregrounds Taiwan's Mainland Affairs Council response and its demand for dialogue based on parity and no preconditions."
+          },
+          "summary": "The council says the election demonstrates democratic choice, calls on Beijing to respect that choice and offers equal dialogue. The article also reports Beijing's position.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-11-30T08:25:45.235Z",
+            "method": "research-tool",
+            "note": "Original CNA body and byline readable; November 29 13:58 displayed, time zone not explicitly stated."
+          },
+          "provenance": {
+            "retrievedAt": "2026-11-30T08:25:45.235Z",
+            "contentHash": null,
+            "evidenceNote": "Original publisher page inspected in this research session; session completion timestamp, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Taiwan held local elections on November 28; the DPP increased its number of city and county governments from five to ten and the KMT retained Taipei.",
+          "sourceIds": [
+            "tw-r",
+            "tw-b"
+          ]
+        },
+        {
+          "text": "On November 29 Zhang Han reiterated Beijing's unification position in response to the elections.",
+          "sourceIds": [
+            "tw-r",
+            "tw-a",
+            "tw-b"
+          ]
+        },
+        {
+          "text": "Taiwan's Mainland Affairs Council responded by asking Beijing to respect Taiwan's democratic choices and engage in dialogue without preconditions.",
+          "sourceIds": [
+            "tw-r",
+            "tw-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should cross-strait dialogue and Taiwan's future be conditioned on Beijing's unification framework or on Taiwan's democratic choice and equal dialogue? Position A: Zhang Han, reported by Xinhua, insists on the one-China principle and 1992 consensus and says unification is inevitable. Position B: Taiwan's Mainland Affairs Council, reported by CNA, calls for respect for democratic choice and talks without preconditions. Both invoke peace and cooperation but disagree on the political basis for them.",
+          "sourceIds": [
+            "tw-a",
+            "tw-b"
+          ]
+        },
+        {
+          "text": "The sources establish the local election outcome and the issuance of these competing statements. They do not establish a popular mandate for either sovereignty outcome. A local-government election is not a direct vote on unification.",
+          "sourceIds": [
+            "tw-r",
+            "tw-a",
+            "tw-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether either government will change its conditions for dialogue.",
+        "Whether local electoral gains translate into national political changes or altered cross-strait policy."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Zhang Han describes cooperation as mainstream Taiwanese opinion and eventual unification as inevitable.",
+          "sourceIds": [
+            "tw-a"
+          ],
+          "reason": "Attributed political assertion and forecast; the local election does not establish either."
+        },
+        {
+          "text": "Taiwan's council presents maintaining the peaceful status quo as its public mandate.",
+          "sourceIds": [
+            "tw-b"
+          ],
+          "reason": "Official interpretation, not a sovereignty referendum or independently measured consensus."
+        }
+      ]
+    },
+    {
+      "id": "israel-coalition-unity-talks-2026-11-29",
+      "eventId": "me-israel-parliamentary-election-2026",
+      "title": "Israel's unity-government talks stall as Eisenkot retains his bloc commitment",
+      "summary": "Gadi Eisenkot and Benjamin Netanyahu held two hours of talks following Netanyahu's offer to take the second turn as prime minister in a unity coalition. No agreement was announced; Eisenkot's spokesperson confirmed he remained committed to his existing bloc partners and would consider Likud joining after formation. Other coalition routes remained difficult.",
+      "whyItMatters": "Israel's government formation will shape regional diplomacy, security policy and relations with its partners during continuing regional instability.",
+      "region": "Middle East",
+      "tags": [
+        "Israel",
+        "coalition",
+        "elections",
+        "Netanyahu",
+        "Eisenkot",
+        "regional security"
+      ],
+      "selectionRationale": "A fresh development in a continuing national political impasse with international security and diplomatic consequences.",
+      "evidenceNote": "The leaders' joint statement acknowledges differences. Reports of no further scheduled meetings do not prove negotiations can never resume. Security arguments and predictions remain attributed.",
+      "articles": [
+        {
+          "id": "il-r",
+          "role": "reference",
+          "headline": "Eisenkot-Netanyahu unity talks said to collapse, no further meetings planned",
+          "url": "https://www.timesofisrael.com/netanyahu-eisenkot-unity-talks-said-to-collapse-no-further-meetings-planned/",
+          "publishedAt": "2026-11-29",
+          "genre": "Original political news report by Ariela Karmel and Stav Levaton",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "The Times of Israel",
+            "domain": "timesofisrael.com",
+            "country": "Israel",
+            "ownership": "Times of Israel",
+            "ownershipGroup": "times-of-israel",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Negotiations and coalition arithmetic",
+            "rationale": "Documents the joint statement, reports of a breakdown and difficulties securing alternative partners."
+          },
+          "summary": "The meeting did not yield an announced deal; Eisenkot's potential bloc has 48 seats and needs other support. The report details ongoing disputes on conscription and coalition participation.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-11-30T08:25:45.235Z",
+            "method": "research-tool",
+            "note": "Readable original body; November 29 16:42 displayed, time zone not explicitly stated. Reports of breakdown attributed."
+          },
+          "provenance": {
+            "retrievedAt": "2026-11-30T08:25:45.235Z",
+            "contentHash": null,
+            "evidenceNote": "Original publisher page inspected in this research session; session completion timestamp, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "il-a",
+          "role": "contrast_a",
+          "headline": "Netanyahu agrees to serve under Eisenkot as alternate prime minister in proposed unity deal",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-916389",
+          "publishedAt": "2026-11-28",
+          "genre": "Original news report by Shir Perets and Jerusalem Post staff",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "The Jerusalem Post",
+            "domain": "jpost.com",
+            "country": "Israel",
+            "ownership": "Jerusalem Post Group",
+            "ownershipGroup": "jerusalem-post",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Netanyahu's security-based unity argument",
+            "rationale": "Reports his willingness to take the second turn and his claim that a broad coalition is required for security; also reports objections."
+          },
+          "summary": "Netanyahu says the security situation warrants setting aside his claim to lead first. The offer is conditional and Eisenkot questions its sincerity.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-11-30T08:25:45.235Z",
+            "method": "research-tool",
+            "note": "Original standard article readable without payment; first November 28 18:23, updated November 29 01:08, both within window. Date precision retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-11-30T08:25:45.235Z",
+            "contentHash": null,
+            "evidenceNote": "Original publisher page inspected in this research session; session completion timestamp, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "il-b",
+          "role": "contrast_b",
+          "headline": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
+          "url": "https://www.reuters.com/world/middle-east/israels-eisenkot-downplays-unity-government-option-after-meeting-netanyahu-2026-11-29/",
+          "publishedAt": "2026-11-29T13:33:00Z",
+          "genre": "Original wire news report by Steven Scheer",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "thomson-reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Government formation without Netanyahu first",
+            "rationale": "Reports Eisenkot's confirmed commitment to his existing partners and Joint List leader Yousef Jabareen's opposition to a unity bargain."
+          },
+          "summary": "Eisenkot wants to establish a government around his existing bloc before any Likud participation. Jabareen offers support and opposes Netanyahu continuing in power.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-11-30T08:25:45.235Z",
+            "method": "research-tool",
+            "note": "Full readable Reuters report; explicit UTC publication time."
+          },
+          "provenance": {
+            "retrievedAt": "2026-11-30T08:25:45.235Z",
+            "contentHash": null,
+            "evidenceNote": "Original publisher page inspected in this research session; session completion timestamp, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Netanyahu offered to go second in a proposed rotating premiership; he and Eisenkot held talks on November 29 without announcing an agreement.",
+          "sourceIds": [
+            "il-r",
+            "il-a",
+            "il-b"
+          ]
+        },
+        {
+          "text": "Eisenkot's potential four-party bloc has 48 of the Knesset's 120 seats, short of the 61 needed for a majority.",
+          "sourceIds": [
+            "il-r",
+            "il-b"
+          ]
+        },
+        {
+          "text": "Eisenkot has until December 6 to form a government, with a possible extension of up to 14 days.",
+          "sourceIds": [
+            "il-r",
+            "il-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should Eisenkot form a rotation-based unity coalition with Netanyahu now on security grounds, or establish a government with his existing partners first? Position A: Netanyahu, reported by the Jerusalem Post, says a broad government is needed to address security threats and offers the first premiership turn to Eisenkot. Position B: Eisenkot, as confirmed by his spokesperson in Reuters, prioritizes existing partners and would consider Likud afterward; Joint List leader Jabareen opposes talks on a unity government with Netanyahu, arguing that his continued leadership is dangerous.",
+          "sourceIds": [
+            "il-a",
+            "il-b"
+          ]
+        },
+        {
+          "text": "The reports converge on the offer and the absence of an announced agreement. The rotation timetable and alternative coalition remain unsettled; neither the security benefit claimed for unity nor the harms predicted by opponents are independently demonstrated by the meeting.",
+          "sourceIds": [
+            "il-r",
+            "il-a",
+            "il-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether Eisenkot can secure a majority before the deadline or obtains an extension.",
+        "Whether Netanyahu's proposal is revived and whether prospective partners agree on governing principles and military conscription.",
+        "Consequences for foreign and security policy."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Netanyahu argues that a unity government is necessary to address existential security threats.",
+          "sourceIds": [
+            "il-a"
+          ],
+          "reason": "Attributed political and predictive judgment; no comparative outcome established."
+        },
+        {
+          "text": "Jabareen characterizes Netanyahu's continued leadership as a threat.",
+          "sourceIds": [
+            "il-b"
+          ],
+          "reason": "Attributed political judgment; not an independently established prediction."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "In a post reproduced in contemporaneous Times of Israel coverage, rather than accessed directly on X, Communications Minister Shlomo Karhi portrayed Eisenkot's potential reliance on Arab lawmakers as a threat to Israel. This illustrates one politician's hostile framing, not evidence of disloyalty or broader public opinion.",
+        "examples": [
+          "https://x.com/shlomo_karhi/status/2127029878449143948"
+        ]
+      }
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-11-30T08:25:45.235Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Session completed 2026-11-30T08:25:45.235Z; actual originating article pages inspected, nine readable without payment or login. Headlines and original publication dates checked; time-zone precision retained only when explicit. No archive captures or fingerprints verified. Guardian liveblog visibly updated after cutoff; only pre-cutoff original entries used. Later Euronews result article credited AFP and showed post-cutoff updates; replaced with Gael Camba's original pre-election report. Earlier edition dates inspected; Israel event ID reused; Taiwan nuclear referendum is a distinct event. X checks (observation session ending 2026-11-30T08:25:45.235Z): Spain native X search returned DisabledError; broader English and Spanish searches for Feijóo, Sánchez, Abascal, 29N elecciones, status, X/Twitter and pic.twitter.com included adjacent dates. Daily Beltway and National Herald leads returned access errors; minutouno subscriber-only, El País Feijóo report first published Nov 30 00:20 CET, El Constitucional had no exact status link. teleSUR reproduction https://www.telesurenglish.net/popular-party-wins-spain-election-feijoo/ contains Europe Elects tally and exact original https://x.com/EuropeElects/status/2127153727593185324 (direct 403; decoded 2026-11-29T21:32:23.920Z, Paris 22:32:23.920), but reproduction displays Nov 29 5:51 pm without verified timezone, so pre-cutoff publication not established to required precision; omitted. Taiwan native X search returned DisabledError; broader English and Chinese searches for Taiwan local elections, DPP, Lai, Zhang Han, cross-strait reunification, 九合一, 國台辦, 陸委會, 賴清德, status and pic.twitter.com returned news and official releases without identifiable in-window reproduced post content plus exact status links; no usable candidate. Israel native X search unavailable; wider search Eisenkot Netanyahu unity, Jabareen, Karhi and status terms identified the reproduction https://www.timesofisrael.com/netanyahu-eisenkot-unity-talks-said-to-collapse-no-further-meetings-planned/ (Nov 29 16:42, no visible later update). Direct https://x.com/shlomo_karhi/status/2127029878449143948 returned 403; reproduction identifies author and text. Snowflake decoded 2026-11-29T13:20:15.983Z, Paris 14:20:15.983. Other political statements on X lacked exact linked status or verified in-window timestamps. Reproduction is a current retrieval, not a cutoff capture; undetected edits possible. No suitable historical daily trend/volume signal for any story; xAttention omitted, not low attention. Spain and Taiwan xDiscourse omitted for distinct access/dating limits above; Israel retained independently. No X content used as news evidence."
+  }
+}
