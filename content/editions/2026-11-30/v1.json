@@ -1,0 +1,612 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-11-30",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-11-30T22:59:59Z",
+  "recordedAt": "2026-12-01T07:57:29.952Z",
+  "kind": "daily",
+  "selectionSummary": "Selected for cross-border consequences, human impact, durable institutional significance and independently reported fresh developments: Gaza's proposed multinational force, the opening of a former president's international criminal trial, and an EU/NATO member's closure of its Russian land crossings. This is an editorial judgment, not a quantitative ranking. Other candidates included Spain's election aftermath, Ukraine diplomacy and US-China business tensions.",
+  "snapshot": {
+    "summary": "Three international institutions face practical tests: the implementation of a Gaza ceasefire framework, adjudication of alleged crimes against humanity, and national security controls at an EU external border.",
+    "connections": [
+      "Declarations and allegations require independent evidence; authorizing a force is not deploying it, filing criminal charges is not a conviction, and closing a border does not prove a specific sabotage attribution.",
+      "The consequences extend beyond national politics: humanitarian access and peacekeeping, international criminal accountability, and family mobility and European security."
+    ],
+    "uncertainties": [
+      "Gaza deployment, disarmament and aid implementation remain uncertain.",
+      "The ICC has not ruled on guilt; Estonia's security allegations and the closure's effectiveness remain disputed."
+    ]
+  },
+  "stories": [
+    {
+      "id": "gaza-stabilization-force-2026-11-30",
+      "eventId": "me-gaza-stabilization-force-2026",
+      "title": "Gaza stabilization force: January deployment discussed as Hamas disputes Israel's conditions",
+      "summary": "On November 30 Hamas called for implementation of the ceasefire's civilian and humanitarian provisions after Israel approved a limited pilot deployment of an international force the previous evening. Reuters reported that personnel might arrive as early as January, citing people briefed on the discussions. Israel insisted on disarmament before reconstruction; Hamas said the agreed roadmap must also address governance, aid and the blockade. No final deployment date was established.",
+      "whyItMatters": "The sequencing dispute bears directly on humanitarian recovery, the future of Palestinian civilian administration and the credibility of a multinational security mission.",
+      "region": "Middle East",
+      "tags": [
+        "Gaza",
+        "Israel",
+        "Hamas",
+        "ceasefire",
+        "peacekeeping",
+        "humanitarian aid"
+      ],
+      "selectionRationale": "A new implementation step and competing responses concerning a conflict with international diplomatic and humanitarian consequences.",
+      "evidenceNote": "Approval is not operational deployment. Official allegations and anonymous forecasts remain attributed. Sources agree on the pilot and Israeli conditions, not on who bears exclusive responsibility for delays.",
+      "articles": [
+        {
+          "id": "gz-r",
+          "role": "reference",
+          "headline": "Foreign peacekeepers expected to enter Gaza as soon as January, sources say",
+          "url": "https://www.reuters.com/world/middle-east/foreign-peacekeepers-expected-enter-gaza-soon-january-sources-say-2026-11-30/",
+          "publishedAt": "2026-11-30T11:42:00Z",
+          "genre": "Original wire reporting by Alexander Cornwell and colleagues",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "thomson-reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Diplomatic implementation and tentative timetable",
+            "rationale": "Separates cabinet authorization from a possible arrival date sourced to people familiar with talks."
+          },
+          "summary": "Reports a possible January arrival, with deployment arrangements still under discussion and ongoing violence complicating the ceasefire.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-01T07:57:29.952Z",
+            "method": "research-tool",
+            "note": "Full article text inspected without payment or login. November 30 11:42 UTC displayed; no historical snapshot."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-01T07:57:29.952Z",
+            "contentHash": null,
+            "evidenceNote": "Publisher page inspected during research session ending at recordedAt; timestamp records session completion, not a contemporaneous cutoff capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "gz-a",
+          "role": "contrast_a",
+          "headline": "Israel to allow pilot of International Stabilisation Force in Gaza",
+          "url": "https://www.thenationalnews.com/news/mena/2026/11/29/israel-to-allow-pilot-of-international-stabilisation-force-in-gaza/",
+          "publishedAt": "2026-11-29",
+          "genre": "Original newsroom news report by The National",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "The National",
+            "domain": "thenationalnews.com",
+            "country": "United Arab Emirates",
+            "ownership": "International Media Investments",
+            "ownershipGroup": "imi",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Israel's disarmament-first argument",
+            "rationale": "Foregrounds the ministry's conditional approval while also reporting the Board of Peace's criticism of both parties."
+          },
+          "summary": "Israel's ministry insists that reconstruction follows complete demilitarization; the Board's representative welcomes the pilot and its report faults both parties.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-01T07:57:29.952Z",
+            "method": "research-tool",
+            "note": "Full article text inspected without payment or login. Original November 29 date displayed; clock time not explicit."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-01T07:57:29.952Z",
+            "contentHash": null,
+            "evidenceNote": "Publisher page inspected during research session ending at recordedAt; timestamp records session completion, not a contemporaneous cutoff capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "gz-b",
+          "role": "contrast_b",
+          "headline": "Hamas says international force deployment to Gaza must not overshadow ceasefire obligations",
+          "url": "https://www.aa.com.tr/en/middle-east/hamas-says-international-force-deployment-to-gaza-must-not-overshadow-ceasefire-obligations/4142566",
+          "publishedAt": "2026-11-30",
+          "genre": "Original wire report by Nour Abuaisha and Mohammad Sio",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Anadolu Agency",
+            "domain": "aa.com.tr",
+            "country": "Türkiye",
+            "ownership": "Anadolu Agency",
+            "ownershipGroup": "anadolu",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Reciprocal ceasefire implementation",
+            "rationale": "Foregrounds Hamas spokesperson Hazem Qassem's demands for civilian governance and aid, in contrast to Israel's preconditions."
+          },
+          "summary": "Qassem demands implementation of civilian provisions and reiterates a stated commitment to addressing weapons under the roadmap; the report also describes Israel's contrary conditions.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-01T07:57:29.952Z",
+            "method": "research-tool",
+            "note": "Full article text inspected without payment or login. Original and update both November 30; date precision retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-01T07:57:29.952Z",
+            "contentHash": null,
+            "evidenceNote": "Publisher page inspected during research session ending at recordedAt; timestamp records session completion, not a contemporaneous cutoff capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Israel announced a limited pilot authorization for the International Stabilization Force on November 29, with Hamas disarmament as its stated purpose.",
+          "sourceIds": [
+            "gz-r",
+            "gz-a",
+            "gz-b"
+          ]
+        },
+        {
+          "text": "Israel's foreign ministry said reconstruction would not start before Hamas disarmament and demilitarization.",
+          "sourceIds": [
+            "gz-a",
+            "gz-b"
+          ]
+        },
+        {
+          "text": "The initial approval was limited rather than a confirmed full operational deployment.",
+          "sourceIds": [
+            "gz-r",
+            "gz-a",
+            "gz-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: must full disarmament precede reconstruction and civilian transition, or should the parties implement a reciprocal roadmap including aid and governance? Position A: Israel's foreign ministry, reported by The National, says disarmament is the prerequisite and blames Hamas for obstruction. Position B: Qassem, reported by Anadolu, says Israel must implement a genuine ceasefire, admit the technocratic administration, allow aid and lift the blockade rather than subordinate these obligations to the force. He says weapons are to be addressed under the agreed roadmap.",
+          "sourceIds": [
+            "gz-a",
+            "gz-b"
+          ]
+        },
+        {
+          "text": "The reports converge on limited authorization and Israel's stated conditions. The National also reports the Board of Peace criticizing failures by both parties, and Reuters attributes a possible January arrival to unnamed sources. Neither exclusive blame nor the effectiveness of either proposed sequence is established.",
+          "sourceIds": [
+            "gz-r",
+            "gz-a",
+            "gz-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Actual deployment date, national contingents and operational mandate.",
+        "Whether the parties will agree on the order of disarmament, civilian governance, aid and reconstruction.",
+        "Whether ceasefire commitments will be implemented in practice."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Israel's foreign ministry describes Hamas as the sole obstacle to progress.",
+          "sourceIds": [
+            "gz-a"
+          ],
+          "reason": "An official attribution, not an independently established exclusive cause; the Board of Peace also cites Israeli failures."
+        },
+        {
+          "text": "Hamas says it remains committed to addressing weapons under the roadmap.",
+          "sourceIds": [
+            "gz-b"
+          ],
+          "reason": "A stated commitment, not verified disarmament."
+        },
+        {
+          "text": "Personnel might enter Gaza as early as January.",
+          "sourceIds": [
+            "gz-r"
+          ],
+          "reason": "Reuters attributes this forecast to people familiar with discussions; arrangements remain unfinished."
+        }
+      ]
+    },
+    {
+      "id": "duterte-icc-trial-2026-11-30",
+      "eventId": "as-philippines-duterte-icc-case-2025-2026",
+      "title": "Rodrigo Duterte pleads not guilty as ICC trial opens",
+      "summary": "The International Criminal Court opened the former Philippine president's trial on three crimes-against-humanity charges related to his anti-drug campaign. Duterte pleaded not guilty. Prosecutors contend that killings were organized and supported by him; his lawyers dispute his responsibility and the legal characterization. An independent assessment deemed him fit to stand trial despite defense objections about his health.",
+      "whyItMatters": "The trial tests international criminal accountability for alleged crimes by political leaders, the ICC's authority over conduct before a country's withdrawal and the prospects for justice for affected families.",
+      "region": "Asia and Europe",
+      "tags": [
+        "Philippines",
+        "Duterte",
+        "ICC",
+        "human rights",
+        "international law",
+        "accountability"
+      ],
+      "selectionRationale": "Opening of a high-profile international criminal trial with implications beyond the Philippines for judicial accountability and the ICC.",
+      "evidenceNote": "Pretrial findings permitting the case to proceed are not findings of guilt. Prosecution and defense statements are attributed; the defense's legal position is not the court's ruling.",
+      "articles": [
+        {
+          "id": "du-r",
+          "role": "reference",
+          "headline": "Rodrigo Duterte trial begins at ICC over killings during Philippine ‘war on drugs’",
+          "url": "https://www.theguardian.com/world/2026/nov/30/rodrigo-duterte-trial-begins-over-killings-during-philippine-war-on-drugs",
+          "publishedAt": "2026-11-30T09:09:00Z",
+          "genre": "Original news reporting by Oliver Holmes",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "The Guardian",
+            "domain": "theguardian.com",
+            "country": "United Kingdom",
+            "ownership": "Guardian Media Group",
+            "ownershipGroup": "guardian-media-group",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Proceedings and legal context",
+            "rationale": "Reports the opening, plea, charges and competing responses within the international justice context."
+          },
+          "summary": "The trial begins in The Hague; Duterte denies the charges, which concern his periods in local and national office.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-01T07:57:29.952Z",
+            "method": "research-tool",
+            "note": "Full article text inspected without payment or login. First published 09:09 GMT, updated 12:03 GMT on November 30."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-01T07:57:29.952Z",
+            "contentHash": null,
+            "evidenceNote": "Publisher page inspected during research session ending at recordedAt; timestamp records session completion, not a contemporaneous cutoff capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "du-a",
+          "role": "contrast_a",
+          "headline": "Ex-Philippine leader Duterte led 'slaughter of civilians', prosecutors say at ICC trial opening",
+          "url": "https://www.reuters.com/world/asia-pacific/ex-philippine-leader-duterte-faces-icc-murder-trial-2026-11-30/",
+          "publishedAt": "2026-11-30T00:02:00Z",
+          "genre": "Original wire report by Anthony Deutsch and Stephanie van den Berg",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "thomson-reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Prosecution case for organized criminal responsibility",
+            "rationale": "Headline and opening foreground the prosecution's allegation of organized killing; the article also records the defense's objections."
+          },
+          "summary": "Prosecutors argue Duterte directed or supported a deliberate campaign against civilians; his lawyers contest both policy and responsibility.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-01T07:57:29.952Z",
+            "method": "research-tool",
+            "note": "Full article text inspected without payment or login. Original publication timestamp displayed in UTC; current retrieval, no immutable capture."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-01T07:57:29.952Z",
+            "contentHash": null,
+            "evidenceNote": "Publisher page inspected during research session ending at recordedAt; timestamp records session completion, not a contemporaneous cutoff capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "du-b",
+          "role": "contrast_b",
+          "headline": "Former Philippines leader Duterte pleads not guilty to crimes against humanity at ICC",
+          "url": "https://apnews.com/article/duterte-court-icc-philippines-trial-killings-drugs-4912533fb7e183204bdc1ee62f28a49e",
+          "publishedAt": "2026-11-30",
+          "genre": "Original AP reporting by Mike Corder and Molly Quell, with Jim Gomez contributing",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Associated Press",
+            "domain": "apnews.com",
+            "country": "United States",
+            "ownership": "Associated Press cooperative",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Defense's challenge to the legal threshold",
+            "rationale": "An explicit defense subsection details objections to crimes-against-humanity classification and fitness, alongside the prosecution's case and victims' accounts."
+          },
+          "summary": "Defense lawyers argue the killings do not meet the legal threshold for ICC prosecution; the article also explains prosecutors' contrary case and the fitness assessment.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-01T07:57:29.952Z",
+            "method": "research-tool",
+            "note": "Full article text inspected without payment or login. Original AP page and byline inspected; November 30 publication date corroborated by the dated AP dispatch on Arab News (https://www.arabnews.com/world/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial-3014575); the syndication is not a fourth selected source."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-01T07:57:29.952Z",
+            "contentHash": null,
+            "evidenceNote": "Publisher page inspected during research session ending at recordedAt; timestamp records session completion, not a contemporaneous cutoff capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "The trial opened on November 30 in The Hague and Duterte pleaded not guilty to three crimes-against-humanity charges.",
+          "sourceIds": [
+            "du-r",
+            "du-a",
+            "du-b"
+          ]
+        },
+        {
+          "text": "The charges relate to alleged killings during his time as mayor of Davao and president of the Philippines.",
+          "sourceIds": [
+            "du-r",
+            "du-a",
+            "du-b"
+          ]
+        },
+        {
+          "text": "The prosecution and defense dispute whether the alleged killings meet the legal elements of crimes against humanity and whether Duterte bears responsibility.",
+          "sourceIds": [
+            "du-a",
+            "du-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: do the alleged killings constitute an organized attack on civilians for which Duterte bears individual criminal responsibility? Position A: prosecutors, foregrounded by Reuters, argue that Duterte organized or supported a deliberate campaign, invoking his public statements and alleged support for perpetrators. Position B: defense counsel, explicitly reported by AP, argues that the killings do not satisfy the crimes-against-humanity threshold and should not be tried at the ICC; Reuters also records the defense's denial of a nationwide policy and of his responsibility.",
+          "sourceIds": [
+            "du-a",
+            "du-b"
+          ]
+        },
+        {
+          "text": "The three reports converge on the plea and opening of the trial. A pretrial determination allowed charges to proceed, but the merits and criminal responsibility remain for judges to determine. Neither a prosecutor's opening statement nor a defense denial is a verdict.",
+          "sourceIds": [
+            "du-r",
+            "du-a",
+            "du-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether the prosecution proves the elements and individual responsibility beyond reasonable doubt.",
+        "How witness evidence and defense objections will be assessed.",
+        "Duration and outcome of the trial."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Prosecutors allege Duterte directed and supported a deliberate campaign of unlawful killings.",
+          "sourceIds": [
+            "du-a",
+            "du-b"
+          ],
+          "reason": "Allegations subject to trial and evidentiary scrutiny."
+        },
+        {
+          "text": "Defense lawyers dispute that there was a nationwide policy and that the alleged killings satisfy the ICC's legal threshold.",
+          "sourceIds": [
+            "du-a",
+            "du-b"
+          ],
+          "reason": "A contested legal and factual argument rather than an adjudicated conclusion."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "Two posts by TV5 News reproduced in its contemporaneous coverage, rather than accessed directly on X, highlight Palace spokesperson Claire Castro's presentation of the trial as a route to justice and bereaved mother Salvacion Ramos's disappointment at the not-guilty plea. These are perspectives carried by one news account, not a measure of public opinion or proof of guilt.",
+        "examples": [
+          "https://x.com/TV5NewsPH/status/2127253433275273459",
+          "https://x.com/TV5NewsPH/status/2127379981793943894"
+        ]
+      }
+    },
+    {
+      "id": "estonia-russia-border-2026-11-30",
+      "eventId": "eu-estonia-russia-border-closure-2026",
+      "title": "Estonia closes Russian land crossings amid disputed sabotage allegations",
+      "summary": "AFP witnessed the Narva crossing shut on the evening of November 30 ahead of Estonia's formal December 1 border restrictions. Interior Minister Igor Taro defended closing road crossings without exceptions, citing alleged Russian sabotage; Kremlin spokesperson Dmitry Peskov criticized the decision as hostile and harmful to residents. The closure was planned for at least six months.",
+      "whyItMatters": "Closing a remaining EU land connection with Russia has consequences for NATO's eastern frontier, European security and cross-border families during the Ukraine war.",
+      "region": "Europe",
+      "tags": [
+        "Estonia",
+        "Russia",
+        "NATO",
+        "EU",
+        "border",
+        "security"
+      ],
+      "selectionRationale": "Concrete implementation of a security measure at a NATO and EU member's Russian frontier, with civilian mobility and regional implications.",
+      "evidenceNote": "AFP's observation of gates closing on November 30 and the formal December 1 effective date are compatible. No finding of responsibility for the alleged sabotage is inferred from the closure.",
+      "articles": [
+        {
+          "id": "ee-r",
+          "role": "reference",
+          "headline": "Estonia shuts Russia border over Ukraine war, alleged sabotage",
+          "url": "https://www.afp.com/en/estonia-shuts-russia-border-over-ukraine-war-alleged-sabotage",
+          "publishedAt": "2026-11-30",
+          "genre": "Original AFP wire reporting with on-the-ground observations",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Agence France-Presse",
+            "domain": "afp.com",
+            "country": "France",
+            "ownership": "Agence France-Presse",
+            "ownershipGroup": "afp",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Observed closure and civilian consequences",
+            "rationale": "Witnesses gates shutting and reports both officials' explanations and interviews with affected residents."
+          },
+          "summary": "AFP reporters observed the Narva-Ivangorod crossing close on Monday evening; residents expressed concern about separation from relatives.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-01T07:57:29.952Z",
+            "method": "research-tool",
+            "note": "Full article text inspected without payment or login. November 30 18:40 displayed; timezone not explicit, date precision retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-01T07:57:29.952Z",
+            "contentHash": null,
+            "evidenceNote": "Publisher page inspected during research session ending at recordedAt; timestamp records session completion, not a contemporaneous cutoff capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ee-a",
+          "role": "contrast_a",
+          "headline": "Interior minister: Eastern border closure will not allow exceptions",
+          "url": "https://news.err.ee/1610211259/interior-minister-eastern-border-closure-will-not-allow-exceptions",
+          "publishedAt": "2026-11-30T13:27:00Z",
+          "genre": "Original ERR reporting, translated from its Russian-language service",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "ERR",
+            "domain": "err.ee",
+            "country": "Estonia",
+            "ownership": "Estonian Public Broadcasting",
+            "ownershipGroup": "err",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Security necessity without exceptions",
+            "rationale": "Foregrounds Taro's argument that security risks justify closing all road crossings, and plans to mitigate the impact on residents."
+          },
+          "summary": "Taro rejects exceptions, cites sabotage attributed to Russia and proposes consultation centers; the restrictions formally apply from December 1.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-01T07:57:29.952Z",
+            "method": "research-tool",
+            "note": "Full article text inspected without payment or login. Publisher's encoded article timestamp 1796045220000 decoded as 2026-11-30T13:27:00Z."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-01T07:57:29.952Z",
+            "contentHash": null,
+            "evidenceNote": "Publisher page inspected during research session ending at recordedAt; timestamp records session completion, not a contemporaneous cutoff capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ee-b",
+          "role": "contrast_b",
+          "headline": "Kremlin says Estonia's border closure with Russia will cause suffering to people on both sides",
+          "url": "https://www.reuters.com/world/europe/kremlin-says-estonias-border-closure-with-russia-will-cause-suffering-people-2026-11-30/",
+          "publishedAt": "2026-11-30T09:46:00Z",
+          "genre": "Original Reuters report by Dmitry Antonov and Lucy Papachristou",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "thomson-reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Kremlin's objection and family mobility",
+            "rationale": "Reports Moscow's denial of involvement and Peskov's characterization of the closure as unfriendly and damaging to residents."
+          },
+          "summary": "Peskov opposes the measure and predicts harm to both sides of the border; Russia denies the attempted-arson allegation.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-01T07:57:29.952Z",
+            "method": "research-tool",
+            "note": "Full article text inspected without payment or login. November 30 09:46 UTC displayed."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-01T07:57:29.952Z",
+            "contentHash": null,
+            "evidenceNote": "Publisher page inspected during research session ending at recordedAt; timestamp records session completion, not a contemporaneous cutoff capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Estonia announced closure of its land border crossings from December 1; AFP witnessed the Narva crossing closing on November 30 evening.",
+          "sourceIds": [
+            "ee-r",
+            "ee-a",
+            "ee-b"
+          ]
+        },
+        {
+          "text": "The stated security rationale includes an alleged attempted sabotage incident at an Estonian defense company.",
+          "sourceIds": [
+            "ee-a",
+            "ee-b"
+          ]
+        },
+        {
+          "text": "The restrictions affect five road crossing points and are intended to last at least six months before reassessment.",
+          "sourceIds": [
+            "ee-a",
+            "ee-b"
+          ]
+        },
+        {
+          "text": "Officials on both sides acknowledge that the restrictions will affect people with family connections across the border.",
+          "sourceIds": [
+            "ee-r",
+            "ee-a",
+            "ee-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: is closing all road crossings without exceptions a necessary and proportionate security response or an unjustified hostile policy? Position A: Taro, reported by ERR, cites alleged Russian sabotage and says exceptions would compromise the measure; he proposes consultation centers to mitigate hardships. Position B: Peskov, reported by Reuters, considers the closure unfriendly and predicts harm to families on both sides; Moscow denies involvement in the attempted arson.",
+          "sourceIds": [
+            "ee-a",
+            "ee-b"
+          ]
+        },
+        {
+          "text": "AFP independently observed the Narva gates closing and interviewed residents facing hardship. That supports the mobility concern, but does not independently establish the Russian intelligence attribution or whether the closure is necessary to reduce the threat. Both sides acknowledge civilian disruption.",
+          "sourceIds": [
+            "ee-r",
+            "ee-a",
+            "ee-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Independent determination of responsibility for the alleged sabotage.",
+        "Whether the border restrictions mitigate the stated security risks and how long they last.",
+        "Extent of family separation and effectiveness of mitigation measures."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Estonia's security service attributes the attempted arson to Russian military intelligence.",
+          "sourceIds": [
+            "ee-a",
+            "ee-b"
+          ],
+          "reason": "Official attribution disputed by Moscow; underlying evidence not independently established by selected reports."
+        },
+        {
+          "text": "Moscow characterizes Estonia's policy as hostile rather than necessary.",
+          "sourceIds": [
+            "ee-b"
+          ],
+          "reason": "Political characterization, not independent evidence that the security threat is absent."
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-01T07:57:29.952Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Research session completed 2026-12-01T07:57:29.952Z; article access and retrieval times record session completion, not historical captures. Nine actual publisher pages inspected for headline, newsroom, genre, free readability and original dates; AP date corroborated by dated AP syndication, not counted independently. Exact time retained only when supported. No archive captures or fingerprints verified; current pages may have been edited after cutoff, and no later facts intentionally incorporated. ERR article timestamp decoded from page. Prior edition event IDs checked; these are distinct developments, not the previous MSF incident or general Ukraine-war coverage. X observation session on 2026-12-01T07:57:29.952Z: native X searches for Gaza ISF Qassem, Duterte ICC and Estonia Narva border with since/until dates returned DisabledError. Wider web searches used relevant names, event terms, status and pic.twitter.com, including adjacent dates. Gaza: Ahram lead was inaccessible (403); Al Manassa reproduction https://manassa.news/en/news/35203 published November 30 14:38 contains identifiable posts but direct pages returned 403 and all three are out of window: https://x.com/IsraelMFA/status/2127132031926620558 decoded 2026-11-29T20:06:11.270Z, https://x.com/hazimGaza/status/2127147300661219576 decoded 2026-11-29T21:06:51.620Z, https://x.com/nmladenov/status/2127143285227753719 decoded 2026-11-29T20:50:54.266Z; all November 29 Paris. Further Mladenov/Qassem/Board of Peace searches produced no eligible in-window post with verifiable content. Duterte: wider searches for ICC trial, Duterte, supporters, status and Twitter identified two TV5 reproductions, https://news.tv5.com.ph/breaking/read/malacanang-duterte-icc-trial-marks-start-of-true-justice-for-both-parties (November 30 18:11 Philippine local display) and https://news.tv5.com.ph/national/read/victims-kin-dismayed-as-duterte-denies-charges-at-icc (November 30 21:52 Philippine local display); both before Paris cutoff, no visible later update. Exact original URLs https://x.com/TV5NewsPH/status/2127253433275273459 and https://x.com/TV5NewsPH/status/2127379981793943894 returned 403; reproductions identify account and content. Snowflake timestamps respectively 2026-11-30T04:08:35.607Z (05:08 Paris) and 2026-11-30T12:31:27.125Z (13:31 Paris). Older May/September posts excluded. These two examples are from one account and not representative of the platform. Estonia: wider searches for Narva, Michal, Tsahkna, Russian border closure and status/pic.twitter.com yielded statements reproduced without exact status links; https://commandeleven.com/estonia-closes-russia-border/ offered a profile link rather than a verifiable post. Earlier November 15 material was outside the X window. No usable Estonia example established. Current reproductions are not preserved cutoff captures; undetected edits possible. No suitable historical daily trend/volume evidence for any of the three stories; xAttention omitted independently. xDiscourse retained only for Duterte. X was not used for journalistic facts."
+  }
+}
