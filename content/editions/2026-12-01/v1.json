@@ -1,0 +1,606 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-01",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-01T22:59:59Z",
+  "recordedAt": "2026-12-02T07:24:50.098Z",
+  "kind": "daily",
+  "selectionSummary": "Editorial selection based on cross-border impact, breadth of independent coverage and lasting institutional significance: a UN investigation into conduct of war, Russia's infrastructure campaign in Ukraine, and US scrutiny of the global AI chip supply chain.",
+  "snapshot": {
+    "summary": "Military necessity, civilian protection and technology security are contested across three internationally consequential developments.",
+    "connections": [
+      "The two conflict stories concern the claimed military purpose of actions with civilian consequences; an investigation and observed damage carry different evidentiary weight from official denials.",
+      "The semiconductor hearing concerns competing approaches to national security and economic leadership, not a determination of individual wrongdoing."
+    ],
+    "uncertainties": [
+      "Legal accountability and compliance with ceasefire arrangements in Lebanon.",
+      "The purpose of individual infrastructure strikes and Ukraine's ability to maintain basic services.",
+      "Congressional findings and future export rules."
+    ]
+  },
+  "stories": [
+    {
+      "id": "lebanon-un-investigation-2026-12-01",
+      "eventId": "me-lebanon-un-war-crimes-investigation-2026",
+      "title": "UN investigation finds grounds for war-crime allegations in Lebanon; Israel rejects conclusions",
+      "summary": "The UN human rights office released an assessment of fighting between March and June, identifying grounds for alleging serious violations by Israel and Hezbollah. Investigators argued that extensive destruction and displacement in southern Lebanon exceeded military necessity; Israel rejected the findings. The assessment is not a court judgment.",
+      "whyItMatters": "The findings could inform accountability proceedings, reparations and negotiations over the fragile Israel–Lebanon ceasefire.",
+      "region": "Middle East",
+      "tags": [
+        "Lebanon",
+        "Israel",
+        "Hezbollah",
+        "United Nations",
+        "humanitarian law",
+        "accountability"
+      ],
+      "selectionRationale": "Extensive documented civilian consequences and an international investigative process with implications for regional diplomacy and legal accountability.",
+      "evidenceNote": "Reuters and AP describe the same UN investigation and therefore corroborate the existence and content of its findings, not separate forensic investigations. Israel's response is reported by an independent Times of Israel reporter. The UN office acknowledged it did not obtain Israeli cooperation.",
+      "articles": [
+        {
+          "id": "lb-r",
+          "role": "reference",
+          "headline": "UN says it believes Israel may have committed crimes against humanity in Lebanon",
+          "url": "https://apnews.com/article/israel-un-lebanon-war-crimes-humanity-d0929ea4a3ae6535abea25f3bd1d3b8c",
+          "publishedAt": "2026-12-01",
+          "genre": "Original AP reporting by Jamey Keaten and Abby Sewell",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Associated Press",
+            "domain": "apnews.com",
+            "country": "United States",
+            "ownership": "Associated Press cooperative",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Findings and competing accounts",
+            "rationale": "Explains the nonbinding assessment and reports Israeli military arguments and Lebanese response."
+          },
+          "summary": "The rights office alleges violations by both sides; an Israeli military official describes intelligence-based demolition approvals.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-02T07:24:50.098Z",
+            "method": "research-tool",
+            "note": "Article body accessible without payment or login in research reader. Original date corroborated by dated AP dispatch at https://www.theweek.in/wire-updates/international/2026/12/01/un-says-it-believes-israel-may-have-committed-crimes-against-humanity-in-lebanon1.amp.html; not counted as another source."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-02T07:24:50.098Z",
+            "contentHash": null,
+            "evidenceNote": "Publisher or identified syndication page inspected in session ending at recordedAt; session completion timestamp, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "lb-a",
+          "role": "contrast_a",
+          "headline": "Israel committed war crimes of murder and forcible transfer in Lebanon, UN investigation says",
+          "url": "https://www.reuters.com/world/middle-east/israel-committed-war-crimes-murder-forcible-transfer-lebanon-un-investigation-2026-12-01/",
+          "publishedAt": "2026-12-01T09:02:00Z",
+          "genre": "Original Reuters report by Emma Farge and Maya Gebeily",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "thomson-reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Investigators' legal and factual findings",
+            "rationale": "Foregrounds the investigators' evidence that widespread destruction was not militarily necessary; includes Israeli rejection."
+          },
+          "summary": "The UN team interviewed more than 350 people and used specialist analysis. It found evidence of unlawful activity by both parties and called for criminal investigations.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-02T07:24:50.098Z",
+            "method": "research-tool",
+            "note": "Article body accessible without payment or login in research reader. Publication timestamp displayed in UTC."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-02T07:24:50.098Z",
+            "contentHash": null,
+            "evidenceNote": "Publisher or identified syndication page inspected in session ending at recordedAt; session completion timestamp, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "lb-b",
+          "role": "contrast_b",
+          "headline": "Israel rejects report on possible war crimes in Lebanon as ‘UN slop’ that encourages terror",
+          "url": "https://www.timesofisrael.com/liveblog_entry/israel-rejects-report-on-possible-war-crimes-in-lebanon-as-un-slop-that-encourages-terror/",
+          "publishedAt": "2026-12-01",
+          "genre": "Original live news entry by diplomatic reporter Lazar Berman",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "The Times of Israel",
+            "domain": "timesofisrael.com",
+            "country": "Israel",
+            "ownership": "Privately owned Times of Israel",
+            "ownershipGroup": "times-of-israel",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Israeli government's rejection",
+            "rationale": "Reports the Foreign Ministry's defense of its military conduct and accusation that the assessment is biased."
+          },
+          "summary": "The ministry rejects the conclusions, argues that Israel is defending itself, and says the report impedes peace efforts.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-02T07:24:50.098Z",
+            "method": "research-tool",
+            "note": "Article body accessible without payment or login in research reader. Standalone dated live entry, December 1 at 12:31 pm; date precision retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-02T07:24:50.098Z",
+            "contentHash": null,
+            "evidenceNote": "Publisher or identified syndication page inspected in session ending at recordedAt; session completion timestamp, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "The UN human rights office released an investigation alleging war crimes in the Lebanon conflict and possible crimes against humanity by Israel.",
+          "sourceIds": [
+            "lb-r",
+            "lb-a",
+            "lb-b"
+          ]
+        },
+        {
+          "text": "The investigation identified Hezbollah's use of civilian areas for military activity but considered the scale of Israeli destruction and displacement unjustified by that presence.",
+          "sourceIds": [
+            "lb-r",
+            "lb-a"
+          ]
+        },
+        {
+          "text": "Israeli officials rejected the investigation's conclusions and defended their operations as lawful.",
+          "sourceIds": [
+            "lb-r",
+            "lb-a",
+            "lb-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: was Israel's extensive destruction and displacement in southern Lebanon justified by military necessity? Position A: UN investigators, foregrounded by Reuters, argue it was not, citing interviews, specialist analysis and destruction after areas were under Israeli control. Position B: Israel's Foreign Ministry, reported by The Times of Israel, rejects the conclusions and maintains that Israel's defensive operations comply with international law. AP also reports a military official's argument that structures contained Hezbollah infrastructure and demolitions were subject to intelligence-based approval.",
+          "sourceIds": [
+            "lb-a",
+            "lb-b",
+            "lb-r"
+          ]
+        },
+        {
+          "text": "The UN report supplies a documented evidentiary basis for its assessment; the Israeli rejection is not equivalent counter-evidence. The reports converge on the existence of the assessment and official disagreement, not on legal culpability. The UN also identified alleged Hezbollah violations, contrary to the ministry's suggestion that the group escaped criticism.",
+          "sourceIds": [
+            "lb-a",
+            "lb-b",
+            "lb-r"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether prosecutors pursue cases and courts establish individual responsibility.",
+        "Whether additional military records or witness evidence become available.",
+        "Implementation of the ceasefire and return of displaced residents."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Israel's military maintains that extensive demolitions were necessary to eliminate Hezbollah infrastructure.",
+          "sourceIds": [
+            "lb-r",
+            "lb-b"
+          ],
+          "reason": "Military assertion; evidence for necessity at each site not independently established by selected reporting."
+        },
+        {
+          "text": "The UN assessment identifies possible crimes against humanity.",
+          "sourceIds": [
+            "lb-r",
+            "lb-a"
+          ],
+          "reason": "Investigative finding, not a final criminal judgment; the legal elements and individual responsibility require adjudication."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A UN Human Rights post reproduced in contemporaneous Times of Israel coverage, rather than accessed directly on X, emphasizes the investigators' view that Hezbollah's presence did not justify the scale of destruction. This is the institution's framing, not independent evidence or a platform-wide measure.",
+        "examples": [
+          "https://x.com/UNHumanRights/status/2127755094670135549"
+        ]
+      }
+    },
+    {
+      "id": "ukraine-infrastructure-strikes-2026-12-01",
+      "eventId": "eu-russia-ukraine-war-2022",
+      "title": "Russian strikes disrupt Ukrainian infrastructure amid competing explanations of military purpose",
+      "summary": "Russian attacks on December 1 damaged residential buildings and infrastructure in Ukraine, causing civilian deaths and disruption to basic services. Ukraine's president described the infrastructure campaign as an attempt to break the country; Russia's defense ministry said its overnight attacks were directed at facilities supporting military activity. The UK reported damage to its ambassador's residence but did not consider it deliberately targeted.",
+      "whyItMatters": "Damage to civilian services in winter and risks to diplomatic premises compound European security concerns while negotiations remain stalled.",
+      "region": "Europe",
+      "tags": [
+        "Ukraine",
+        "Russia",
+        "infrastructure",
+        "civilian protection",
+        "NATO",
+        "diplomacy"
+      ],
+      "selectionRationale": "Significant damage during the continuing interstate war, with cross-border security and humanitarian consequences.",
+      "evidenceNote": "The contrasting claims address the broader infrastructure campaign on December 1. The overnight Russian ministry account is not a claim about every later Kyiv strike. No conclusion about targeting specific civilians is inferred from damage alone.",
+      "articles": [
+        {
+          "id": "uk-r",
+          "role": "reference",
+          "headline": "UK ambassador’s Kyiv residence damaged amid Russian missile and drone strikes",
+          "url": "https://www.theguardian.com/world/2026/dec/01/russia-launches-mass-missile-and-drone-strikes-on-ukraine",
+          "publishedAt": "2026-12-01T11:02:00Z",
+          "genre": "Original Guardian reporting by Peter Beaumont, Aletha Adu and Kiran Stacey",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "The Guardian",
+            "domain": "theguardian.com",
+            "country": "United Kingdom",
+            "ownership": "Guardian Media Group / Scott Trust",
+            "ownershipGroup": "guardian-media-group",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Civilian and diplomatic consequences",
+            "rationale": "Reports damage and service interruptions, the British government's assessment and Russian military account."
+          },
+          "summary": "UK officials say staff were safe and the residence was apparently damaged incidentally. Ukrainian officials report outages and civilian harm.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-02T07:24:50.098Z",
+            "method": "research-tool",
+            "note": "Article body accessible without payment or login in research reader. First published 06:02 EST, updated 07:51 EST, both before cutoff."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-02T07:24:50.098Z",
+            "contentHash": null,
+            "evidenceNote": "Publisher or identified syndication page inspected in session ending at recordedAt; session completion timestamp, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-a",
+          "role": "contrast_a",
+          "headline": "Russia wants to 'break' Ukraine as strikes hit infrastructure, Zelenskiy says",
+          "url": "https://www.reuters.com/world/europe/kyiv-closes-bridges-traffic-ukraine-prepares-russian-strikes-2026-12-01/",
+          "publishedAt": "2026-12-01T08:25:00Z",
+          "genre": "Original Reuters reporting by Lina Golovnya and Daniel Flynn",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "thomson-reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Ukraine's coercion assessment",
+            "rationale": "Highlights Zelenskyy's argument that Russia seeks to undermine Ukrainian resilience by targeting transport and essential services."
+          },
+          "summary": "Kyiv describes repeated attacks as coercive and calls for more air defense support; Reuters reports damage to housing and utilities.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-02T07:24:50.098Z",
+            "method": "research-tool",
+            "note": "Article body accessible without payment or login in research reader. Publication timestamp displayed UTC; current version includes later same-day statements. Only corroborated same-day facts retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-02T07:24:50.098Z",
+            "contentHash": null,
+            "evidenceNote": "Publisher or identified syndication page inspected in session ending at recordedAt; session completion timestamp, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-b",
+          "role": "contrast_b",
+          "headline": "Destroyed power substations, locomotives, depot: results of Russia’s overnight strike",
+          "url": "https://tass.com/politics/2227251",
+          "publishedAt": "2026-12-01",
+          "genre": "Original TASS news compilation of official statements",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "TASS",
+            "domain": "tass.com",
+            "country": "Russia",
+            "ownership": "Russian state news agency",
+            "ownershipGroup": "tass",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Russian military's claimed target rationale",
+            "rationale": "Foregrounds the defense ministry's claim that affected infrastructure supported military industry and cargo, while including some Ukrainian damage reports."
+          },
+          "summary": "The ministry describes overnight attacks as directed at military-support infrastructure. TASS also reports Ukrainian authorities' accounts of damage.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-02T07:24:50.098Z",
+            "method": "research-tool",
+            "note": "Article body accessible without payment or login in research reader. December 1 dateline; year established by contemporary surrounding coverage and matching December 1 ministry account in Guardian; no verified clock timezone."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-02T07:24:50.098Z",
+            "contentHash": null,
+            "evidenceNote": "Publisher or identified syndication page inspected in session ending at recordedAt; session completion timestamp, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Russian attacks on December 1 damaged infrastructure in Ukraine, including energy facilities.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Ukrainian officials reported residential damage and civilian harm in Kyiv.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a"
+          ]
+        },
+        {
+          "text": "Russia's defense ministry described its overnight energy and transport attacks as targeting facilities used to support military operations.",
+          "sourceIds": [
+            "uk-r",
+            "uk-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: is the infrastructure campaign principally a means of coercing Ukraine through civilian deprivation or an operation against military-support infrastructure? Position A: Zelenskyy, quoted by Reuters, sees an effort to undermine Ukrainian society by disrupting essential services and transport during winter. Position B: the Russian defense ministry, foregrounded by TASS, characterizes the overnight operations as attacks on infrastructure serving military production and logistics. This is a dispute about the broader campaign's purpose, not identical claims about every strike.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "The Guardian and Reuters corroborate residential and infrastructure damage; Guardian also reports Russia's stated rationale. Civilian harm is documented, while specific military use, intent and legality are not established for every target. The different overnight and daytime reporting windows do not independently establish a contradiction about individual incidents.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Full damage and duration of service interruptions.",
+        "Whether specific targets met military-objective and proportionality requirements.",
+        "Future negotiations and defensive assistance."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Russia's defense ministry says affected infrastructure supported Ukrainian military production and logistics.",
+          "sourceIds": [
+            "uk-r",
+            "uk-b"
+          ],
+          "reason": "Military use of each facility not independently established."
+        },
+        {
+          "text": "Zelenskyy attributes the infrastructure campaign to a Russian intention to break Ukraine.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a"
+          ],
+          "reason": "Attribution of strategic intent; documented damage does not independently prove every claimed purpose."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A Zelenskyy post reproduced in contemporaneous AFP coverage hosted by The Citizen, rather than accessed directly on X, foregrounds the emergency response and assistance to injured residents. This is an official account's public framing, not independent verification or a measure of opinion.",
+        "examples": [
+          "https://x.com/ZelenskyyUa/status/2127723866503929991"
+        ]
+      }
+    },
+    {
+      "id": "nvidia-congress-export-controls-2026-12-01",
+      "eventId": "gl-nvidia-leadership-export-controls-2026",
+      "title": "Nvidia chief faces Congress as chip export policy divides officials and industry",
+      "summary": "Nvidia chief executive Jensen Huang appeared for closed-door questioning in Congress over national security and export compliance. In prepared remarks he defended company compliance and argued that US technology should compete internationally within security limits. House Foreign Affairs chair Brian Mast advocated a more restrictive approach toward advanced chip sales to China. The interview was ongoing at the Paris cutoff.",
+      "whyItMatters": "Nvidia's position in global AI computing makes US export policy consequential for technology competition, security and international supply chains.",
+      "region": "Global / North America",
+      "tags": [
+        "Nvidia",
+        "United States",
+        "China",
+        "AI",
+        "semiconductors",
+        "export controls"
+      ],
+      "selectionRationale": "Congressional scrutiny of a central supplier of global AI computing technology, with potentially lasting consequences for international export rules.",
+      "evidenceNote": "Only prepared statements and pre-interview reporting are used. Later accounts of the nearly 12-hour interview and lawmakers' post-interview assessments fall outside the Paris cutoff and are excluded.",
+      "articles": [
+        {
+          "id": "nv-r",
+          "role": "reference",
+          "headline": "Nvidia CEO Jensen Huang says he doesn't believe he provided sensitive information to Alice Huang",
+          "url": "https://abcnews.com/Politics/cross-party-bickering-precedes-nvidia-ceo-jensen-huangs/story?id=138536744",
+          "publishedAt": "2026-12-01",
+          "genre": "Original ABC News report by Lauren Peller, Lalee Ibssa and Sarah Beth Hensley",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "ABC News",
+            "domain": "abcnews.com",
+            "country": "United States",
+            "ownership": "Disney / ABC News",
+            "ownershipGroup": "disney-abc",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Congressional questioning and CEO statements",
+            "rationale": "Reports the prepared remarks and lawmakers' stated questions before the interview."
+          },
+          "summary": "Huang denies believing Alice Huang was an intelligence asset and asserts compliance; lawmakers seek answers about possible diversion and information exposure.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-02T07:24:50.098Z",
+            "method": "research-tool",
+            "note": "Article body accessible without payment or login in research reader. December 1 11:10 AM displayed; date precision retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-02T07:24:50.098Z",
+            "contentHash": null,
+            "evidenceNote": "Publisher or identified syndication page inspected in session ending at recordedAt; session completion timestamp, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "nv-a",
+          "role": "contrast_a",
+          "headline": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+          "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+          "publishedAt": "2026-12-01T15:21:00Z",
+          "genre": "Original Verge news report with prepared statement by Emma Roth",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "The Verge",
+            "domain": "theverge.com",
+            "country": "United States",
+            "ownership": "Vox Media",
+            "ownershipGroup": "vox-media",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Huang's competitive technology strategy",
+            "rationale": "Publishes the CEO's prepared position on export policy and compliance; not an endorsement by the newsroom."
+          },
+          "summary": "Huang argues that international adoption of US infrastructure can strengthen US leadership and that overly restrictive sales policies may benefit Chinese competitors; he accepts national-security limits.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-02T07:24:50.098Z",
+            "method": "research-tool",
+            "note": "Article body accessible without payment or login in research reader. Publication date and time displayed UTC."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-02T07:24:50.098Z",
+            "contentHash": null,
+            "evidenceNote": "Publisher or identified syndication page inspected in session ending at recordedAt; session completion timestamp, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "nv-b",
+          "role": "contrast_b",
+          "headline": "US lawmaker says he opposes Nvidia aiding China as Huang faces Congress",
+          "url": "https://www.marketscreener.com/news/us-lawmaker-says-he-opposes-nvidia-aiding-china-as-huang-faces-congress-ce7851dfd18ff42d",
+          "publishedAt": "2026-12-01",
+          "genre": "Original Reuters video-news report and transcript syndicated by MarketScreener",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Reuters (via MarketScreener)",
+            "domain": "marketscreener.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters (originating newsroom)",
+            "ownershipGroup": "thomson-reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Mast's restrictive security approach",
+            "rationale": "Foregrounds the committee chair's direct remarks opposing advanced chip sales to China because of military and security risks."
+          },
+          "summary": "Mast argues that Nvidia should not assist Chinese technology development and that export controls are necessary to safeguard US security.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-02T07:24:50.098Z",
+            "method": "research-tool",
+            "note": "Article body accessible without payment or login in research reader. Body and transcript visible; login prompt for managing articles, no login used. Host dates dispatch Dec 1 at 13:19 EST (18:19 UTC); original date clear, syndication time not assumed to be original wire time."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-02T07:24:50.098Z",
+            "contentHash": null,
+            "evidenceNote": "Publisher or identified syndication page inspected in session ending at recordedAt; session completion timestamp, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Huang appeared for closed-door congressional questioning on December 1.",
+          "sourceIds": [
+            "nv-r",
+            "nv-a",
+            "nv-b"
+          ]
+        },
+        {
+          "text": "Lawmakers raised concerns about advanced chip exports to China and the adequacy of safeguards.",
+          "sourceIds": [
+            "nv-r",
+            "nv-b"
+          ]
+        },
+        {
+          "text": "Huang's prepared remarks assert that Nvidia complied with US export-control laws and deny knowingly assisting prohibited diversion.",
+          "sourceIds": [
+            "nv-r",
+            "nv-a"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should US security policy favor broad international adoption of Nvidia technology within regulatory limits or a more restrictive approach to sales to China? Position A: Huang, whose prepared remarks The Verge publishes, argues that excessive restrictions create opportunities for Chinese competitors and that US infrastructure dominance serves national interests. Position B: House Foreign Affairs chair Mast, interviewed by Reuters, argues that advanced chips could strengthen China's military and that Nvidia leadership should not work to sell chips to China.",
+          "sourceIds": [
+            "nv-a",
+            "nv-b"
+          ]
+        },
+        {
+          "text": "Both positions invoke US national security but assign different weight to the risks of sales and restrictions. ABC documents the actual questioning and competing compliance concerns. The available reporting does not establish whether earlier transactions violated law or which approach best protects US leadership.",
+          "sourceIds": [
+            "nv-r",
+            "nv-a",
+            "nv-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Interview findings and any transcript release.",
+        "Whether restricted chips were diverted or sensitive information exposed.",
+        "Future export-control legislation and enforcement."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Huang asserts Nvidia complied with all applicable export and security laws and that he did not knowingly provide sensitive information.",
+          "sourceIds": [
+            "nv-r",
+            "nv-a"
+          ],
+          "reason": "Self-reported belief and compliance assertion; investigation not resolved at cutoff."
+        },
+        {
+          "text": "Mast raises concerns that Nvidia may have facilitated circumvention of export controls.",
+          "sourceIds": [
+            "nv-r",
+            "nv-b"
+          ],
+          "reason": "Questions raised before interview, not a finding of violation."
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-02T07:24:50.098Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Research session completed 2026-12-02T07:24:50.098Z; article checks record session completion, not immutable historical captures. Actual article bodies and original newsrooms inspected. AP date corroborated by dated AP syndication; Reuters MarketScreener report attributed to Reuters, not treated as an independent outlet in addition to Reuters. Exact clock time retained only for verified publisher timestamps. TASS search index had inconsistent relative-year metadata; page December 1 dateline and identical contemporaneous ministry account in Guardian corroborate the 2026 date. Excluded post-cutoff Nvidia interview conclusion in updated TIME, AP and Reuters accounts; used pre-interview coverage and Reuters video report instead. Al Jazeera mixed-source Ukraine report not selected. No archive captures or content fingerprints; current pages may have changed. X observation session 2026-12-02T07:24:50.098Z: native X search for Zelensky OR Nvidia OR Peled since:2026-12-01 until:2026-12-02 returned inaccessible; wider web searches used UN report Lebanon Peled, Zelensky Kyiv strikes and Nvidia Huang Congress/Mast with pic.twitter.com and December 1. Lebanon: contemporaneous https://www.timesofisrael.com/un-says-israel-hezbollah-may-have-committed-war-crimes-in-lebanon-war/ (Dec 1 4:30 pm) reproduces identifiable UNHumanRights post https://x.com/UNHumanRights/status/2127755094670135549; direct status inaccessible, Snowflake decoded 2026-12-01T13:22:01.004Z (14:22 Paris). This mixed-agency article used only for X reproduction, not a selected news article. Ukraine: AFP reproduction https://www.citizen.co.za/news/news-world/five-killed-as-russia-launches-daytime-missile-attack-on-kyiv/ (Dec 1 3:25 pm local display) links https://x.com/ZelenskyyUa/status/2127723866503929991; direct status inaccessible, Snowflake decoded 2026-12-01T11:17:55.629Z (12:17 Paris). Both reproductions dated before cutoff with no visible later additions to post excerpts; undetected edits possible. Nvidia: Yahoo liveblog and DiarioBitcoin reproduction leads returned inaccessible on opening; no eligible exact original post with inspected content from these leads. No post timestamp exclusions were established for Nvidia; earlier November material is outside the X window. No historical daily volume signal established for any story; xAttention omitted, xDiscourse retained independently for two stories. X not used to establish journalistic facts."
+  }
+}
