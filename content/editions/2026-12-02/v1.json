@@ -1,0 +1,606 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-02",
+  "cutoff": "2026-12-02T22:59:59Z",
+  "recordedAt": "2026-12-03T07:59:13.120Z",
+  "kind": "daily",
+  "timezone": "Europe/Paris",
+  "selectionSummary": "Selected distinct developments for cross-border security and escalation risk, scale of humanitarian consequences, and systemic economic and energy effects, alongside independent coverage and lasting policy significance. NATO deliberations, Sudan mediation and US-Iran economic confrontation qualify on these criteria; this is editorial selection, not an objective global ranking.",
+  "snapshot": {
+    "summary": "Three international policy disputes test whether coercion, external involvement or defensive restraint can reduce conflict without imposing greater costs on civilians.",
+    "connections": [
+      "NATO's debate and the Gulf confrontation expose the risk of conflict crossing national borders.",
+      "Sudan mediation and the Iran blockade illustrate how external powers' choices can affect civilian welfare."
+    ],
+    "uncertainties": [
+      "No new NATO interception policy was agreed; Sudan's replacement mediation pathway and the effect of sanctions on Iran's negotiating choices remain uncertain."
+    ]
+  },
+  "stories": [
+    {
+      "id": "nato-ukraine-interception-2026-12-02",
+      "eventId": "eu-russia-ukraine-war-2022",
+      "title": "NATO divided over Polish and Ukrainian proposal to intercept threats over Ukraine",
+      "summary": "At a Brussels meeting of NATO foreign ministers, Poland urged examination of Ukraine's proposal to intercept incoming Russian threats outside allied airspace. Germany argued for keeping NATO defence within allied borders. US Secretary of State Marco Rubio warned of the risks of the war spreading, while NATO Secretary General Mark Rutte said no consensus existed on the proposal.",
+      "whyItMatters": "The debate could change the geographical scope of NATO defensive action and affect the risk of direct confrontation between Russia and the alliance.",
+      "region": "Europe / transatlantic",
+      "tags": [
+        "NATO",
+        "Ukraine",
+        "Russia",
+        "Poland",
+        "Germany",
+        "European security",
+        "diplomacy"
+      ],
+      "selectionRationale": "Potential consequences for collective defence and escalation involving nuclear-armed powers.",
+      "evidenceNote": "The proposals concern possible future action, not an approved policy. The Guardian liveblog is used only for its own NATO reporting; individual member positions are not treated as an alliance decision.",
+      "articles": [
+        {
+          "id": "na-r",
+          "role": "reference",
+          "headline": "Russian drone strikes near Kyiv’s German embassy as eight killed in attacks on Ukraine’s capital –as it happened",
+          "url": "https://www.theguardian.com/world/live/2026/dec/02/nato-mark-rutte-russia-ukraine-us-marc-rubio-france-latvia-poland-europe-latest-updates",
+          "publishedAt": "2026-12-02T08:41:00Z",
+          "genre": "Original live reporting (Jakub Krupa and Tom Ambrose)",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "The Guardian",
+            "domain": "theguardian.com",
+            "country": "United Kingdom",
+            "ownership": "Guardian Media Group / Scott Trust",
+            "ownershipGroup": "guardian-media-group",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Meeting and decision status",
+            "rationale": "Own liveblog entries on Rubio, Rutte and the proposal establish the status of deliberations."
+          },
+          "summary": "Reports ministerial deliberations and Rutte's statement that allies had not reached agreement on the interception proposal.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-03T07:59:13.120Z",
+            "method": "research-tool",
+            "note": "Article body inspected without payment or login in research reader. First published 03:41 EST; last update 12:07 EST on December 2. Only original, relevant pre-cutoff entries used."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-03T07:59:13.120Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current readable page, not an immutable cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "na-a",
+          "role": "contrast_a",
+          "headline": "Rubio warns against widening the Ukraine war as Poland seeks missile shootdowns at NATO",
+          "url": "https://apnews.com/article/nato-russia-poland-missiles-shootdown-sikorski-846ef3c9c20a771d0ebff57d53e177f9",
+          "publishedAt": "2026-12-02",
+          "genre": "Original AP report (Lorne Cook)",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Associated Press",
+            "domain": "apnews.com",
+            "country": "United States",
+            "ownership": "Nonprofit news cooperative",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Consider cross-border defence",
+            "rationale": "Documents Poland's argument for assessing possible interception outside allied airspace, while reporting reservations."
+          },
+          "summary": "Poland seeks a review of the Ukrainian proposal after incursions; Rubio indicates conditional openness to individual defensive action coordinated with Kyiv.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-03T07:59:13.120Z",
+            "method": "research-tool",
+            "note": "Article body inspected without payment or login in research reader. Original article and dated same-day AP syndication inspected; no original clock time retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-03T07:59:13.120Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current readable page, not an immutable cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "na-b",
+          "role": "contrast_b",
+          "headline": "Rubio warns of Russia-Ukraine war spillover with 'unimaginable' dangers",
+          "url": "https://www.reuters.com/world/europe/rubio-warns-russia-ukraine-war-spillover-with-unimaginable-dangers-2026-12-02/",
+          "publishedAt": "2026-12-02",
+          "genre": "Original Reuters news dispatch",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom / international",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "thomson-reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Limit NATO defence to allied territory",
+            "rationale": "Quotes German and Swedish reservations about the geographic and legal scope of defensive action."
+          },
+          "summary": "Germany urges continued territorial defence of alliance members; Sweden raises legal concerns. Other ministers remain willing to consider the proposal.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-03T07:59:13.120Z",
+            "method": "research-tool",
+            "note": "Article body inspected without payment or login in research reader. December 2 dateline and UTC date displayed; original clock time not asserted separately from updated display."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-03T07:59:13.120Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current readable page, not an immutable cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "NATO foreign ministers met in Brussels on December 2 and discussed whether Russian threats could be intercepted over Ukraine.",
+          "sourceIds": [
+            "na-r",
+            "na-a",
+            "na-b"
+          ]
+        },
+        {
+          "text": "Rutte said the proposal lacked alliance consensus.",
+          "sourceIds": [
+            "na-r",
+            "na-a",
+            "na-b"
+          ]
+        },
+        {
+          "text": "Rubio warned that the conflict could spread beyond Ukraine.",
+          "sourceIds": [
+            "na-r",
+            "na-a",
+            "na-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should allies actively consider interception outside NATO territory to protect member states? Position A: Polish Foreign Minister Radoslaw Sikorski, reported by AP, supports examining Kyiv's proposal for feasibility after incursions into Poland; Finland is open to consideration. Position B: German Foreign Minister Johann Wadephul, quoted by Reuters, argues NATO should limit its defence to allied territory; Sweden raises legal complications.",
+          "sourceIds": [
+            "na-a",
+            "na-b"
+          ]
+        },
+        {
+          "text": "The outlets report positions of officials rather than adopting those positions themselves. Both camps seek protection of allied territory but differ over means and geographic scope. The reporting establishes a debate without consensus, not an authorization or evidence that either option would reduce escalation.",
+          "sourceIds": [
+            "na-r",
+            "na-a",
+            "na-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether individual allies would take action outside NATO territory.",
+        "Legal and operational feasibility of the proposal and its effect on escalation.",
+        "Future Russian actions and diplomatic negotiations."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Polish officials characterize previous Russian incursions as deliberate provocation.",
+          "sourceIds": [
+            "na-a",
+            "na-b"
+          ],
+          "reason": "The incursions prompted debate, but the intention behind them has not been independently established by these accounts."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "In posts reproduced by POV International rather than accessed directly on X, @front_ukrainian emphasizes Rubio's warning about wider war, while NATO stresses continued support and Ukraine's negotiating strength. These are complementary emphases from two accounts, not a measure of public opinion.",
+        "examples": [
+          "https://x.com/front_ukrainian/status/2128070740830240813",
+          "https://x.com/NATO/status/2128064773870735586"
+        ]
+      }
+    },
+    {
+      "id": "sudan-quad-uae-withdrawal-2026-12-02",
+      "eventId": "af-sudan-civil-war-2023",
+      "title": "UAE leaves Sudan peace mediation group amid scrutiny of its role in the war",
+      "summary": "The United Arab Emirates announced its immediate departure from the Quad mediation group, which also includes the United States, Saudi Arabia and Egypt. Abu Dhabi cited disagreement over ceasefire and political-transition priorities and described its role as humanitarian. Independent reporting notes longstanding allegations of Emirati support for the Rapid Support Forces, which the UAE denies. Washington urged continued efforts toward a humanitarian truce.",
+      "whyItMatters": "Sudan's war has caused a vast displacement and humanitarian emergency. The loss of a mediator with influence over the conflict could alter ceasefire prospects and regional diplomacy.",
+      "region": "Africa / Middle East",
+      "tags": [
+        "Sudan",
+        "UAE",
+        "RSF",
+        "Quad",
+        "humanitarian crisis",
+        "mediation"
+      ],
+      "selectionRationale": "Mass displacement and severe humanitarian harm, with direct involvement of several regional and global powers.",
+      "evidenceNote": "The Quad is the Sudan mediation grouping, not the Indo-Pacific Quad. The UAE announcement is established; its description of its own role is disputed. Evidence of support and intent behind the withdrawal are separate questions.",
+      "articles": [
+        {
+          "id": "su-r",
+          "role": "reference",
+          "headline": "UAE pulls out of Sudan peace group as efforts to end war falter",
+          "url": "https://www.reuters.com/world/middle-east/uae-withdraws-quad-grouping-set-up-end-war-sudan-2026-12-02/",
+          "publishedAt": "2026-12-02",
+          "genre": "Original Reuters news dispatch (Tala Ramadan and Jana Choukeir)",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom / international",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "thomson-reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Withdrawal and mediation status",
+            "rationale": "Reports the withdrawal, reactions and allegations of involvement with the RSF."
+          },
+          "summary": "Describes the immediate exit and the difficulties of negotiating a settlement, noting allegations and Emirati denial.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-03T07:59:13.120Z",
+            "method": "research-tool",
+            "note": "Article body inspected without payment or login in research reader. December 2 dateline inspected; date precision retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-03T07:59:13.120Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current readable page, not an immutable cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "su-a",
+          "role": "contrast_a",
+          "headline": "UAE withdraws from Sudan Quad mediation group, blaming inability to find consensus",
+          "url": "https://www.thenationalnews.com/news/2026/12/02/uae-withdraws-from-sudan-negotiating-quad/",
+          "publishedAt": "2026-12-02",
+          "genre": "Original news report (Amr Mostafa)",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "The National",
+            "domain": "thenationalnews.com",
+            "country": "United Arab Emirates",
+            "ownership": "International Media Investments",
+            "ownershipGroup": "international-media-investments",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Emirati account of diplomatic impasse",
+            "rationale": "Foregrounds the ministry's claim that disagreement on an unconditional ceasefire and civilian transition prompted withdrawal."
+          },
+          "summary": "Reports Abu Dhabi's explanation of the impasse and its stated intention to focus on humanitarian engagement.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-03T07:59:13.120Z",
+            "method": "research-tool",
+            "note": "Article body inspected without payment or login in research reader. December 2 publication date; update clock displayed without independently verified timezone."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-03T07:59:13.120Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current readable page, not an immutable cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "su-b",
+          "role": "contrast_b",
+          "headline": "United Arab Emirates quits US-led Sudan peace group, citing lack of consensus as war grinds on",
+          "url": "https://apnews.com/article/sudan-war-rsf-united-arab-emirates-us-51875c3eaf00c36b7ec17e75d6cc60e4",
+          "publishedAt": "2026-12-02",
+          "genre": "Original AP report (Samy Magdy)",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Associated Press",
+            "domain": "apnews.com",
+            "country": "United States",
+            "ownership": "Nonprofit news cooperative",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Scrutiny of UAE's claimed humanitarian role",
+            "rationale": "Places the exit alongside allegations of support for the RSF, and analysts' doubts about the UAE's self-description."
+          },
+          "summary": "Reports expert scrutiny of alleged Emirati involvement and raises questions about diplomatic motives; the UAE denies military support.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-03T07:59:13.120Z",
+            "method": "research-tool",
+            "note": "Article body inspected without payment or login in research reader. Wednesday December 2 event/dateline and contemporary date indexing verified; AP page does not expose a reliable original clock. Later same-day statements not needed for common facts."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-03T07:59:13.120Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current readable page, not an immutable cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "The UAE announced withdrawal from the Sudan Quad on December 2; the other members are the US, Saudi Arabia and Egypt.",
+          "sourceIds": [
+            "su-r",
+            "su-a",
+            "su-b"
+          ]
+        },
+        {
+          "text": "The UAE foreign ministry cited a lack of agreement on the peace process and stated that its engagement would be humanitarian.",
+          "sourceIds": [
+            "su-r",
+            "su-a",
+            "su-b"
+          ]
+        },
+        {
+          "text": "Sudan's war between the army and the RSF began in 2023 and has generated extensive humanitarian harm.",
+          "sourceIds": [
+            "su-r",
+            "su-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: is the UAE acting solely as a humanitarian partner whose departure reflects an impasse, or does alleged support for the RSF undermine that portrayal? Position A: UAE officials, reported by The National, cite disagreements over an unconditional ceasefire and civilian government and describe future involvement as humanitarian. Position B: critics quoted by AP, including regional specialists, challenge that description in light of longstanding allegations of military support, and question the diplomatic purpose of the exit.",
+          "sourceIds": [
+            "su-a",
+            "su-b"
+          ]
+        },
+        {
+          "text": "Reuters and AP describe allegations by UN experts and other investigators; the existence of documented allegations is not erased by an official denial. The accounts agree the UAE left, but do not independently settle the full extent of its involvement or prove the motivation for the departure. The National foregrounds official claims; AP scrutinizes them.",
+          "sourceIds": [
+            "su-r",
+            "su-a",
+            "su-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Extent and continuation of outside military support for the belligerents.",
+        "Whether other mediators can secure humanitarian access and a truce.",
+        "Effect of the withdrawal on negotiations and civilian-led transition."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "The UAE says its involvement is solely humanitarian.",
+          "sourceIds": [
+            "su-a",
+            "su-b",
+            "su-r"
+          ],
+          "reason": "Independent allegations of support for the RSF contradict the portrayal; the selected coverage does not adjudicate every allegation."
+        },
+        {
+          "text": "Analysts suggest the withdrawal is intended to advance the Emirati candidate for UN secretary-general.",
+          "sourceIds": [
+            "su-b"
+          ],
+          "reason": "Interpretation of motive, not independently established."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A UAE foreign ministry post reproduced in ARN News Centre's contemporaneous coverage, rather than accessed directly on X, presents the exit as an immediate formal decision. This shows the ministry's own announcement framing, not evidence of broader agreement or of its motives.",
+        "examples": [
+          "https://x.com/mofauae/status/2128036788753375653"
+        ]
+      }
+    },
+    {
+      "id": "iran-economic-pressure-blockade-2026-12-02",
+      "eventId": "me-iran-us-israel-war-hormuz-2026",
+      "title": "US claims economic pressure on Iran is working as Tehran vows to resist blockade",
+      "summary": "The US Treasury said its intensified sanctions were damaging Iran's financial and oil-trade networks and promised further pressure. Iran's parliament speaker Mohammad Bagher Ghalibaf called for lifting the naval blockade, warning of broader economic consequences for Gulf exporters if Iran remains unable to export oil. The confrontation continues amid severe inflation and pressure on Iranian households.",
+      "whyItMatters": "Restrictions on Gulf shipping and Iranian exports affect international energy markets, financial networks and civilian living conditions; the dispute also shapes the prospects for regional de-escalation.",
+      "region": "Middle East / global",
+      "tags": [
+        "Iran",
+        "United States",
+        "Hormuz",
+        "sanctions",
+        "oil",
+        "shipping",
+        "diplomacy"
+      ],
+      "selectionRationale": "Global energy and trade exposure combined with military and diplomatic escalation risk.",
+      "evidenceNote": "Press TV is used to document the Iranian official position, not as independent proof of military or legal claims. Its December 1 reporting is within the 72-hour window and directly addresses the December 2 policy dispute.",
+      "articles": [
+        {
+          "id": "ir-r",
+          "role": "reference",
+          "headline": "Iran’s leaders vow to break US naval blockade as government braces for protests",
+          "url": "https://www.theguardian.com/world/2026/dec/02/iran-leaders-us-naval-blockade-hormuz-anniversary-protests",
+          "publishedAt": "2026-12-02T16:12:00Z",
+          "genre": "Original international news analysis/report (Patrick Wintour)",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "The Guardian",
+            "domain": "theguardian.com",
+            "country": "United Kingdom",
+            "ownership": "Guardian Media Group / Scott Trust",
+            "ownershipGroup": "guardian-media-group",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Blockade, political and civilian consequences",
+            "rationale": "Connects official threats and economic pressure with domestic hardship and the unresolved diplomatic situation."
+          },
+          "summary": "Describes Tehran's opposition to the blockade, US confidence in economic pressure, and conditions affecting ordinary Iranians.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-03T07:59:13.120Z",
+            "method": "research-tool",
+            "note": "Article body inspected without payment or login in research reader. First published 17:12 CET; updated 21:59 CET, both on December 2 before cutoff."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-03T07:59:13.120Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current readable page, not an immutable cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ir-a",
+          "role": "contrast_a",
+          "headline": "US Treasury says its moves to isolate Iran's economy are working",
+          "url": "https://www.reuters.com/business/finance/us-treasury-says-its-moves-isolate-irans-economy-are-working-2026-12-02/",
+          "publishedAt": "2026-12-02",
+          "genre": "Original Reuters news dispatch (Andrea Shalal)",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom / international",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "thomson-reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "US sanctions strategy",
+            "rationale": "Reports Treasury Secretary Scott Bessent's stated rationale for sustained sanctions, while including Iran's criticism."
+          },
+          "summary": "Treasury describes disruption of Iranian commercial and financial networks as evidence of progress and links further measures to its nuclear objective.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-03T07:59:13.120Z",
+            "method": "research-tool",
+            "note": "Article body inspected without payment or login in research reader. December 2 dateline and UTC date displayed; original clock not asserted separately."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-03T07:59:13.120Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current readable page, not an immutable cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ir-b",
+          "role": "contrast_b",
+          "headline": "If Iran cannot export oil, nobody else in Persian Gulf can: Ghalibaf",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/01/782086/if-iran-cant-export-oil-nobody-else-can-in-persian-gulf-parliament-speaker",
+          "publishedAt": "2026-12-01T15:08:00Z",
+          "genre": "Original state broadcaster news report of press conference",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "Press TV",
+            "domain": "presstv.co.uk",
+            "country": "Iran",
+            "ownership": "Islamic Republic of Iran Broadcasting (state broadcaster)",
+            "ownershipGroup": "irib",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Iranian demand to lift blockade",
+            "rationale": "Foregrounds Ghalibaf's opposition to the blockade and conditional willingness to negotiate; represents the official Iranian perspective."
+          },
+          "summary": "Ghalibaf argues for ending the blockade and sanctions, presenting economic counterpressure as leverage and acknowledging rising costs.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-03T07:59:13.120Z",
+            "method": "research-tool",
+            "note": "Article body inspected without payment or login in research reader. Original date and GMT clock displayed; state outlet, claims explicitly attributed."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-03T07:59:13.120Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current readable page, not an immutable cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "A US naval blockade of Iranian ports remained in force.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a",
+            "ir-b"
+          ]
+        },
+        {
+          "text": "Iran was experiencing serious economic strain and rising prices.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a",
+            "ir-b"
+          ]
+        },
+        {
+          "text": "Ghalibaf warned that Tehran would seek to increase the cost of continuing the blockade and called for its removal.",
+          "sourceIds": [
+            "ir-r",
+            "ir-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should Washington sustain economic pressure to achieve its nuclear-security objective, or lift the blockade and negotiate on Tehran's conditions? Position A: Bessent, reported by Reuters, calls sanctions effective, citing disruptions to trade and financial networks and a weakening currency, and pledges to continue. Position B: Ghalibaf, reported by Press TV, regards the blockade as illegitimate, demands its removal and threatens economic counterpressure to compel a change in US policy.",
+          "sourceIds": [
+            "ir-a",
+            "ir-b"
+          ]
+        },
+        {
+          "text": "Both positions acknowledge significant economic effects, but assess legitimacy and desired policy differently. The Guardian documents domestic hardship and the continuing standoff. None of the three accounts establishes that economic pain will secure the US nuclear objective or that Iranian threats will compel removal of the blockade.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a",
+            "ir-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether sanctions and blockade pressure will bring negotiations or further escalation.",
+        "Actual disruption of Iranian and other Gulf exports.",
+        "Humanitarian impact and duration of the blockade."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Bessent claims the US campaign has halted Iranian oil trade and cut off financial networks.",
+          "sourceIds": [
+            "ir-a"
+          ],
+          "reason": "Treasury's assessment; total cessation of oil trade is not independently verified in these articles."
+        },
+        {
+          "text": "Ghalibaf predicts that other Gulf exporters will be unable to export oil if Iran cannot do so.",
+          "sourceIds": [
+            "ir-b",
+            "ir-r"
+          ],
+          "reason": "Threat and prediction, not an established outcome."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A Reuters post reproduced in Christophe Barraud's contemporaneous morning brief, rather than accessed directly on X, highlights Trump's stated lack of interest in reaching an agreement with Iran. This is one news account's emphasis on the diplomatic impasse, not evidence of the platform's opinion or of future US decisions.",
+        "examples": [
+          "https://x.com/Reuters/status/2127971054597423311"
+        ]
+      }
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-03T07:59:13.120Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Research and X observation session completed 2026-12-03T07:59:13.120Z; article check/retrieval times record session completion, not a historical snapshot. Inspected full readable publisher pages, originating newsroom, genre, original date and relevant claims; date-only precision retained where original clock or timezone could not be separated from updates. AP original dates cross-checked against contemporary reporting/date indexing; Guardian liveblog limited to own relevant entries. Mixed-origin reports and sources with unconfirmed subscription access were excluded in favor of eligible originals. No archived capture or fingerprint verified. Native X search for (Sudan Quad OR Sikorski NATO OR Ghalibaf Hormuz) since:2026-12-02 until:2026-12-03 returned inaccessible; no access bypass. NATO: wider queries NATO Sikorski Rutte missiles Ukraine pic.twitter.com and adjacent dates led to readable December 2 11:32 Danish local-time POV International https://pov.international/rubio-til-nato-ukrainekrigen-kan-sprede-sig/ reproducing https://x.com/front_ukrainian/status/2128070740830240813 (Snowflake 2026-12-02T10:16:16.913Z) and https://x.com/NATO/status/2128064773870735586 (2026-12-02T09:52:34.279Z); both direct status pages inaccessible. Excluded https://x.com/ZelenskyyUa/status/2127503272424374603 (2026-11-30T20:41:21.902Z). Other leads had only generic doorstep link or redirected. Sudan: wider UAE Sudan Quad withdrawal Gargash Afra Al Hameli December 2 twitter.com queries located readable ARN News Centre https://www.arnnewscentre.ae/en/news/uae/uae-withdraws-from-quad-on-sudan-with-immediate-effect/ (December 2 12:31 UAE time) with https://x.com/mofauae/status/2128036788753375653 (2026-12-02T08:01:22.107Z); direct status inaccessible. Other reproductions duplicated the announcement; no additional timestamp exclusions established. Iran: broader searches for Ghalibaf Hormuz Bessent Treasury Iran sanctions X and adjacent dates identified Christophe Barraud's December 2 morning brief https://www.christophe-barraud.com/morning-brief-trump-not-looking-for-an-agreement-with-iran-nvidia-ai-chips-were-diverted-to-china-swiss-inflation-slowed-in-november/ reproducing https://x.com/Reuters/status/2127971054597423311 (2026-12-02T03:40:09.863Z; direct status inaccessible). Morning-brief date establishes pre-cutoff context, exact publication time not asserted. Excluded https://x.com/HQNewsNow/status/2127808981972173000 (2026-12-01T16:56:08.738Z) and https://x.com/SecScottBessent/status/2128156559423271108 (2026-12-02T15:57:17.660Z, direct inaccessible; Daily Beltway reproduction dated December 2 without verified pre-cutoff publication time; Iran International timed coverage lacks exact status link). Other Iran International, Dawn and Cradle leads lacked visible exact links or substantive reproduced content; some leads inaccessible. All retained examples' timestamps decoded from canonical numeric IDs and checked in Paris; reproduction content and authors inspected. Current reproductions are not immutable captures and undetected subsequent edits are possible. No suitable historical daily trend/volume signal for any story; xAttention omitted independently. X not used to establish news facts. Manual schema and semantic checks performed; repository CI supplies full validation/build."
+  }
+}
