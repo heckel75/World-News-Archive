@@ -1,0 +1,608 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-03",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-03T22:59:59Z",
+  "recordedAt": "2026-12-04T07:52:15.381Z",
+  "kind": "daily",
+  "selectionSummary": "Editorial selection based consistently on cross-border consequences, independent reporting breadth, and durable security, economic or institutional significance after surveying international news.",
+  "snapshot": {
+    "summary": "The day's disputes concern evidence used to justify political decisions: diplomatic claims, corporate compliance assurances and coalition vetoes.",
+    "connections": [
+      "International security and institutional accountability connect all three events.",
+      "Official positions and predictions are distinguished from corroborated decisions and actions."
+    ],
+    "uncertainties": [
+      "Whether European peace diplomacy will be affected.",
+      "What congressional scrutiny will establish about chip diversion.",
+      "Whether Israel will form a new government."
+    ]
+  },
+  "stories": [
+    {
+      "id": "russia-europe-transcript-diplomacy-2026-12-03",
+      "eventId": "eu-russia-ukraine-war-2022",
+      "title": "Russia summons British and French envoys over unsupported transcript",
+      "summary": "Russia announced summonses of the British and French ambassadors over a purported conversation between their leaders. Moscow asserted the document was genuine and cited it to challenge European participation in Ukraine peace diplomacy. London and Paris rejected it as fabricated. The text appeared on an anonymous online account without authenticated audio or provenance.",
+      "whyItMatters": "An unsupported document is being used in high-level diplomacy amid a war affecting European security; diplomatic exclusion could affect negotiations.",
+      "region": "Europe / global",
+      "tags": [
+        "Russia",
+        "Ukraine",
+        "France",
+        "United Kingdom",
+        "diplomacy",
+        "disinformation"
+      ],
+      "selectionRationale": "Cross-border diplomatic escalation, independent international coverage and implications for peace negotiations.",
+      "evidenceNote": "The contrast is between attributed official claims and a fact-check, not equally credible accounts. Meduza's earlier report had not yet recorded France's response. Reuters is counted once via its readable host.",
+      "articles": [
+        {
+          "id": "ru-r",
+          "role": "reference",
+          "headline": "Russia summoned the French and British ambassadors to its Foreign Ministry over a fake Macron–Burnham conversation about blockading Crimea and the Baltic exclave of Kaliningrad",
+          "url": "https://meduza.io/en/news/2026/12/03/russia-summoned-the-french-and-british-ambassadors-to-its-foreign-ministry-over-a-fake-macron-burnham-conversation-about-blockading-crimea-and-the-baltic-exclave-of-kaliningrad",
+          "publishedAt": "2026-12-03",
+          "genre": "Original news brief, editor-reviewed translation",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Meduza",
+            "domain": "meduza.io",
+            "country": "Latvia / Russian-language international",
+            "ownership": "Independent Meduza newsroom",
+            "ownershipGroup": "meduza",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Chronology",
+            "rationale": "Reports ministry announcement and publication trail."
+          },
+          "summary": "Records the summons, anonymous online source and British denial; separately attributes a claim about the document's producer to unnamed sources.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-04T07:52:15.381Z",
+            "method": "research-tool",
+            "note": "Complete brief readable; Dec 3 4:50 pm displayed, timezone unspecified. Editor-reviewed AI translation disclosed."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-04T07:52:15.381Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ru-a",
+          "role": "contrast_a",
+          "headline": "Russia summons British and French ambassadors over alleged Burnham-Macron call",
+          "url": "https://www.straitstimes.com/world/europe/russia-summons-uk-and-french-ambassadors-over-alleged-burnham-macron-call",
+          "publishedAt": "2026-12-03",
+          "genre": "Reuters wire dispatch hosted by The Straits Times",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Reuters (The Straits Times host)",
+            "domain": "straitstimes.com",
+            "country": "United Kingdom / international",
+            "ownership": "Thomson Reuters (originating newsroom)",
+            "ownershipGroup": "thomson-reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Kremlin authenticity assertion with caveats",
+            "rationale": "Reports Moscow's position without endorsement."
+          },
+          "summary": "Moscow alleges the transcript demonstrates hostile European intentions; Reuters explicitly cannot verify the document and records both denials.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-04T07:52:15.381Z",
+            "method": "research-tool",
+            "note": "Full dispatch readable. Host first published Dec 4 00:55 Singapore time (Dec 3 16:55 UTC), updated Dec 4 06:19 Singapore time (Dec 3 22:19 UTC). Original dispatch Dec 3; wire clock not separately verified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-04T07:52:15.381Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ru-b",
+          "role": "contrast_b",
+          "headline": "Fact check: Russia turns fake Macron-Burnham call into Kaliningrad war scare",
+          "url": "https://kyivindependent.com/fact-check-russia-turns-fake-macron-burnham-call-into-kaliningrad-war-scare/",
+          "publishedAt": "2026-12-03",
+          "genre": "Original fact-check by Martin Fornusek",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "The Kyiv Independent",
+            "domain": "kyivindependent.com",
+            "country": "Ukraine",
+            "ownership": "Independent Kyiv Independent newsroom",
+            "ownershipGroup": "kyiv-independent",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Evidence against authenticity",
+            "rationale": "Independently obtains government denials and examines textual anomalies and publication trail."
+          },
+          "summary": "The author finds no authenticated recording or reliable origin and identifies linguistic irregularities; Russian responsibility for creating the text is not established.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-04T07:52:15.381Z",
+            "method": "research-tool",
+            "note": "Full article readable; Dec 3 5:42 pm displayed, timezone unspecified, no later update shown."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-04T07:52:15.381Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Russia's foreign ministry announced summonses of the British and French ambassadors.",
+          "sourceIds": [
+            "ru-r",
+            "ru-a",
+            "ru-b"
+          ]
+        },
+        {
+          "text": "The purported conversation appeared on an anonymous Medium account and was amplified by Russian officials or media.",
+          "sourceIds": [
+            "ru-r",
+            "ru-a",
+            "ru-b"
+          ]
+        },
+        {
+          "text": "The British government rejected the document; Reuters and the Kyiv Independent also obtained a French denial.",
+          "sourceIds": [
+            "ru-r",
+            "ru-a",
+            "ru-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: is the purported transcript credible evidence of hostile European intentions sufficient to reject European participation in peace diplomacy? Position A: Russian officials, reported by Reuters, assert that it is authentic and indicates plans to extend the war, citing the unauthenticated text. Position B: the Kyiv Independent's fact-check challenges authenticity, citing direct denials, anonymous posting without audio or sourcing, and linguistic anomalies.",
+          "sourceIds": [
+            "ru-a",
+            "ru-b"
+          ]
+        },
+        {
+          "text": "All three reports converge on the summons, circulation of the text and British denial. Reuters cannot verify authenticity; the fact-check presents stronger grounds for rejecting the unsupported claim. Meduza's anonymous-source attribution is separate and unconfirmed; its earlier absence of a French reaction reflects reporting time.",
+          "sourceIds": [
+            "ru-r",
+            "ru-a",
+            "ru-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Who produced and distributed the text.",
+        "Whether Russia would take further diplomatic steps or alter negotiations.",
+        "Whether authenticated evidence would emerge."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "The Kremlin asserts the document is genuine and demonstrates hostile European plans.",
+          "sourceIds": [
+            "ru-a",
+            "ru-b"
+          ],
+          "reason": "No authenticated audio or reliable origin; both governments deny it and the fact-check identifies anomalies."
+        },
+        {
+          "text": "Meduza attributes the document to the Social Design Agency, citing anonymous sources.",
+          "sourceIds": [
+            "ru-r"
+          ],
+          "reason": "The attribution is not independently established by the other selected reporting."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A post by Ukrainian presidential adviser Dmytro Lytvyn reproduced in the Kyiv Independent, rather than accessed directly on X, ridicules Moscow's narrative about Kyiv's role. This is one official adviser’s framing, not independent evidence about the document's origin or wider public opinion.",
+        "examples": [
+          "https://x.com/dmtrltvn/status/2128441794786374128"
+        ]
+      }
+    },
+    {
+      "id": "nvidia-senate-hearing-2026-12-03",
+      "eventId": "gl-nvidia-leadership-export-controls-2026",
+      "title": "Nvidia chief faces Senate scrutiny over export compliance",
+      "summary": "Nvidia CEO Jensen Huang testified publicly before the US Senate Banking Committee. He acknowledged that chip smuggling occurs but argued Nvidia had not knowingly supplied customers diverting restricted technology. Senators from both parties challenged his assurances and the adequacy of the company's controls, leaving the investigation unresolved.",
+      "whyItMatters": "The case concerns international AI supply chains, enforcement of export restrictions, corporate accountability and US-China technology competition.",
+      "region": "United States / global",
+      "tags": [
+        "Nvidia",
+        "AI",
+        "semiconductors",
+        "United States",
+        "China",
+        "export controls"
+      ],
+      "selectionRationale": "Global supply chains, national security, cross-party oversight and broad independent reporting.",
+      "evidenceNote": "Only original timestamped pre-cutoff ABC/CBS live entries used. The Verge visible headline differs from browser metadata; visible headline recorded. Accusations and assurances are not findings.",
+      "articles": [
+        {
+          "id": "nv-r",
+          "role": "reference",
+          "headline": "Jensen Huang testimony live updates: Huang grilled about relationships, chip smuggling",
+          "url": "https://abcnews.com/Politics/live-updates/jensen-huang-testimony-nvidia/?entryId=138636012&id=138611876",
+          "publishedAt": "2026-12-03",
+          "genre": "Original ABC News live reporting",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "ABC News",
+            "domain": "abcnews.com",
+            "country": "United States",
+            "ownership": "Disney / ABC News",
+            "ownershipGroup": "disney",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Hearing chronology",
+            "rationale": "Records questions, answers and hearing conclusion."
+          },
+          "summary": "Tracks Huang's acknowledgments and denials and senators' questions.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-04T07:52:15.381Z",
+            "method": "research-tool",
+            "note": "Readable original live entries dated Dec 3 with EST timestamps, last update 2:08 pm EST before cutoff; original page clock not isolated."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-04T07:52:15.381Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "nv-a",
+          "role": "contrast_a",
+          "headline": "Nvidia CEO Jensen Huang faces blistering questions on chip scandal from skeptical senators",
+          "url": "https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/",
+          "publishedAt": "2026-12-03",
+          "genre": "Original CBS News live reporting",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "CBS News",
+            "domain": "cbsnews.com",
+            "country": "United States",
+            "ownership": "CBS / Paramount newsroom",
+            "ownershipGroup": "paramount",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Huang's compliance and downstream-diversion defence",
+            "rationale": "10:50 am and 10:31 am original entries document Huang's explanations; the liveblog also reports hostile questioning."
+          },
+          "summary": "Huang says company checks found no substantiation at the time and argues diversion occurred farther along the supply chain, accepting a need for greater cooperation.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-04T07:52:15.381Z",
+            "method": "research-tool",
+            "note": "Readable original live entries dated Dec 3, last update 2:40 pm EST before cutoff; original clock not isolated."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-04T07:52:15.381Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "nv-b",
+          "role": "contrast_b",
+          "headline": "Congress to Jensen: Seriously?",
+          "url": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+          "publishedAt": "2026-12-03T21:36:00Z",
+          "genre": "Original reported analysis by Lauren Feiner",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "The Verge",
+            "domain": "theverge.com",
+            "country": "United States",
+            "ownership": "Vox Media newsroom",
+            "ownershipGroup": "vox-media",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Skepticism of management assurances",
+            "rationale": "Author foregrounds bipartisan challenges to Huang's past statements and proposed safeguards."
+          },
+          "summary": "Senators question the extent of company knowledge and Huang's earlier confidence; the report highlights continuing oversight.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-04T07:52:15.381Z",
+            "method": "research-tool",
+            "note": "Full original article readable; visible headline and Dec 3 9:36 pm UTC verified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-04T07:52:15.381Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Huang appeared publicly before the Senate Banking Committee on December 3.",
+          "sourceIds": [
+            "nv-r",
+            "nv-a",
+            "nv-b"
+          ]
+        },
+        {
+          "text": "Huang acknowledged that Nvidia chips are being smuggled through computer supply chains.",
+          "sourceIds": [
+            "nv-r",
+            "nv-a",
+            "nv-b"
+          ]
+        },
+        {
+          "text": "Huang said he did not believe Megaspeed had diverted chips to China; senators questioned earlier assurances and compliance practices.",
+          "sourceIds": [
+            "nv-r",
+            "nv-a"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: were Nvidia's previous controls and Huang's assurances adequate, or do events show serious failures requiring further scrutiny? Position A: Huang, in original CBS live entries, says site inspections did not substantiate earlier concerns and attributes diversion to downstream parties; he argues compliance can coexist with leakage beyond direct customers. Position B: senators quoted by The Verge, including Catherine Cortez Masto and Dave McCormick, challenge his claimed knowledge and previous certainty, arguing management failed to recognize risks. The Verge author also adopts a skeptical analytical framing.",
+          "sourceIds": [
+            "nv-a",
+            "nv-b"
+          ]
+        },
+        {
+          "text": "The accounts converge on the testimony, acknowledgment of smuggling and bipartisan questioning. Leakage does not establish that Nvidia knowingly breached export controls; the company's assurance does not resolve the investigation. Senators' criticisms are not adjudicated findings.",
+          "sourceIds": [
+            "nv-r",
+            "nv-a",
+            "nv-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether and where restricted chips were diverted and which parties knew.",
+        "Whether export-control or disclosure obligations were violated.",
+        "What further evidence congressional or regulatory investigations will obtain."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Huang says inspections found no evidence substantiating earlier concerns and diversion happened farther down the chain.",
+          "sourceIds": [
+            "nv-a"
+          ],
+          "reason": "His testimony is not an independent audit or legal finding."
+        },
+        {
+          "text": "Some senators allege management knowingly or recklessly disregarded national-security risks.",
+          "sourceIds": [
+            "nv-b",
+            "nv-a"
+          ],
+          "reason": "Accusations and interpretations, not a determination of individual or corporate liability."
+        }
+      ]
+    },
+    {
+      "id": "israel-bennett-coalition-split-2026-12-03",
+      "eventId": "me-israel-parliamentary-election-2026",
+      "title": "Six Israeli lawmakers break with Bennett and resume coalition talks",
+      "summary": "Six members of Naftali Bennett's parliamentary faction said they would negotiate independently with Gadi Eisenkot after Bennett ruled out a minority government dependent on the Arab-led Joint List. The move revived Eisenkot's attempt to assemble a government before his initial mandate expired. Disagreement over military conscription and possible outside parliamentary support remained.",
+      "whyItMatters": "Israel's next government could alter regional diplomacy, security policy and political representation during ongoing conflicts.",
+      "region": "Middle East",
+      "tags": [
+        "Israel",
+        "coalition",
+        "Eisenkot",
+        "Bennett",
+        "Netanyahu",
+        "Joint List",
+        "conscription"
+      ],
+      "selectionRationale": "Potential leadership change affecting regional conflicts, diplomacy and minority participation; independent reporting across geopolitical lenses.",
+      "evidenceNote": "Times of Israel report precedes the split and documents Bennett's veto and rationale. Later Reuters and Al Jazeera reports record the split, not a contradiction. Contrasting positions attributed to lawmakers.",
+      "articles": [
+        {
+          "id": "is-r",
+          "role": "reference",
+          "headline": "Israel’s Eisenkot back on track in bid to oust Netanyahu after brief coalition snag",
+          "url": "https://www.investing.com/news/world-news/israels-eisenkot-back-on-track-in-bid-to-oust-netanyahu-after-brief-coalition-snag-5063832",
+          "publishedAt": "2026-12-03",
+          "genre": "Original Reuters dispatch by Maayan Lubell, hosted by Investing.com",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Reuters (Investing.com host)",
+            "domain": "investing.com",
+            "country": "United Kingdom / international",
+            "ownership": "Thomson Reuters (originating newsroom)",
+            "ownershipGroup": "thomson-reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Coalition development and arithmetic",
+            "rationale": "Explains split and options for securing a confidence vote."
+          },
+          "summary": "Six legislators broke with Bennett after his veto; a government was not yet agreed and several parliamentary routes remained.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-04T07:52:15.381Z",
+            "method": "research-tool",
+            "note": "Full body readable; host published Dec 3 05:44, updated 09:37, timezone unverified; wire dateline Dec 3."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-04T07:52:15.381Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "is-a",
+          "role": "contrast_a",
+          "headline": "Bennett upends coalition talks, ruling out Joint List and demanding UTJ compromise on draft",
+          "url": "https://www.timesofisrael.com/bennett-rules-out-minority-govt-reliant-on-joint-list-sets-demands-for-enlistment-opposed-by-utj/",
+          "publishedAt": "2026-12-03",
+          "genre": "Original report by Ariela Karmel, Stav Levaton and ToI staff",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "The Times of Israel",
+            "domain": "timesofisrael.com",
+            "country": "Israel",
+            "ownership": "Privately owned Times of Israel newsroom",
+            "ownershipGroup": "times-of-israel",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Bennett's objection to Joint List support",
+            "rationale": "Documents Bennett's stated objections and preferred coalition options; also reports dissent."
+          },
+          "summary": "Bennett contends reliance on the Joint List would undermine stability and conscription reform.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-04T07:52:15.381Z",
+            "method": "research-tool",
+            "note": "Full article readable; published Dec 3 12:46 am as displayed, timezone not separately verified; reports Dec 2 statement."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-04T07:52:15.381Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "is-b",
+          "role": "contrast_b",
+          "headline": "Bennett’s party dumps him: What it means for Eisenkot, Israel gov’t talks",
+          "url": "https://www.aljazeera.com/news/2026/12/3/bennetts-party-dumps-him-what-it-means-for-eisenkot-israel-govt-talks",
+          "publishedAt": "2026-12-03",
+          "genre": "Original explainer by Heba Habib",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Al Jazeera",
+            "domain": "aljazeera.com",
+            "country": "Qatar",
+            "ownership": "Al Jazeera Media Network (Qatari-funded)",
+            "ownershipGroup": "al-jazeera-media-network",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Challenge to Bennett's veto",
+            "rationale": "Reports Arab legislators' criticism and breakaway faction decision, with analysis of options."
+          },
+          "summary": "Tibi and Jabareen reject Bennett's explanation of the veto; the breakaway legislators prioritize forming an alternative government.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-04T07:52:15.381Z",
+            "method": "research-tool",
+            "note": "Full original explainer readable; Dec 3 date displayed, precise clock not shown."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-04T07:52:15.381Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Bennett rejected a minority government reliant on outside Joint List support.",
+          "sourceIds": [
+            "is-r",
+            "is-a",
+            "is-b"
+          ]
+        },
+        {
+          "text": "Six members of Bennett's faction announced they would negotiate directly with Eisenkot on December 3.",
+          "sourceIds": [
+            "is-r",
+            "is-b"
+          ]
+        },
+        {
+          "text": "Eisenkot's initial government-formation mandate was due to expire on December 6.",
+          "sourceIds": [
+            "is-r",
+            "is-a",
+            "is-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should Eisenkot reject a government relying on outside Joint List support as Bennett demands, or continue negotiating toward an alternative government without that veto? Position A: Bennett, reported by The Times of Israel, argues such an arrangement would be unstable and undermine conscription reform, preferring other partners or unity with Likud. Position B: Arab lawmakers Ahmad Tibi and Yousef Jabareen, quoted in Al Jazeera, reject that rationale as a pretext or as helping Netanyahu; six faction members chose to continue talks despite Bennett's objection. This does not establish that all six accept every coalition formula.",
+          "sourceIds": [
+            "is-a",
+            "is-b"
+          ]
+        },
+        {
+          "text": "The reports agree on Bennett's stated objection; Reuters and Al Jazeera establish the subsequent split. The evidence supports continued negotiations, not a government agreement, claims of disloyalty or predictions of instability. The earlier Times of Israel report predates the split.",
+          "sourceIds": [
+            "is-r",
+            "is-a",
+            "is-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether Eisenkot could obtain sufficient votes or an extension of his mandate.",
+        "Whether outside support from Arab-led parties would be accepted.",
+        "Whether a conscription compromise or unity agreement would emerge."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Bennett predicts a government reliant on the Joint List would collapse quickly.",
+          "sourceIds": [
+            "is-a",
+            "is-b"
+          ],
+          "reason": "Prediction, not observed outcome; allegations about individual legislators are not independently established."
+        },
+        {
+          "text": "Tibi suggests Bennett is using the Joint List as a pretext to oppose Eisenkot.",
+          "sourceIds": [
+            "is-b"
+          ],
+          "reason": "Attribution of motive, not independently established."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "Posts reproduced in Siasat's contemporaneous coverage, rather than accessed directly on X, show Bennett emphasizing his commitment to military service and remaining in politics. Lapid and Golan instead praise the breakaway legislators and urge rapid formation of an Eisenkot government; these are named political actors' positions, not a platform-wide consensus.",
+        "examples": [
+          "https://x.com/naftalibennett/status/2128397794822266998",
+          "https://x.com/yairlapid/status/2128390445306667499",
+          "https://x.com/YairGolan1/status/2128391620777402731"
+        ]
+      }
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-04T07:52:15.381Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Research and X observation completed 2026-12-04T07:52:15.381Z; article check/retrieval times record session completion, not immutable historical snapshots. Full readable pages, visible headlines, original publication metadata, origin and genre inspected. Date-only precision where clock or timezone is unverified. Reuters syndications counted as Reuters, not independent hosts; alternatives with unresolved subscription access excluded. Liveblog entries limited to original pre-cutoff reports. No historical capture or fingerprint verified. Native X search combining Macron Burnham Kaliningrad, Jensen Huang Nvidia hearing, Bennett Eisenkot coalition for December 3 returned inaccessible; no access bypass. Russia: wider searches for Macron Burnham fake call Kaliningrad Lytvyn and related coverage led to readable December 3 5:42 pm Kyiv Independent fact-check https://kyivindependent.com/fact-check-russia-turns-fake-macron-burnham-call-into-kaliningrad-war-scare/ containing identifiable Lytvyn text linked to https://x.com/dmtrltvn/status/2128441794786374128 (Snowflake 2026-12-03T10:50:43.070Z). Direct status unavailable; displayed afternoon publication, exact timezone not stated, no later update shown. Nvidia: broader searches for Jensen Huang Senate Banking Nvidia NVDA testimony Schumer X and adjacent dates yielded https://apnews.com/article/nvidia-huang-senate-hearing-12fa076ae441296b2a8f456869eb0a30 with https://x.com/senschumer/status/2128548716114038921 (2026-12-03T17:55:35.101Z; direct status inaccessible). Excluded because reproduction's original pre-cutoff publication time could not be established. CBS reproduction https://www.cbsnews.com/live-updates/jensen-huang-nvidia-testimony-senate-banking-china-ai-chips/ links https://x.com/howardlutnick/status/2128254757085057301 (2026-12-02T22:27:29.807Z; December 2 23:27 Paris, out of window; direct status inaccessible). No qualifying discourse evidence retained for Nvidia; not a conclusion of absent discussion. Israel: wider searches for Bennett Eisenkot six lawmakers Lapid Golan coalition X and adjacent dates located readable Siasat report https://www.siasat.com/six-israeli-lawmakers-break-with-bennett-pursue-talks-with-eisenkot-3592618/ (December 3 16:02 IST = 10:32 UTC) reproducing https://x.com/naftalibennett/status/2128397794822266998 (2026-12-03T07:55:52.661Z), https://x.com/yairlapid/status/2128390445306667499 (2026-12-03T07:26:40.400Z) and https://x.com/YairGolan1/status/2128391620777402731 (2026-12-03T07:31:20.654Z), direct status pages inaccessible. All retained posts have identifiable content and links in contemporaneous coverage and numeric-ID timestamps within Paris day. Current retrievals are not immutable captures and undetected edits remain possible. No suitable historical daily trend/volume measurement for any story; xAttention omitted independently. X not used to establish news facts. Manual schema and semantic checks performed; repository CI supplies full tests and validation."
+  }
+}
