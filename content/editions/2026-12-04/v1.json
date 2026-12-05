@@ -1,0 +1,601 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-04",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-04T22:59:59Z",
+  "recordedAt": "2026-12-05T07:17:53.453Z",
+  "kind": "daily",
+  "selectionSummary": "Editorial selection by cross-border consequences, breadth of independent reporting and durable significance: regional economic pressure and diplomacy, global shipping climate regulation, and Israeli coalition formation. Other major developments considered included Russia's nuclear research center incident, NATO maritime sanctions coordination, Papua unrest and the OECD forecast; selected topics offered verifiable material policy divergence.",
+  "snapshot": {
+    "summary": "International cooperation is under strain as governments weigh economic pressure, mandatory regulation and political compromise.",
+    "connections": [
+      "Iran and shipping policy show how economic instruments can affect trade and investment beyond national borders.",
+      "The Israeli and Iranian stories involve competing approaches to security and diplomacy; neither official strategy is an established future outcome."
+    ],
+    "uncertainties": [
+      "Whether the ECO summit will produce durable economic relief or diplomatic progress.",
+      "Whether maritime carbon pricing will be agreed and implemented.",
+      "Whether Israel's next government will secure a durable parliamentary majority."
+    ]
+  },
+  "stories": [
+    {
+      "id": "iran-eco-summit-2026-12-04",
+      "eventId": "me-iran-us-israel-war-hormuz-2026",
+      "title": "Iran courts regional partners at Tehran summit amid US economic pressure",
+      "summary": "Iran hosted the Economic Cooperation Organization summit on December 4 as US sanctions and restrictions on maritime exports squeezed its economy. President Masoud Pezeshkian advocated regional trade and security cooperation and maintained that coercion would not break Iran's resolve. The US Treasury had asserted two days earlier that its campaign to isolate Iran was succeeding. Trade across land borders still offered limited relief.",
+      "whyItMatters": "The conflict and sanctions affect international energy markets, Gulf trade and the livelihoods of Iranian households; regional economic cooperation may change the effectiveness of US pressure.",
+      "region": "Middle East and Eurasia",
+      "tags": [
+        "Iran",
+        "ECO",
+        "United States",
+        "sanctions",
+        "trade",
+        "Hormuz",
+        "diplomacy"
+      ],
+      "selectionRationale": "International energy security, regional trade and prospects for ending a major conflict; independent reporting on competing policy approaches.",
+      "evidenceNote": "Pezeshkian and Bessent offer official arguments, not independently established outcomes. AP documents economic hardship and remaining cross-border trade. Its ABC-hosted dispatch has an earlier displayed publication date than the Friday events; Friday developments are corroborated by the contemporaneous Press TV report and the AP version at Stamford Advocate, updated Friday morning. No later outcomes inferred.",
+      "articles": [
+        {
+          "id": "ir-r",
+          "role": "reference",
+          "headline": "Iran courts its neighbors as it seeks relief from the US blockade and sanctions",
+          "url": "https://abcnews.com/Business/wireStory/iran-courts-neighbors-seeks-relief-us-blockade-sanctions-138656774",
+          "publishedAt": "2026-12-03",
+          "genre": "Original Associated Press dispatch by Nasser Karimi and Amir-Hussein Radjy, hosted by ABC News",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Associated Press (ABC News host)",
+            "domain": "abcnews.com",
+            "country": "United States / international",
+            "ownership": "Independent news cooperative (originating newsroom)",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Economic conditions and regional trade",
+            "rationale": "Reports summit alongside documented hardship, ongoing land trade and analysts' assessments."
+          },
+          "summary": "Regional commerce offers limited economic relief, while the loss of maritime exports remains a severe constraint. Analysts question whether pressure has achieved political concessions.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-05T07:17:53.453Z",
+            "method": "research-tool",
+            "note": "Full AP dispatch readable; ABC displays December 3, 4:54 PM, timezone not verified; body reports Friday summit, indicating subsequent reporting. Same wire report at Stamford Advocate visibly updated December 4 morning; no precise first-wire clock established."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-05T07:17:53.453Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion time; current readable page, not an immutable cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ir-a",
+          "role": "contrast_a",
+          "headline": "US Treasury says its moves to isolate Iran's economy are working",
+          "url": "https://www.reuters.com/business/finance/us-treasury-says-its-moves-isolate-irans-economy-are-working-2026-12-02/",
+          "publishedAt": "2026-12-02",
+          "genre": "Original Reuters reporting by Andrea Shalal",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom / international",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "thomson-reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "US pressure campaign",
+            "rationale": "Foregrounds Treasury's claimed economic results and intention to continue pressure; reports Iranian objections."
+          },
+          "summary": "Bessent presents deteriorating currency conditions and disruption of oil and financial networks as evidence for sustaining economic pressure.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-05T07:17:53.453Z",
+            "method": "research-tool",
+            "note": "Full original article readable; December 2 11:05 AM shown, timezone not isolated; updated December 2."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-05T07:17:53.453Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion time; current readable page, not an immutable cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ir-b",
+          "role": "contrast_b",
+          "headline": "Pezeshkian to ECO summit: Iranian nation cannot be broken by force",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/04/782315/pezeshkian-to-eco-summit-iranian-nation-cannot-be-broken-by-force",
+          "publishedAt": "2026-12-04T14:26:00Z",
+          "genre": "State broadcaster report of presidential speech",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "Press TV",
+            "domain": "presstv.co.uk",
+            "country": "Iran",
+            "ownership": "Iranian state broadcaster, IRIB",
+            "ownershipGroup": "irib",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Regional cooperation and resistance to pressure",
+            "rationale": "Reports Pezeshkian's own arguments and policy proposals, not independent proof of their effectiveness."
+          },
+          "summary": "Pezeshkian argues for regional integration, negotiations and resistance to outside coercion; he proposes concrete planning and funding mechanisms.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-05T07:17:53.453Z",
+            "method": "research-tool",
+            "note": "Full original report readable; December 4 14:26 GMT displayed."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-05T07:17:53.453Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion time; current readable page, not an immutable cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Pezeshkian addressed the ECO summit in Tehran on December 4 and called for closer regional security cooperation.",
+          "sourceIds": [
+            "ir-r",
+            "ir-b"
+          ]
+        },
+        {
+          "text": "US sanctions and restrictions on Iranian maritime trade form the background to the summit.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a"
+          ]
+        },
+        {
+          "text": "The reports document severe economic strain in Iran, including inflation and currency weakness.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should US economic pressure be maintained as an effective means of obtaining concessions, or resisted through regional cooperation and diplomacy? Position A: Bessent, quoted by Reuters, argues the campaign is working and should continue, citing disruption of oil sales, financial networks and currency weakness. Position B: Pezeshkian, reported by Press TV, maintains that coercion will not break Iran's resolve and proposes regional economic integration and diplomacy. These are attributed official positions.",
+          "sourceIds": [
+            "ir-a",
+            "ir-b"
+          ]
+        },
+        {
+          "text": "The evidence establishes economic hardship and continuing regional trade, not complete isolation or political capitulation. AP reports restrictions adopted by Turkey as well as continuing land commerce. Economic damage and political effectiveness are different measures; the official claims are not equally verified conclusions.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a",
+            "ir-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether the summit's proposals will translate into significant trade or investment.",
+        "Whether economic pressure will lead to substantive negotiations or changes in Iranian policy.",
+        "The remaining volume of oil exports and future civilian hardship."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Bessent says the pressure campaign halted Iran's oil trade and severed financial networks.",
+          "sourceIds": [
+            "ir-a"
+          ],
+          "reason": "Treasury assertion; the reports do not establish that all transactions stopped."
+        },
+        {
+          "text": "Pezeshkian maintains that external coercion cannot break Iranian resolve.",
+          "sourceIds": [
+            "ir-b"
+          ],
+          "reason": "Political assertion and prediction, not a measurable established result."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "Two posts by Press TV reproduced in its contemporaneous summit coverage, rather than accessed directly on X, emphasize Pezeshkian's hopes for regional cooperation and his proposed three-year implementation plan. They reflect one state broadcaster's framing of the summit, not broader public opinion.",
+        "examples": [
+          "https://x.com/PressTV/status/2128838177427194096",
+          "https://x.com/PressTV/status/2128838744954552602"
+        ]
+      }
+    },
+    {
+      "id": "imo-shipping-carbon-levy-delay-2026-12-04",
+      "eventId": "gl-imo-shipping-decarbonization-framework-2025-2026",
+      "title": "Global shipping carbon-price agreement delayed again",
+      "summary": "The International Maritime Organization ended its London talks on December 4 without adopting an emissions-pricing framework for international shipping. Negotiations are due to resume in 2027. Pacific island and European supporters favor binding charges, while the US advocates voluntary incentives and Saudi Arabia proposes direct investment in emissions reduction.",
+      "whyItMatters": "International shipping produces roughly three percent of global greenhouse gas emissions. Delayed rules prolong uncertainty about fuel investment, fleet renewal and climate finance across global supply chains.",
+      "region": "Global",
+      "tags": [
+        "IMO",
+        "shipping",
+        "climate",
+        "carbon pricing",
+        "energy transition",
+        "trade"
+      ],
+      "selectionRationale": "Global regulatory scope, climate implications and lasting investment consequences across the maritime economy.",
+      "evidenceNote": "Guardian report precedes the final meeting outcome and records the opposition to weakening the framework; AP and Reuters report the final deferral. No contradiction arises from their differing reporting times.",
+      "articles": [
+        {
+          "id": "im-r",
+          "role": "reference",
+          "headline": "Countries again delay decision on global fee for shipping emissions",
+          "url": "https://abcnews.com/Business/wireStory/countries-delay-decision-global-fee-shipping-emissions-138666331",
+          "publishedAt": "2026-12-04",
+          "genre": "Original Associated Press dispatch by Sibi Arasu and Jennifer McDermott, hosted by ABC News",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Associated Press (ABC News host)",
+            "domain": "abcnews.com",
+            "country": "United States / international",
+            "ownership": "Independent news cooperative (originating newsroom)",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Negotiation outcome and competing mechanisms",
+            "rationale": "Reports deferral, alternatives and perspectives from governments, industry and climate advocates."
+          },
+          "summary": "Governments postponed the decision until next year; a binding emissions charge and direct-investment alternatives remain under discussion.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-05T07:17:53.453Z",
+            "method": "research-tool",
+            "note": "Full AP dispatch readable; ABC displays December 4 10:27 AM, timezone not isolated; original AP bylines verified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-05T07:17:53.453Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion time; current readable page, not an immutable cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "im-a",
+          "role": "contrast_a",
+          "headline": "Cop31 host Turkey leads push to sink shipping carbon levy",
+          "url": "https://www.theguardian.com/environment/2026/dec/04/turkey-global-shipping-carbon-levy",
+          "publishedAt": "2026-12-04T05:00:00Z",
+          "genre": "Original reporting by Fiona Harvey",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "The Guardian",
+            "domain": "theguardian.com",
+            "country": "United Kingdom",
+            "ownership": "Guardian Media Group / Scott Trust",
+            "ownershipGroup": "guardian-media-group",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Mandatory climate levy and vulnerable states",
+            "rationale": "Foregrounds Pacific representatives' objections to delay and the proposed climate-finance benefits."
+          },
+          "summary": "Tuvalu and Vanuatu oppose weakening the proposed levy; the report examines commercial and political interests behind opposition.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-05T07:17:53.453Z",
+            "method": "research-tool",
+            "note": "Full article readable; first published December 4 00:00 EST, modified 00:02 EST, both before cutoff."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-05T07:17:53.453Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion time; current readable page, not an immutable cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "im-b",
+          "role": "contrast_b",
+          "headline": "UN shipping agency talks end without carbon price deal",
+          "url": "https://www.streetinsider.com/Reuters/UN%2Bshipping%2Bagency%2Btalks%2Bend%2Bwithout%2Bcarbon%2Bprice%2Bdeal/27437056.html",
+          "publishedAt": "2026-12-04",
+          "genre": "Original Reuters dispatch by Enes Tunagur, hosted by StreetInsider",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Reuters (StreetInsider host)",
+            "domain": "streetinsider.com",
+            "country": "United Kingdom / international",
+            "ownership": "Thomson Reuters (originating newsroom)",
+            "ownershipGroup": "thomson-reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "US alternative to mandatory pricing",
+            "rationale": "Documents the US delegation's written proposal for voluntary rewards, alongside support for a levy and industry concerns."
+          },
+          "summary": "The US rejects a global carbon levy and proposes voluntary incentives including certain gas-based fuels; the talks ended without agreement.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-05T07:17:53.453Z",
+            "method": "research-tool",
+            "note": "Full Reuters text readable without login; host displays December 4 6:11 AM EST; wire dateline December 4; original wire clock not separately verified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-05T07:17:53.453Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion time; current readable page, not an immutable cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "The IMO talks ended without adoption of a global shipping carbon-price mechanism; negotiations continue in 2027.",
+          "sourceIds": [
+            "im-r",
+            "im-b"
+          ]
+        },
+        {
+          "text": "Several European and Pacific governments support a mandatory emissions charge; the US and Saudi Arabia oppose the original mechanism.",
+          "sourceIds": [
+            "im-r",
+            "im-a",
+            "im-b"
+          ]
+        },
+        {
+          "text": "International shipping accounts for approximately three percent of global greenhouse gas emissions.",
+          "sourceIds": [
+            "im-r",
+            "im-a",
+            "im-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should the IMO adopt a binding international emissions levy or use voluntary incentives instead? Position A: Tuvalu's Simon Kofe and Vanuatu's Nigel Morrison, quoted by The Guardian, defend climate ambition and oppose further weakening, pointing to the needs of vulnerable countries. Position B: the US delegation's submission, reported by Reuters, rejects a mandatory levy and proposes voluntary rewards for alternative fuels including LNG and bio-LNG. AP separately reports Saudi Arabia's direct-investment alternative. The policy disagreement is about mechanism, not the mere timing of publication.",
+          "sourceIds": [
+            "im-a",
+            "im-b",
+            "im-r"
+          ]
+        },
+        {
+          "text": "The accounts converge on the continuing regulatory impasse and global significance of maritime emissions. No selected report demonstrates how much revenue or emissions reduction either mechanism would achieve; Reuters and AP report investment uncertainty while the Guardian documents concern over weaker ambition.",
+          "sourceIds": [
+            "im-r",
+            "im-a",
+            "im-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether a mandatory levy or an alternative will gain sufficient support in 2027.",
+        "When any eventual rules will enter into force and what fuels will qualify.",
+        "How delayed regulation will affect investment and emissions."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Proponents anticipate that a levy would generate substantial funds for cleaner shipping and vulnerable countries.",
+          "sourceIds": [
+            "im-a"
+          ],
+          "reason": "Projected revenue depends on final rules and implementation."
+        },
+        {
+          "text": "Climate advocates warn delay could lock the fleet into continued fossil-fuel use.",
+          "sourceIds": [
+            "im-r"
+          ],
+          "reason": "A forward-looking assessment, not an observed final outcome."
+        }
+      ]
+    },
+    {
+      "id": "israel-eisenkot-unity-offer-2026-12-04",
+      "eventId": "me-israel-parliamentary-election-2026",
+      "title": "Eisenkot pursues alternative coalition as Netanyahu renews unity offer",
+      "summary": "Gadi Eisenkot met Israel's president as his December 6 government-formation deadline approached. Netanyahu renewed his unity proposal with concessions concerning judicial changes, a state inquiry and a rotating premiership. Eisenkot questioned its sincerity and said he would present a narrower emergency government if a broad coalition proved impossible. Negotiations with United Torah Judaism remained unfinished.",
+      "whyItMatters": "Israel's next government could shape regional conflict policy, relations with allies, military conscription and institutional accountability.",
+      "region": "Middle East",
+      "tags": [
+        "Israel",
+        "Eisenkot",
+        "Netanyahu",
+        "coalition",
+        "elections",
+        "conscription",
+        "judiciary"
+      ],
+      "selectionRationale": "Potential change in leadership during regional conflicts, with implications for foreign policy and constitutional institutions.",
+      "evidenceNote": "The offer and Eisenkot's response were public statements; no coalition agreement or confidence vote was established. Guardian's updated article remains before the cutoff; negotiations are reported as provisional.",
+      "articles": [
+        {
+          "id": "is-r",
+          "role": "reference",
+          "headline": "Israel’s Eisenkot races to form government before Sunday deadline",
+          "url": "https://www.theguardian.com/world/2026/dec/04/israel-eisenkot-races-to-form-government-before-sunday-deadline",
+          "publishedAt": "2026-12-04T15:04:00Z",
+          "genre": "Original political reporting by William Christou",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "The Guardian",
+            "domain": "theguardian.com",
+            "country": "United Kingdom",
+            "ownership": "Guardian Media Group / Scott Trust",
+            "ownershipGroup": "guardian-media-group",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Coalition negotiations and deadlines",
+            "rationale": "Reports meeting with president, conscription negotiations and political obstacles; includes editorially critical context on anti-Arab rhetoric."
+          },
+          "summary": "Eisenkot seeks support across parties, including UTJ, while Netanyahu contests the emerging coalition.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-05T07:17:53.453Z",
+            "method": "research-tool",
+            "note": "Full original article readable; first published December 4 10:04 EST; modified 14:14 EST, both before cutoff."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-05T07:17:53.453Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion time; current readable page, not an immutable cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "is-a",
+          "role": "contrast_a",
+          "headline": "Netanyahu agrees to Oct. 7 probe by specific judge, judicial reform freeze in unity gov't proposal",
+          "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-917119",
+          "publishedAt": "2026-12-04",
+          "genre": "Original Jerusalem Post staff report, with Keshet Neev and Asher Smith",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "The Jerusalem Post",
+            "domain": "jpost.com",
+            "country": "Israel",
+            "ownership": "Jerusalem Post Group",
+            "ownershipGroup": "jerusalem-post-group",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Netanyahu's renewed unity proposal",
+            "rationale": "Foregrounds his stated concessions and security rationale, while noting his prior resistance to a state inquiry."
+          },
+          "summary": "Netanyahu offers a conditional state inquiry, pause in judicial reform and second turn in a rotating premiership, arguing a unity government would safeguard security.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-05T07:17:53.453Z",
+            "method": "research-tool",
+            "note": "Full article readable; December 4 14:50, updated 21:52, displayed local clock; date precision retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-05T07:17:53.453Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion time; current readable page, not an immutable cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "is-b",
+          "role": "contrast_b",
+          "headline": "Eisenkot: I’m trying for broad coalition, will set up emergency government if needed",
+          "url": "https://www.timesofisrael.com/eisenkot-im-trying-for-broad-coalition-will-set-up-emergency-government-if-needed/",
+          "publishedAt": "2026-12-04",
+          "genre": "Original report by Stav Levaton and ToI staff",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "The Times of Israel",
+            "domain": "timesofisrael.com",
+            "country": "Israel",
+            "ownership": "Times of Israel newsroom",
+            "ownershipGroup": "times-of-israel",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Eisenkot's alternative to unity with Netanyahu",
+            "rationale": "Reports Eisenkot's plan and doubts about Netanyahu's sincerity, with context on the conditional inquiry and coalition talks."
+          },
+          "summary": "Eisenkot favors a broad alternative government and a minority emergency government as fallback; he challenges the consistency of Netanyahu's public and private positions.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-05T07:17:53.453Z",
+            "method": "research-tool",
+            "note": "Full original article readable; December 4 7:29 pm displayed, timezone not separately verified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-05T07:17:53.453Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion time; current readable page, not an immutable cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Eisenkot faced a December 6 government-formation deadline and had the option of seeking an extension.",
+          "sourceIds": [
+            "is-r",
+            "is-b"
+          ]
+        },
+        {
+          "text": "Netanyahu offered a conditional state inquiry, a freeze on judicial reform and a second turn in a rotation premiership.",
+          "sourceIds": [
+            "is-a",
+            "is-b"
+          ]
+        },
+        {
+          "text": "Negotiations with United Torah Judaism included military-conscription provisions and had not been finally settled.",
+          "sourceIds": [
+            "is-r",
+            "is-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should Eisenkot accept Netanyahu's renewed rotation-based unity offer or proceed with an alternative coalition? Position A: Netanyahu, quoted by The Jerusalem Post, presents a rotation and conditional inquiry and judicial-reform pause as substantial concessions necessary for national security. Position B: Eisenkot, reported by The Times of Israel, argues the public proposal is inconsistent with private discussions and favors an alternative broad government or minority emergency government. The disagreement is over coalition strategy and credibility, not the existence of the offer.",
+          "sourceIds": [
+            "is-a",
+            "is-b"
+          ]
+        },
+        {
+          "text": "The reports establish the offer, ongoing talks and deadline, not the sincerity of either actor or the stability of any proposed coalition. Guardian's account identifies the parliamentary and conscription compromises facing Eisenkot.",
+          "sourceIds": [
+            "is-r",
+            "is-a",
+            "is-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether a coalition would be agreed by the deadline or an extension requested.",
+        "Whether UTJ's leadership would approve the conscription compromise.",
+        "Whether any promised state inquiry or judicial changes would be implemented."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Netanyahu argues a rotation-based unity government would safeguard national security.",
+          "sourceIds": [
+            "is-a"
+          ],
+          "reason": "A policy prediction, not an independently established outcome."
+        },
+        {
+          "text": "Eisenkot alleges Netanyahu's private position contradicts his public offer.",
+          "sourceIds": [
+            "is-b"
+          ],
+          "reason": "Private negotiation substance not independently established by the selected reporting."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A Netanyahu post reproduced in contemporaneous Times of Israel reporting, rather than accessed directly on X, invokes Hanukkah and collective security to argue for unity. This is one politician's public framing, not evidence that the coalition proposal would succeed or a measure of public opinion.",
+        "examples": [
+          "https://x.com/netanyahu/status/2128829318780403983"
+        ]
+      }
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-05T07:17:53.453Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Research and X observation completed 2026-12-05T07:17:53.453Z; retrieval and check times record completion of this research session, not a cutoff-time capture. Full pages, headlines, genres and visible publication metadata inspected; date-only precision where original clock or timezone is not separately verified. Wire copies count only as the originating newsroom. Iran AP copies at Iran Times and Yahoo failed to open and WSB returned geographical HTTP 451; readable ABC-hosted AP report used instead, with Friday content corroborated by Press TV and AP copy https://www.stamfordadvocate.com/news/world/article/iran-courts-its-neighbors-as-it-seeks-relief-from-22563933.php updated December 4 morning. KSL version visibly updated later and not selected. No captures or fingerprints verified. Native X search combining ECO Pezeshkian, IMO shipping and Eisenkot for December 4 returned inaccessible; no access bypass. Iran: broader searches for Pezeshkian ECO summit Tehran, Pakistan and X located contemporaneous Press TV reproduction https://www.presstv.co.uk/Detail/2026/12/04/782315/pezeshkian-to-eco-summit-iranian-nation-cannot-be-broken-by-force (December 4 14:26 GMT), with identifiable post text and exact URLs https://x.com/PressTV/status/2128838177427194096 (Snowflake 2026-12-04T13:05:48.056Z) and https://x.com/PressTV/status/2128838744954552602 (2026-12-04T13:08:03.365Z); direct status links returned inaccessible. Both precede reproduction and fall in Paris window. IMO: wider searches for IMO net zero framework, MEPC 85, shipping carbon levy, Simon Kofe, X and Twitter and adjacent dates surfaced dated industry/news reports, including https://datamarnews.com/noticias/imo-environmental-rules-marine-fuel-greenhouse-gas-emissions/ and an outbound shortlink to an earlier article, but no usable identifiable status text with exact original post URL and verified timestamp; Amoledo lead inaccessible. No eligible discourse retained, not an observed absence of conversation. Israel: wider searches for Eisenkot Netanyahu unity, Hanukkah, coalition and X yielded contemporaneous https://www.timesofisrael.com/eisenkot-im-trying-for-broad-coalition-will-set-up-emergency-government-if-needed/ (December 4 7:29 pm displayed Israeli news page) containing Netanyahu's attributed Hebrew post and link https://x.com/netanyahu/status/2128829318780403983 (Snowflake 2026-12-04T12:30:35.990Z); direct status inaccessible. Earlier December 2 and November 29 coverage excluded from discourse because outside window. No historical daily volume signal available for any story; attention omitted independently. Current reproductions not immutable, subsequent undetected edits possible. X not used to establish news facts. Local repository clone unavailable due to DNS; manual schema and semantic checks plus repository CI. New IMO event ID assigned after archive search found no matching entry."
+  }
+}
