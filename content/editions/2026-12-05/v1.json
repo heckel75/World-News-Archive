@@ -1,0 +1,592 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-05",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-05T22:59:59Z",
+  "recordedAt": "2026-12-06T07:56:23.991Z",
+  "kind": "daily",
+  "selectionSummary": "Editorial selection by cross-border consequences, breadth of independent reporting and durable significance: Gulf energy security and nuclear diplomacy, participation in Ukraine peace negotiations, and foreign investment and regional tensions after the Reko Diq attack. Other developments considered included Cuba's airspace dispute, Gambian elections and Israel's coalition negotiations. These three offered substantial verified disagreement on a common question.",
+  "snapshot": {
+    "summary": "Diplomatic impasses and contested attribution complicate international security and investment.",
+    "connections": [
+      "Iran and Ukraine demonstrate disagreement over the conditions and participants of negotiations.",
+      "The Pakistan story illustrates the difference between confirmed events and disputed responsibility; security claims across all three stories need independent evidence."
+    ],
+    "uncertainties": [
+      "Whether an enrichment and navigation compromise can be negotiated.",
+      "Whether European participation in Ukraine talks will be agreed.",
+      "Whether Reko Diq can resume work and whether allegations of external involvement can be substantiated."
+    ]
+  },
+  "stories": [
+    {
+      "id": "iran-doha-nuclear-diplomacy-2026-12-05",
+      "eventId": "me-iran-us-israel-war-hormuz-2026",
+      "title": "UN chief proposes nuclear compromise to restore Hormuz navigation",
+      "region": "Middle East",
+      "tags": [
+        "Iran",
+        "United States",
+        "Hormuz",
+        "nuclear diplomacy",
+        "United Nations",
+        "Qatar"
+      ],
+      "summary": "At the Doha Forum, UN Secretary-General António Guterres proposed an agreement pairing freedom of navigation through Hormuz with monitored civilian uranium enrichment in Iran. The proposal conflicts with US President Donald Trump's opposition to continued Iranian enrichment. Qatar's prime minister described mediation as difficult; no agreement was announced.",
+      "whyItMatters": "The conflict threatens global energy supplies, shipping and regional security. An enrichment arrangement would have implications for nuclear non-proliferation and inspections.",
+      "selectionRationale": "International energy exposure, risk of continued war and documented competing diplomatic approaches.",
+      "evidenceNote": "Guterres's proposed enrichment level is his characterization and suggested negotiating framework, not an independent legal conclusion about a numerical NPT limit. AP documents the diplomatic impasse. CBS live coverage was updated after cutoff; only its individually dated 12:11 PM December 5 original CBS entry is used.",
+      "articles": [
+        {
+          "id": "ir-r",
+          "role": "reference",
+          "headline": "Iran says war with US remains volatile as leaders at Doha Forum voice frustration",
+          "url": "https://cmg-cmg-tv-10020-prod.web.arc-cdn.net/news/world/leaders-doha-forum/DUZQF2VABY77RLXA2VEUJ4WXOY/",
+          "publishedAt": "2026-12-05",
+          "genre": "Original AP reporting by Samy Magdy and Kareem Chehayeb",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Associated Press (Boston 25 News host)",
+            "domain": "cmg-cmg-tv-10020-prod.web.arc-cdn.net",
+            "country": "United States",
+            "ownership": "Associated Press (originating newsroom)",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Diplomatic impasse and regional context",
+            "rationale": "Reports Qatar's mediation challenges and Iran's stated willingness to negotiate without claiming a breakthrough."
+          },
+          "summary": "Qatar described difficult mediation while Iran's foreign minister warned of renewed escalation and maintained Tehran's earlier proposal.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-06T07:56:23.991Z",
+            "method": "research-tool",
+            "note": "Full AP dispatch readable; Boston 25 host displays December 5 10:26 AM EST; other AP copies confirm December 5 publication. Original wire clock not separately verified; original AP page also inspected."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-06T07:56:23.991Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ir-a",
+          "role": "contrast_a",
+          "headline": "Iran may reopen strait of Hormuz if US accepts its nuclear rights, says UN secretary general",
+          "url": "https://www.theguardian.com/world/2026/dec/05/iran-reopen-strait-of-hormuz-us-accepts-nuclear-rights-says-un-secretary-general",
+          "publishedAt": "2026-12-05T11:39:00Z",
+          "genre": "Original reporting by Patrick Wintour",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "The Guardian",
+            "domain": "theguardian.com",
+            "country": "United Kingdom",
+            "ownership": "Guardian Media Group / Scott Trust",
+            "ownershipGroup": "guardian-media-group",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Inspected civilian enrichment as compromise",
+            "rationale": "Foregrounds Guterres's proposed linkage of navigation and supervised civilian enrichment; distinguishes it from Washington's position."
+          },
+          "summary": "Guterres proposes restoring navigation while allowing monitored low-level enrichment. The report notes Iran's higher past enrichment and US opposition.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-06T07:56:23.991Z",
+            "method": "research-tool",
+            "note": "Full original article readable; first published 06:39 EST December 5, modified 11:23 EST, both before cutoff."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-06T07:56:23.991Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ir-b",
+          "role": "contrast_b",
+          "headline": "Iranian foreign minister meets with U.N. chief in Doha",
+          "url": "https://www.cbsnews.com/live-updates/iran-war-donald-trump-strait-of-hormuz-israel-strikes-doubles-down-demands/#post-update-bd0a9816",
+          "publishedAt": "2026-12-05T17:11:00Z",
+          "genre": "Original CBS liveblog entry by Mark Osborne",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "CBS News",
+            "domain": "cbsnews.com",
+            "country": "United States",
+            "ownership": "CBS News",
+            "ownershipGroup": "cbs-news",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "US opposition to continued enrichment",
+            "rationale": "Contrasts Guterres's proposal with Trump's position and his stated concern over previous high enrichment."
+          },
+          "summary": "The entry reports Guterres's proposal and Trump's rejection of even low-level Iranian enrichment, citing Trump's Friday speech.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-06T07:56:23.991Z",
+            "method": "research-tool",
+            "note": "Full original CBS entry readable; dated December 5 12:11 PM, parent liveblog displays EST; parent updated 18:12 EST after Paris cutoff. Only this pre-cutoff entry used, no wire entries."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-06T07:56:23.991Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "The Doha Forum provided a venue for diplomatic discussion of the ongoing US-Iran conflict.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a",
+            "ir-b"
+          ]
+        },
+        {
+          "text": "Guterres publicly proposed combining freedom of navigation with inspected civilian enrichment; the US position reported by both accounts rejects continued enrichment.",
+          "sourceIds": [
+            "ir-a",
+            "ir-b"
+          ]
+        },
+        {
+          "text": "Iran's foreign minister and international mediators continued discussing a possible negotiated settlement without an announced agreement.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a",
+            "ir-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should a settlement allow monitored civilian uranium enrichment or require Iran to stop enrichment? Position A: Guterres, reported by The Guardian, argues that inspected civilian enrichment and free navigation can form a compromise, invoking the non-proliferation framework. Position B: Trump, reported in CBS's original entry, rejects continued enrichment because he regards Iran's previous enrichment levels as evidence of a weapons risk. These are attributed policy positions, not outlet endorsements.",
+          "sourceIds": [
+            "ir-a",
+            "ir-b"
+          ]
+        },
+        {
+          "text": "The articles establish that the competing proposals were publicly articulated and that mediation remained difficult. They do not establish that the proposed bargain is acceptable to either government or that Iran has decided to build a nuclear weapon. The treaty itself is not being independently interpreted in this edition.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a",
+            "ir-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether Iran and the United States would agree on enrichment and inspection arrangements.",
+        "Whether free navigation could be restored under a negotiated settlement.",
+        "Whether mediators would secure a new round of talks."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Guterres expects that agreement on enrichment and navigation could unlock the other issues.",
+          "sourceIds": [
+            "ir-a",
+            "ir-b"
+          ],
+          "reason": "A diplomatic assessment, not an established outcome."
+        },
+        {
+          "text": "Trump alleges Iran is pursuing a nuclear weapon; Iran denies that objective.",
+          "sourceIds": [
+            "ir-b"
+          ],
+          "reason": "Intent is disputed and not established by the selected articles."
+        }
+      ]
+    },
+    {
+      "id": "ukraine-europe-peace-format-2026-12-05",
+      "eventId": "eu-russia-ukraine-war-2022",
+      "title": "Kremlin conditions European participation in Ukraine peace talks",
+      "region": "Europe",
+      "tags": [
+        "Ukraine",
+        "Russia",
+        "European Union",
+        "NATO",
+        "United States",
+        "diplomacy"
+      ],
+      "summary": "After a December 4 coordination meeting, European and Ukrainian representatives called for multilateral peace talks to begin promptly. On December 5 Kremlin spokesman Dmitry Peskov said Moscow wanted European positions clarified before changing the format. He referred to a purported British-French transcript whose authenticity had been rejected by both governments. No new meeting date had been agreed.",
+      "whyItMatters": "Participation and security guarantees shape the credibility of a prospective settlement and Europe's long-term security architecture.",
+      "selectionRationale": "Potential consequences for ending a major war, international security arrangements and diplomatic legitimacy.",
+      "evidenceNote": "The joint declaration establishes that the participants expressed readiness, not that every negotiating issue was resolved. Moscow's argument relies partly on an unsupported purported transcript; its authenticity is not established by the selected reporting.",
+      "articles": [
+        {
+          "id": "uk-r",
+          "role": "reference",
+          "headline": "Ukraine, U.S., EU and NATO agree on joint position, urge Russia to begin peace talks",
+          "url": "https://english.nv.ua/nation/ukraine-us-eu-and-nato-say-they-are-ready-for-peace-talks-with-russia-50665416.html",
+          "publishedAt": "2026-12-05",
+          "genre": "Original NV news report edited by Demian Shevko",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "The New Voice of Ukraine",
+            "domain": "nv.ua",
+            "country": "Ukraine",
+            "ownership": "NV newsroom",
+            "ownershipGroup": "nv-ukraine",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Coordination meeting and joint statement",
+            "rationale": "Summarizes the official statement, participants and unresolved meeting date."
+          },
+          "summary": "NV describes the December 4 coordination meeting and the call for Russia to agree a date.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-06T07:56:23.991Z",
+            "method": "research-tool",
+            "note": "Full article text readable; premium audio promotion did not block text. December 5 11:43 AM displayed; date precision retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-06T07:56:23.991Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-a",
+          "role": "contrast_a",
+          "headline": "Officials from Europe, Ukraine, US meet to align positions ahead of peace talks with Russia",
+          "url": "https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/",
+          "publishedAt": "2026-12-05",
+          "genre": "Original political reporting by Abbey Fenbert",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "The Kyiv Independent",
+            "domain": "kyivindependent.com",
+            "country": "Ukraine",
+            "ownership": "The Kyiv Independent newsroom",
+            "ownershipGroup": "kyiv-independent",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Prompt inclusive negotiations",
+            "rationale": "Reports European and Ukrainian calls for a multilateral meeting and UK-French criticism of Russian delay."
+          },
+          "summary": "European officials seek talks including Russia, Ukraine, the US and Europe; the report notes doubts about Moscow's willingness.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-06T07:56:23.991Z",
+            "method": "research-tool",
+            "note": "Full original report readable; December 5 1:38 AM displayed, timezone not isolated."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-06T07:56:23.991Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-b",
+          "role": "contrast_b",
+          "headline": "Kremlin says it wants Europeans to clarify their position on Ukraine talks, state media report",
+          "url": "https://www.reuters.com/world/europe/kremlin-says-it-wants-europeans-clarify-their-position-ukraine-talks-state-media-2026-12-05/",
+          "publishedAt": "2026-12-05",
+          "genre": "Original Reuters reporting by Lucy Papachristou",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom / international",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "thomson-reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Moscow's conditional approach",
+            "rationale": "Reports Peskov's demand to clarify European positions and his rationale, while noting denials and the uncertain document provenance."
+          },
+          "summary": "Peskov says European participation depends on their positions and Putin's decision; the dispatch also reports the joint statement calling for negotiations.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-06T07:56:23.991Z",
+            "method": "research-tool",
+            "note": "Full wire report readable; December 5 dateline corroborated by Moscow Times Reuters republication at 18:15 MSK; original clock not displayed."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-06T07:56:23.991Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "A December 4 virtual meeting involved US envoys and representatives of Ukraine, European countries, the EU and NATO.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "The ensuing joint statement called for prompt negotiations with Russia and participation of European envoys.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should Europe enter multilateral talks promptly or should Moscow first require clarification of European positions and decide which representatives may participate? Position A: the European and Ukrainian participants, quoted by The Kyiv Independent, endorse immediate envoy-level talks and cite their coordination on security guarantees. Position B: Peskov, reported by Reuters, argues that European attitudes make the format questionable and that Moscow needs clarification; he cites the purported British-French transcript and lack of acceptance of Moscow's invitation. These are attributed positions, not necessarily newsroom views.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Reporting establishes the competing public positions, the coordination meeting and lack of an agreed new date. The British and French governments deny the alleged transcript, its provenance is obscure and Reuters reports authenticity doubts even among some pro-Kremlin outlets. It is not credible verified evidence of European intentions; the positions are not equally substantiated.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether Moscow would accept the proposed multilateral format and agree a date.",
+        "Whether any negotiating parties would make substantive concessions.",
+        "Whether the provenance of the purported transcript could be independently established."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Moscow alleges the purported transcript demonstrates European intentions to prolong the war.",
+          "sourceIds": [
+            "uk-b"
+          ],
+          "reason": "The material is unauthenticated and denied by London and Paris."
+        },
+        {
+          "text": "British and French officials characterize Moscow's conduct as deliberate stalling.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ],
+          "reason": "An attributed assessment of intent; the lack of an agreed date does not alone establish motive."
+        }
+      ]
+    },
+    {
+      "id": "pakistan-reko-diq-attack-2026-12-05",
+      "eventId": "as-pakistan-reko-diq-mining-security-2026",
+      "title": "Fatal Reko Diq mine attack strains Pakistan's investment and relations with India",
+      "region": "South Asia",
+      "tags": [
+        "Pakistan",
+        "India",
+        "Balochistan",
+        "mining",
+        "copper",
+        "foreign investment",
+        "security"
+      ],
+      "summary": "Pakistani authorities reported that eight civilians including foreign nationals died following an attack at the Reko Diq copper and gold development. Barrick confirmed the deaths and suspended work. Pakistani authorities alleged Indian sponsorship; Indian government sources denied involvement. A Baloch separatist group claimed responsibility, but independent evidence of any external sponsor was not established.",
+      "whyItMatters": "The mine is a major prospective source of copper and export revenue. The deaths of foreign personnel and disputed attribution threaten foreign investment and relations between nuclear-armed neighbors.",
+      "selectionRationale": "Human impact across national borders, major mineral investment and regional geopolitical implications.",
+      "evidenceNote": "Selected accounts distinguish reported fatalities and the company's suspension from the government's contested allegation of external sponsorship. No independent proof of Indian involvement or a definitive account of the deaths was established by cutoff.",
+      "articles": [
+        {
+          "id": "pk-r",
+          "role": "reference",
+          "headline": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack",
+          "url": "https://www.reuters.com/world/asia-pacific/militants-attack-barricks-reko-diq-project-pakistan-take-hostages-2026-12-04/",
+          "publishedAt": "2026-12-04",
+          "genre": "Original wire reporting by Asif Shahzad, Ariba Shahid and Mubasher Bukhari",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom / international",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "thomson-reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Human impact and economic consequences",
+            "rationale": "Reports official and company confirmations, suspension of work and investment context."
+          },
+          "summary": "Authorities and Barrick reported fatalities; the company suspended operations at its major copper-gold development.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-06T07:56:23.991Z",
+            "method": "research-tool",
+            "note": "Full wire text readable; original display December 4 9:26 PM; dispatch updated to December 5 reporting. December 5 final toll corroborated by Dawn; original clock timezone and update time not separately verified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-06T07:56:23.991Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "pk-a",
+          "role": "contrast_a",
+          "headline": "Govt says 8, including 3 foreigners, martyred in terrorist attack on Reko Diq camp as rescue operation concludes",
+          "url": "https://www.dawn.com/news/2049174",
+          "publishedAt": "2026-12-05",
+          "genre": "Original Dawn News Desk report",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Dawn",
+            "domain": "dawn.com",
+            "country": "Pakistan",
+            "ownership": "Dawn Media Group",
+            "ownershipGroup": "dawn-media-group",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Pakistan's official external-sponsorship accusation",
+            "rationale": "Foregrounds the Pakistani government's attribution and its account of the incident; the honorific headline reflects official wording."
+          },
+          "summary": "Pakistani authorities attribute the attack to groups they allege are Indian-sponsored and portray it as intended to undermine development.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-06T07:56:23.991Z",
+            "method": "research-tool",
+            "note": "Full article readable; published December 5, updated December 5 11:14 PM displayed; date precision retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-06T07:56:23.991Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "pk-b",
+          "role": "contrast_b",
+          "headline": "India Rejects Pakistan’s Allegations Over Mine Attack",
+          "url": "https://www.deccanchronicle.com/nation/india-rejects-pakistans-allegations-over-mine-attack-2011187",
+          "publishedAt": "2026-12-05T16:45:00Z",
+          "genre": "Original reporting by Sridhar Kumaraswamy",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "Deccan Chronicle",
+            "domain": "deccanchronicle.com",
+            "country": "India",
+            "ownership": "Deccan Chronicle newsroom",
+            "ownershipGroup": "deccan-chronicle",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Indian denial and domestic security explanation",
+            "rationale": "Reports Indian government sources rejecting the external attribution and emphasizes local separatist grievances as context."
+          },
+          "summary": "Indian government sources deny the allegations and argue Pakistan should address domestic security failures.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-06T07:56:23.991Z",
+            "method": "research-tool",
+            "note": "Full original report readable, explicitly sourced to Deccan Chronicle; December 5 10:15 PM IST."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-06T07:56:23.991Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion timestamp; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "A deadly attack affected the Reko Diq project in Balochistan and involved foreign workers.",
+          "sourceIds": [
+            "pk-r",
+            "pk-a",
+            "pk-b"
+          ]
+        },
+        {
+          "text": "Pakistani officials reported eight civilian fatalities, including three foreign nationals.",
+          "sourceIds": [
+            "pk-r",
+            "pk-a"
+          ]
+        },
+        {
+          "text": "Pakistani officials alleged Indian involvement; Indian government sources rejected the allegation.",
+          "sourceIds": [
+            "pk-a",
+            "pk-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: was the Reko Diq attack externally sponsored by India or should it be understood as a domestic security problem without established Indian involvement? Position A: Pakistan's government, reported by Dawn, alleges Indian sponsorship and presents the targeting of investment as an attempt to sabotage development. Position B: Indian government sources, reported by Deccan Chronicle, reject that attribution and argue that Islamabad is deflecting from internal security problems. Neither side provides independently verifiable evidence of external sponsorship in the selected reports.",
+          "sourceIds": [
+            "pk-a",
+            "pk-b"
+          ]
+        },
+        {
+          "text": "The attack, fatalities reported by authorities and confirmed by Barrick, and existence of competing official statements are established. Reuters reports a separatist group's claim of responsibility, which does not establish an external sponsor. The denial and accusation are not independent forensic evidence.",
+          "sourceIds": [
+            "pk-r",
+            "pk-a",
+            "pk-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether independent evidence would establish external sponsorship or other responsibility.",
+        "When work at Reko Diq could safely resume.",
+        "Whether the incident would affect financing and diplomatic relations."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Pakistani authorities allege Indian sponsorship.",
+          "sourceIds": [
+            "pk-a",
+            "pk-b"
+          ],
+          "reason": "No independently verified supporting evidence in the selected reports; India denies it."
+        },
+        {
+          "text": "Indian government sources characterize the accusation as an attempt to shift blame for domestic failures.",
+          "sourceIds": [
+            "pk-b"
+          ],
+          "reason": "The motive for the accusation is not independently established."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "Posts reproduced in contemporaneous Express Tribune reporting, rather than accessed directly on X, show Chief Minister Sarfraz Bugti emphasizing the rescue effort and the federal government framing the attack as externally sponsored. They represent two official accounts, not independent evidence of sponsorship or a measure of wider public opinion.",
+        "examples": [
+          "https://x.com/PakSarfrazbugti/status/2129111000729477135",
+          "https://x.com/GovtofPakistan/status/2129254328187920432"
+        ]
+      }
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-06T07:56:23.991Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Research and X observation completed 2026-12-06T07:56:23.991Z; article check and retrieval times denote session completion, not historical captures. Actual pages inspected, with date-only precision where original clock or timezone was not verified. AP's CityNews host was inaccessible; original AP and a readable Boston 25 syndicated version inspected, with AP counted as origin. Guardian and CBS entry verify the UN proposal and US position; CBS parent updated 23:12 UTC after cutoff, only its 17:11 UTC original CBS entry retained. Reuters Ukraine publication date corroborated by same-wire Moscow Times host; no additional independent credit. Reuters mine report began December 4 and contains December 5 developments; final civilian toll corroborated by Dawn, no later developments imported. ET Online showed only updated metadata, replaced by Deccan Chronicle's original dated report. No archives or fingerprints checked. Native X search combining Doha Araghchi, Ukraine Kushner and Reko Diq for December 5 failed (page inaccessible), no bypass. Iran: broader searches for Doha Forum Guterres, Araghchi, Hormuz, X and status links located Times of Israel live coverage with unrelated posts, Al Jazeera video and Anadolu report of a Guterres message; Anadolu reproduction https://cdnassets.aa.gss.superonline.net/en/world/un-chief-meets-iranian-qatari-foreign-ministers-calls-for-negotiated-settlement-to-regional-conflict/4149078 could not be opened and no usable exact status with substantive relevant content was verified. Ukraine: searches for Kushner, Witkoff, Peskov, Ukraine talks, X and status links led to https://kyivindependent.com/officials-from-europe-ukraine-us-meet-to-align-positions-ahead-of-peace-talks-with-russia/ and https://x.com/jaredkushner/status/2128957977973411874 (direct access failed; decoded 2026-12-04T21:01:50.732Z, outside Paris window); NV reproduces same statements but no new eligible status found. Pakistan: searches for Reko Diq, Barrick, Bugti, X and adjacent dates yielded https://tribune.com.pk/story/2644027/terrorists-attack-reko-diq-camp-in-chagai-take-foreign-nationals-citizens-hostage-cm-bugti (dated December 5, identifiable embedded text and exact links). Direct status pages inaccessible; retained https://x.com/PakSarfrazbugti/status/2129111000729477135 (2026-12-05T07:09:54.200Z) and https://x.com/GovtofPakistan/status/2129254328187920432 (2026-12-05T16:39:26.129Z), both Snowflake timestamps in Paris day; contemporaneous reproduction dated December 5, Pakistan local publication day ends before Paris cutoff. Earlier Bugti status https://x.com/PakSarfrazbugti/status/2128957019671646352 (2026-12-04T20:58:02.255Z) excluded. Dawn Foreign Office link https://x.com/ForeignOfficePk/status/2129266252711608430 (2026-12-05T17:26:49.157Z) inaccessible; not retained as discourse because linked report does not supply enough substantive distinct framing. Current reproductions not immutable; undetected edits possible. No suitable historical daily trend/volume signal for any story; attention omitted independently of discourse, not evidence of low volume. X not used to establish news facts. Local clone unavailable (DNS) and local Node version 22 rather than recommended 24; manual schema and semantic checks plus repository CI. Reko Diq event ID assigned to this specific event."
+  }
+}
