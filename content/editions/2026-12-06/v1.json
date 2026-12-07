@@ -1,0 +1,568 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-06",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-06T22:59:59Z",
+  "recordedAt": "2026-12-07T07:40:42.315Z",
+  "kind": "daily",
+  "selectionSummary": "Selected three distinct developments based on cross-border security and economic effects, breadth of reporting, human consequences and lasting institutional significance; this is an editorial selection, not an objective ranking.",
+  "snapshot": {
+    "summary": "Competing claims about legitimate authority, security and coercive pressure shape government formation, maritime confrontations and Gulf diplomacy.",
+    "connections": [
+      "Israel's proposed coalition and the maritime dispute each raise questions about legitimate political or legal authority.",
+      "The South China Sea and Hormuz disputes affect international navigation and regional security."
+    ],
+    "uncertainties": [
+      "Israeli parliamentary approval, independent maritime incident evidence and a negotiated Iran settlement remained unresolved at cutoff."
+    ]
+  },
+  "stories": [
+    {
+      "id": "israel-coalition-2026-12-06",
+      "eventId": "me-israel-parliamentary-election-2026",
+      "title": "Eisenkot announces minority government agreement ahead of deadline",
+      "summary": "Gadi Eisenkot informed President Isaac Herzog that he had assembled a proposed government, opening the way to a parliamentary confidence vote. His emergency coalition strategy relies on outside support from Arab-led parties; Benjamin Netanyahu advocates a broader unity government instead. The announcement did not itself transfer power.",
+      "whyItMatters": "Israel's next government could change regional diplomacy, military policy and the political inclusion of Arab citizens.",
+      "region": "Middle East",
+      "tags": [
+        "Israel",
+        "Eisenkot",
+        "Netanyahu",
+        "coalition",
+        "elections",
+        "regional security"
+      ],
+      "selectionRationale": "Government formation in a regional military power with international security consequences.",
+      "evidenceNote": "Notification and the prospect of a vote are established, not its outcome. Reports use different counts of confirmed and prospective supporters; no exact coalition total is asserted here.",
+      "articles": [
+        {
+          "id": "il-r",
+          "role": "reference",
+          "headline": "Eisenkot tells Herzog he has formed a government, paving way for Netanyahu’s ouster",
+          "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-tells-herzog-he-has-formed-a-government-paving-way-for-netanyahus-ouster/",
+          "publishedAt": "2026-12-06",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "The Times of Israel",
+            "domain": "timesofisrael.com",
+            "country": "Israel",
+            "ownership": "Times of Israel newsroom",
+            "ownershipGroup": "times-of-israel",
+            "ownershipSource": null
+          },
+          "genre": "Original live reporting by Ariela Karmel",
+          "lens": {
+            "label": "Government formation procedure",
+            "rationale": "Reports the presidential notification and parliamentary process."
+          },
+          "summary": "Eisenkot notified Herzog; a confidence vote is still necessary.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-07T07:40:42.315Z",
+            "method": "research-tool",
+            "note": "Original Dec 6 live entry, 21:26 Israel local display; full entry readable."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-07T07:40:42.315Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion time; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "il-a",
+          "role": "contrast_a",
+          "headline": "Eisenkot says Israel emergency government clinched, ousting Netanyahu",
+          "url": "https://www.aljazeera.com/news/2026/12/6/eisenkot-secures-agreement-to-form-government-in-israel",
+          "publishedAt": "2026-12-06",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Al Jazeera",
+            "domain": "aljazeera.com",
+            "country": "Qatar",
+            "ownership": "Al Jazeera Media Network",
+            "ownershipGroup": "al-jazeera-media-network",
+            "ownershipSource": null
+          },
+          "genre": "Original staff news report",
+          "lens": {
+            "label": "Emergency coalition argument",
+            "rationale": "Foregrounds Eisenkot's case for forming a government first and widening it later."
+          },
+          "summary": "Eisenkot proposes an emergency administration after unsuccessful unity negotiations; parliamentary approval remains necessary.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-07T07:40:42.315Z",
+            "method": "research-tool",
+            "note": "Full original staff report readable, dated Dec 6."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-07T07:40:42.315Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion time; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "il-b",
+          "role": "contrast_b",
+          "headline": "Israel’s Eisenkot says he has formed a new government for parliament approval",
+          "url": "https://apnews.com/article/israel-eisenkot-netanyahu-elections-government-knesset-7b8a0feab90305813016c9265ea93165",
+          "publishedAt": "2026-12-06",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Associated Press",
+            "domain": "apnews.com",
+            "country": "United States",
+            "ownership": "Associated Press cooperative",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "genre": "Original reporting by Cara Anna and Josef Federman",
+          "lens": {
+            "label": "Unity coalition objections",
+            "rationale": "Reports Netanyahu's objections to dependence on Arab-led parties and his preference for unity, alongside Eisenkot's account."
+          },
+          "summary": "AP reports the announcement, need for approval and competing coalition strategies.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-07T07:40:42.315Z",
+            "method": "research-tool",
+            "note": "Full AP text readable; Dec 6 original date corroborated through same-wire ABC/Local10 publication metadata and Washington Examiner dispatch at 15:20 Eastern. Exact original update clock unavailable."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-07T07:40:42.315Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion time; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Eisenkot announced that he had formed a proposed government and notified Herzog.",
+          "sourceIds": [
+            "il-r",
+            "il-a",
+            "il-b"
+          ]
+        },
+        {
+          "text": "Parliamentary approval was still required; an announcement alone did not install the new government.",
+          "sourceIds": [
+            "il-r",
+            "il-a",
+            "il-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should Eisenkot proceed with an emergency minority government supported by Arab-led parties, or seek a broad unity coalition with Netanyahu? Position A: Eisenkot, reported by Al Jazeera, says an emergency government is the feasible path after unity talks failed, and he would seek to broaden it later. Position B: Netanyahu, reported by AP, argues that unity is necessary for national security and opposes reliance on Arab-led parties. These are attributed political arguments, not necessarily newsroom positions.",
+          "sourceIds": [
+            "il-a",
+            "il-b"
+          ]
+        },
+        {
+          "text": "The reports establish notification and a pending parliamentary process, not a successful confidence vote. The parties' security and legitimacy predictions are not demonstrated by the announcement. Differences in reported confirmed versus potential supporters do not establish an interpretive contradiction.",
+          "sourceIds": [
+            "il-r",
+            "il-a",
+            "il-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether the proposed government would win the confidence vote.",
+        "Whether a broader coalition could subsequently be formed.",
+        "Future conscription and regional security policies."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Netanyahu portrays dependence on Arab-led parties as a threat to national security.",
+          "sourceIds": [
+            "il-a",
+            "il-b"
+          ],
+          "reason": "Political allegation; parliamentary participation is not evidence of disloyalty or terrorism."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "Posts reproduced in contemporaneous Guardian live coverage, rather than accessed directly on X, show Eisenkot celebrating the agreement, Netanyahu opposing the minority coalition, and Herzog advocating broad representation. These are individual political positions, not a measure of public opinion or proof of the coalition's viability.",
+        "examples": [
+          "https://x.com/gadi_eisenkot/status/2129655964735271049",
+          "https://x.com/netanyahu/status/2129669504598683815",
+          "https://x.com/Isaac_Herzog/status/2129665267861196897"
+        ]
+      }
+    },
+    {
+      "id": "south-china-sea-2026-12-06",
+      "eventId": "as-china-philippines-research-vessel-dispute-2026",
+      "title": "China and Philippines dispute legitimacy of coast guard confrontation",
+      "summary": "China acknowledged using water cannon against a Philippine coast guard vessel during a dispute involving a Chinese research ship. Manila condemned the incident and disputed the legality of China's interference with monitoring activity in waters it identifies as its exclusive economic zone. Washington also criticized China's conduct.",
+      "whyItMatters": "Maritime confrontations in the South China Sea affect regional security, freedom of navigation and US–Philippine alliance relations.",
+      "region": "East and Southeast Asia",
+      "tags": [
+        "China",
+        "Philippines",
+        "South China Sea",
+        "maritime law",
+        "coast guard",
+        "United States"
+      ],
+      "selectionRationale": "Cross-border confrontation with implications for maritime law and alliance security.",
+      "evidenceNote": "Official acknowledgments establish the use of water cannon and competing statements; exact activities of the research vessel and legal justification for the incident were not independently determined.",
+      "articles": [
+        {
+          "id": "sc-r",
+          "role": "reference",
+          "headline": "China fires water cannon at Philippine vessel in South China Sea",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/06/china-says-it-used-water-cannon-against-philippine-vessel-in-south-china-sea",
+          "publishedAt": "2026-12-05",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Reuters (via Internazionale)",
+            "domain": "internazionale.it",
+            "country": "United Kingdom / international",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "thomson-reuters",
+            "ownershipSource": null
+          },
+          "genre": "Original Reuters wire reporting, syndicated",
+          "lens": {
+            "label": "Incident and diplomatic response",
+            "rationale": "Reports China's acknowledgment, Philippine objections and US criticism."
+          },
+          "summary": "China acknowledged water cannon use; Manila says the research activity lacked authorization.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-07T07:40:42.315Z",
+            "method": "research-tool",
+            "note": "Full Reuters text readable on Dec 6 host; original Dec 5 release date verified through MarketScreener timestamp, Dec 6 update; host with login prompt not used."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-07T07:40:42.315Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion time; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "sc-a",
+          "role": "contrast_a",
+          "headline": "China: Water cannons vs PCG ship off Ilocos Norte was legitimate, restrained",
+          "url": "https://www.gmanetwork.com/news/topstories/nation/1011818/china-water-cannons-vs-pcg-ship-off-ilocos-norte-was-legitimate-restrained/story/",
+          "publishedAt": "2026-12-06",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "GMA News",
+            "domain": "gmanetwork.com",
+            "country": "Philippines",
+            "ownership": "GMA Network",
+            "ownershipGroup": "gma-network",
+            "ownershipSource": null
+          },
+          "genre": "Original GMA News report",
+          "lens": {
+            "label": "Chinese law-enforcement rationale",
+            "rationale": "Reports China's assertion that intervention was restrained and justified by protection of research operations."
+          },
+          "summary": "Chinese coast guard spokesperson Jiang Lue argues the Philippine vessel ignored warnings and interfered with research.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-07T07:40:42.315Z",
+            "method": "research-tool",
+            "note": "Full original report readable; Dec 6 14:29 local display, date precision retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-07T07:40:42.315Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion time; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "sc-b",
+          "role": "contrast_b",
+          "headline": "3 Chinese research vessels now present in Philippine EEZ, says PH Coast Guard",
+          "url": "https://www.abs-cbn.com/news/nation/2026/12/6/3-chinese-research-vessels-now-present-in-philippine-eez-says-ph-coast-guard-2136",
+          "publishedAt": "2026-12-06",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "ABS-CBN News",
+            "domain": "abs-cbn.com",
+            "country": "Philippines",
+            "ownership": "ABS-CBN newsroom",
+            "ownershipGroup": "abs-cbn",
+            "ownershipSource": null
+          },
+          "genre": "Original reporting by Dennis Gasgonia",
+          "lens": {
+            "label": "Philippine maritime rights argument",
+            "rationale": "Reports Manila's position on research authorization and rights under UNCLOS."
+          },
+          "summary": "The Philippine coast guard and foreign ministry condemn obstruction of monitoring and cite maritime rights.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-07T07:40:42.315Z",
+            "method": "research-tool",
+            "note": "Full original report readable, dated Dec 6 at 21:36 local display."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-07T07:40:42.315Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion time; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "China acknowledged the use of water cannon against a Philippine coast guard vessel in a confrontation involving a Chinese research vessel.",
+          "sourceIds": [
+            "sc-r",
+            "sc-a",
+            "sc-b"
+          ]
+        },
+        {
+          "text": "Philippine officials objected to the Chinese action and disputed the authorization of research activities in the area.",
+          "sourceIds": [
+            "sc-r",
+            "sc-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: was China's coercive intervention a legitimate protection of research operations or an unlawful obstruction of Philippine monitoring? Position A: China's coast guard, quoted by GMA, argues the Philippine vessel interfered with research and ignored warnings, invoking Chinese law. Position B: Philippine officials, reported by ABS-CBN, say monitoring was lawful and the research lacked authorization, citing the exclusive economic zone and UNCLOS. Neither report independently establishes every action during the confrontation.",
+          "sourceIds": [
+            "sc-a",
+            "sc-b"
+          ]
+        },
+        {
+          "text": "The accounts converge on the occurrence of the confrontation and official objections. Manila invokes international maritime law and the 2016 arbitral ruling; a domestic law-enforcement claim alone does not establish international legal authority. The precise nature of the research activities and incident-specific legal questions remain unresolved.",
+          "sourceIds": [
+            "sc-r",
+            "sc-a",
+            "sc-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether further diplomatic or maritime confrontations would follow.",
+        "Whether independent evidence would clarify the research activities and the parties' respective conduct.",
+        "Whether the protest would produce a change in maritime operations."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "China says Philippine interference justified its response.",
+          "sourceIds": [
+            "sc-a"
+          ],
+          "reason": "The official account does not independently establish the necessity or legality of the response."
+        },
+        {
+          "text": "Philippine officials say the research was unauthorized and report three Chinese research vessels in the EEZ.",
+          "sourceIds": [
+            "sc-b"
+          ],
+          "reason": "Reported official observations and legal position; precise activities and authorization not independently verified."
+        }
+      ]
+    },
+    {
+      "id": "iran-pressure-diplomacy-2026-12-06",
+      "eventId": "me-iran-us-israel-war-hormuz-2026",
+      "title": "US economic pressure strategy and Iran's proposed Hormuz settlement diverge",
+      "summary": "Gulf mediators at the Doha Forum urged that Iran not interpret American political divisions as a weakening of pressure. CIA Director John Ratcliffe defended the US strategy of sustained economic pressure. Iranian Foreign Minister Abbas Araghchi rejected the prospect of coercion securing concessions and offered a conditional reopening of the Strait of Hormuz.",
+      "whyItMatters": "Continued restrictions on Gulf shipping and Iranian exports affect global energy supply and civilian welfare; a settlement could influence regional security and nuclear diplomacy.",
+      "region": "Middle East",
+      "tags": [
+        "Iran",
+        "United States",
+        "Hormuz",
+        "sanctions",
+        "Doha Forum",
+        "diplomacy",
+        "energy"
+      ],
+      "selectionRationale": "Global energy and maritime consequences combined with an unresolved regional conflict.",
+      "evidenceNote": "Economic pressure and hardship are reported, but predicted outcomes and conditions for a settlement remain attributed. Later Guardian updates are not used to establish new facts beyond the cutoff.",
+      "articles": [
+        {
+          "id": "ir-r",
+          "role": "reference",
+          "headline": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
+          "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
+          "publishedAt": "2026-12-06T15:40:00Z",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "The Guardian",
+            "domain": "theguardian.com",
+            "country": "United Kingdom",
+            "ownership": "Guardian Media Group",
+            "ownershipGroup": "guardian-media-group",
+            "ownershipSource": null
+          },
+          "genre": "Original reporting by Patrick Wintour",
+          "lens": {
+            "label": "Mediation and economic consequences",
+            "rationale": "Reports the diplomatic arguments and costs of the continued impasse."
+          },
+          "summary": "Gulf mediators urge continued negotiating leverage while seeking a settlement; economic effects extend beyond Iran.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-07T07:40:42.315Z",
+            "method": "research-tool",
+            "note": "Full report readable; first published Dec 6 16:40 CET, visibly updated Dec 7 06:09 CET; only contemporaneously corroborated material used."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-07T07:40:42.315Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion time; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ir-a",
+          "role": "contrast_a",
+          "headline": "CIA chief says Russia won’t end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran",
+          "url": "https://apnews.com/article/john-ratcliffe-cia-interview-trump-putin-iran-c94182c9d487e53d61d7f8af4516e247",
+          "publishedAt": "2026-12-05",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Associated Press",
+            "domain": "apnews.com",
+            "country": "United States",
+            "ownership": "Associated Press cooperative",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "genre": "Original reporting by Ben Finley",
+          "lens": {
+            "label": "US strategic patience",
+            "rationale": "Reports Ratcliffe's argument that sustained economic pressure will wear down Iran."
+          },
+          "summary": "Ratcliffe defends the blockade and sanctions as a means of obtaining concessions; the prediction remains untested.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-07T07:40:42.315Z",
+            "method": "research-tool",
+            "note": "Full original AP report readable; original Dec 5 US date corroborated by KXL same-wire publication Dec 5 18:36 PST (Dec 6 02:36 UTC); original clock unavailable."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-07T07:40:42.315Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion time; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ir-b",
+          "role": "contrast_b",
+          "headline": "Araghchi: Iran ready to swiftly reopen Strait of Hormuz if US meets demands",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/06/782517/araghchi-offers-swift-reopening-of-strait-of-hormuz-under-irans-proposal",
+          "publishedAt": "2026-12-06T22:01:00Z",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "Press TV",
+            "domain": "presstv.co.uk",
+            "country": "Iran",
+            "ownership": "Islamic Republic of Iran Broadcasting",
+            "ownershipGroup": "irib",
+            "ownershipSource": null
+          },
+          "genre": "State broadcaster report of Al Araby TV interview",
+          "lens": {
+            "label": "Iranian resistance and conditional settlement",
+            "rationale": "Reports Araghchi's rejection of coercion and proposed conditional reopening."
+          },
+          "summary": "Araghchi acknowledges economic hardship but argues pressure will not force concessions; he calls for confidence-building and an agreement.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-07T07:40:42.315Z",
+            "method": "research-tool",
+            "note": "Full report readable, original time Dec 6 22:01 GMT, within cutoff."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-07T07:40:42.315Z",
+            "contentHash": null,
+            "evidenceNote": "Research-session completion time; current page, not an immutable historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "The US economic pressure campaign and restrictions affecting Iranian trade remained central to the diplomatic impasse.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a",
+            "ir-b"
+          ]
+        },
+        {
+          "text": "Ratcliffe defended the strategy of sustained pressure on Iran.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: will continued economic coercion obtain Iranian concessions, or must it give way to a negotiated settlement? Position A: Ratcliffe, reported by AP, argues that sustained sanctions and blockade pressure will wear down Iran, citing economic damage. Position B: Araghchi, reported by Press TV, says previous coercion has failed and proposes a conditional agreement to reopen Hormuz. These are officials' positions; Press TV is a state broadcaster and its assertions are attributed.",
+          "sourceIds": [
+            "ir-a",
+            "ir-b"
+          ]
+        },
+        {
+          "text": "The sources acknowledge the economic impasse and hardship but do not establish that pressure will produce a political concession or that Iran's conditional offer will be implemented. The Guardian reports Gulf mediators' preference for continued leverage and a deal, not evidence that either predicted outcome is assured.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a",
+            "ir-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether either side would alter its conditions for negotiations.",
+        "Actual future oil revenues and maritime traffic.",
+        "Whether a settlement could restore navigation and reduce economic hardship."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Ratcliffe argues economic pressure will wear down Iran.",
+          "sourceIds": [
+            "ir-a",
+            "ir-r"
+          ],
+          "reason": "A prediction of future political effectiveness, not an established result."
+        },
+        {
+          "text": "Araghchi says Iran could rapidly reopen Hormuz if its demands are met.",
+          "sourceIds": [
+            "ir-b"
+          ],
+          "reason": "Conditional commitment; implementation and agreement were not established at cutoff."
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-07T07:40:42.315Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Research session completed 2026-12-07T07:40:42.315Z; article check and retrieval times denote session completion, not historical captures. Actual article pages read; original date or verified datetime used. AP Israel original date corroborated via same-wire hosts (ABC, Local10, Washington Examiner); update clock not isolated. Reuters maritime dispatch original Dec 5 date corroborated through MarketScreener; login prompt on that host, replaced by readable Internazionale Reuters copy; one originating newsroom counted. Guardian Iran article later updated Dec 7; used only contemporaneously corroborated claims. AP Ratcliffe original US publication date corroborated by KXL syndication. No archives or fingerprints checked. Native X search combining Eisenkot, Araghchi and Tarriela for Dec 6 was inaccessible; no bypass. Israel: wider searches for Eisenkot Netanyahu Herzog Golan government X/status and adjacent dates identified https://www.theguardian.com/world/live/2026/dec/06/israel-government-eisenkot-yashar-netanyahu-latest-updates?page=with:block-6b15dd4c8f08000492cef709 ; direct status access failed, but individually timestamped Dec 6 live entries before cutoff reproduced the accounts and substantive post text. Retained https://x.com/gadi_eisenkot/status/2129655964735271049 (2026-12-06T19:15:23.744Z), https://x.com/netanyahu/status/2129669504598683815 (2026-12-06T20:09:11.899Z), https://x.com/Isaac_Herzog/status/2129665267861196897 (2026-12-06T19:52:21.782Z), decoded from Snowflake IDs. Parent last update 23:04 UTC after cutoff; only pre-cutoff entries used (Netanyahu entry 15:19 EST, updated 15:45 EST). AIPAC example 20:21 UTC not selected due to three-example limit; Eisenkot video status https://x.com/gadi_eisenkot/status/2129671188725268878 (20:15:53.426Z) excluded because reproduced post text did not establish video substance. China: wider searches for Tarriela Lipton coast guard, water cannon, Chinese research ship, Philippine EEZ, X/status and adjacent dates yielded news and official statements; selected ABS-CBN article had no observable exact status link and substantive reproduction. Iran: broader searches for Araghchi Doha Hormuz Ratcliffe, X/status and adjacent dates; Press TV article had no exact status link, Gulf News live coverage yielded unrelated material; no usable reproduction. Neither China nor Iran produced a verifiable relevant status example; no inference that discussion did not occur. No historical daily volume signal for any story, so attention omitted independently. No post used to establish news facts. Current reproductions not immutable, subsequent edits possible. Local Git DNS failure; Node v22.16.0 available but clone unavailable. Manual schema/semantic checks and repository CI. Specific maritime incident assigned a distinct event ID."
+  }
+}
