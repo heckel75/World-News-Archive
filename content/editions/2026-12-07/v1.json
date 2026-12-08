@@ -1,0 +1,579 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-07",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-07T22:59:59Z",
+  "recordedAt": "2026-12-08T07:40:24.599Z",
+  "kind": "daily",
+  "selectionSummary": "Editorial selection based consistently on cross-border security and economic consequences, breadth of independent reporting and durable implications. Ukraine's battlefield assessment dispute, the US–Iran negotiating impasse and renewed Saudi–Houthi escalation are distinct developments with international effects.",
+  "snapshot": {
+    "summary": "Three conflicts illustrate competing assessments of military leverage, negotiations and the legitimacy of retaliation.",
+    "connections": [
+      "Ukraine and Iran: competing assessments of pressure and bargaining leverage.",
+      "Yemen and Iran: separate conflicts with shared regional and maritime security risks."
+    ],
+    "uncertainties": [
+      "Whether negotiations would resume or yield enforceable settlements.",
+      "Whether official military assessments and casualty claims could be independently corroborated."
+    ]
+  },
+  "stories": [
+    {
+      "id": "ukraine-intelligence-dispute-2026-12-07",
+      "eventId": "eu-russia-ukraine-war-2022",
+      "title": "Kremlin disputes CIA assessment as Ukraine seeks more Western backing",
+      "summary": "On Monday Moscow challenged CIA director John Ratcliffe's assessment of the war and of the information reaching Vladimir Putin. Meanwhile, during Volodymyr Zelenskyy's London visit, Britain announced additional military assistance for January. The competing battlefield narratives matter to the stalled US-backed negotiations.",
+      "whyItMatters": "Assessments of battlefield leverage shape decisions on European security, military assistance and possible peace negotiations.",
+      "region": "Europe",
+      "tags": [
+        "Ukraine",
+        "Russia",
+        "United States",
+        "United Kingdom",
+        "intelligence",
+        "diplomacy"
+      ],
+      "selectionRationale": "Major interstate war involving nuclear powers and European security, with a new official response and allied policy announcement.",
+      "evidenceNote": "The two intelligence accounts are attributed to officials. No underlying classified assessments were available; AP's London reporting supplies the diplomatic context.",
+      "articles": [
+        {
+          "id": "uk-r",
+          "role": "reference",
+          "headline": "Britain to give Ukraine more long-range missiles, Burnham says as Zelenskyy visits",
+          "url": "https://apnews.com/article/ukraine-russia-zelenskyy-uk-hybrid-war-2f0247d2509be9571da8c6d4e2fa473c",
+          "publishedAt": "2026-12-07",
+          "publishedPrecision": "date",
+          "genre": "Original reporting by Jill Lawless",
+          "outlet": {
+            "name": "Associated Press",
+            "domain": "apnews.com",
+            "country": "United States",
+            "ownership": "Associated Press cooperative",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Diplomatic and military context",
+            "rationale": "Documents British assistance and Ukraine's requests against the backdrop of stalled negotiations."
+          },
+          "summary": "Burnham pledged additional assistance beginning next month, while Zelenskyy urged greater US pressure on Russia.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-08T07:40:24.599Z",
+            "method": "research-tool",
+            "note": "Full AP body readable; Dec 7 original date corroborated by same-wire Philadelphia Inquirer dated 14:59 ET and Times Union Dec 7; AP original clock not established."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-08T07:40:24.599Z",
+            "contentHash": null,
+            "evidenceNote": "Article read during this research session; timestamps denote session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-a",
+          "role": "contrast_a",
+          "headline": "CIA Chief Says Putin Unlikely To End Ukraine War This Winter, Sees Spring Opening For Talks",
+          "url": "https://www.rferl.org/a/cia-ratcliffe-ukraine-putin-war-negotiations-iran/33914191.html",
+          "publishedAt": "2026-12-06T03:33:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original reporting by Alex Raufoglu",
+          "outlet": {
+            "name": "Radio Free Europe/Radio Liberty",
+            "domain": "rferl.org",
+            "country": "United States / international",
+            "ownership": "US-funded nonprofit RFE/RL",
+            "ownershipGroup": "rfe-rl",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "US intelligence assessment",
+            "rationale": "Foregrounds Ratcliffe's assessment of limited Russian progress and the prospects for negotiations."
+          },
+          "summary": "Ratcliffe described a strategic stalemate in summer assessments and suggested Putin received more optimistic information; he expects Ukraine to withstand winter.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-08T07:40:24.599Z",
+            "method": "research-tool",
+            "note": "Full report readable; Dec 6 04:33 CET."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-08T07:40:24.599Z",
+            "contentHash": null,
+            "evidenceNote": "Article read during this research session; timestamps denote session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-b",
+          "role": "contrast_b",
+          "headline": "Kremlin queries quality of CIA intelligence on Ukraine after Ratcliffe questions data Putin gets",
+          "url": "https://quews.news/kremlin-queries-quality-of/",
+          "publishedAt": "2026-12-07",
+          "publishedPrecision": "date",
+          "genre": "Original Reuters wire report by Dmitry Antonov and Anastasia Teterevleva, syndicated",
+          "outlet": {
+            "name": "Reuters (via Quews News)",
+            "domain": "quews.news",
+            "country": "United Kingdom / international",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "thomson-reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Kremlin's rebuttal",
+            "rationale": "Reports Peskov's challenge to the CIA assessment and cites his description of Putin's information channels."
+          },
+          "summary": "Peskov disputed Ratcliffe's picture of the front, arguing Putin draws on multiple sources including direct contacts with soldiers.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-08T07:40:24.599Z",
+            "method": "research-tool",
+            "note": "Full dated Reuters dispatch readable on voluntary-support host; original Reuters page and same-day wire listings corroborate date; original clock not isolated. Replaces Internazionale copy with explicit subscription prompt."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-08T07:40:24.599Z",
+            "contentHash": null,
+            "evidenceNote": "Article read during this research session; timestamps denote session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Ratcliffe publicly characterized the summer intelligence assessment as a near strategic stalemate and questioned the optimism of information reaching Putin.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "The war continued without an immediate diplomatic breakthrough.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: is the CIA's picture of a strategic stalemate and overly optimistic briefings to Putin credible? Position A: Ratcliffe, reported by RFE/RL, cites US intelligence, relative battlefield losses and Ukraine's resilience to argue that Russian expectations of decisive gains are overstated. Position B: Peskov, reported by Reuters, disputes that picture and cites Putin's access to varied sources, including troops. These are attributed official positions rather than the newsrooms' own intelligence findings.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "The reports converge on continuing combat and difficult diplomacy. Neither reveals the underlying intelligence or Putin's actual briefings; access to multiple sources alone does not demonstrate accuracy, and the CIA director's forecast is not an established outcome. AP reports new British support, not independent validation of the CIA's assessment.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether Russian advances or Ukrainian counteractions would materially change the front during winter.",
+        "What information Putin actually receives and how he evaluates it.",
+        "Whether peace negotiations could resume."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Ratcliffe suggests Putin receives overly optimistic battlefield assessments.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ],
+          "reason": "The underlying intelligence and briefings were not available."
+        },
+        {
+          "text": "Peskov disputes the CIA picture of the front.",
+          "sourceIds": [
+            "uk-b"
+          ],
+          "reason": "His description of information sources does not independently establish battlefield conditions."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "In a post reproduced in contemporaneous To Vima coverage rather than accessed directly on X, Zelenskyy emphasized British friendship and solidarity after meeting Prince William. This illustrates the Ukrainian president's public presentation of allied support, not a measure of opinion or evidence for either intelligence assessment.",
+        "examples": [
+          "https://x.com/ZelenskyyUa/status/2129948802089947375"
+        ]
+      }
+    },
+    {
+      "id": "iran-settlement-conditions-2026-12-07",
+      "eventId": "me-iran-us-israel-war-hormuz-2026",
+      "title": "Araghchi demands guarantees against renewed war as US pressure continues",
+      "summary": "In an interview released Monday, Iranian Foreign Minister Abbas Araghchi said Tehran seeks a lasting settlement that prevents renewed attacks. The CIA director had defended sustained pressure and the US position that an agreement was not indispensable. Gulf mediators see a negotiated settlement as critical, with the impasse continuing.",
+      "whyItMatters": "Restrictions on trade through Hormuz, nuclear diplomacy and the risk of renewed fighting affect international energy supply, civilian welfare and regional security.",
+      "region": "Middle East",
+      "tags": [
+        "Iran",
+        "United States",
+        "Hormuz",
+        "sanctions",
+        "nuclear diplomacy",
+        "mediation"
+      ],
+      "selectionRationale": "Global shipping and energy exposure combined with an unresolved conflict and new public articulation of Iranian negotiating conditions.",
+      "evidenceNote": "Reports describe officials' positions and forecasts. No agreement or independently verified future oil revenue was established.",
+      "articles": [
+        {
+          "id": "ir-r",
+          "role": "reference",
+          "headline": "Carlson speaks with Iran’s Araghchi about war, nuclear program",
+          "url": "https://www.aol.com/articles/carlson-speaks-iran-araghchi-war-190610000.html",
+          "publishedAt": "2026-12-07T19:06:10Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original news reporting by Dominick Mastrangelo, syndicated",
+          "outlet": {
+            "name": "The Hill (via AOL)",
+            "domain": "aol.com",
+            "country": "United States",
+            "ownership": "Nexstar Media Group",
+            "ownershipGroup": "nexstar",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Interview and opposing rationales",
+            "rationale": "Reports the interview and the White House's stated rationale for the war."
+          },
+          "summary": "Araghchi stressed trust and a guarantee against renewed war; the report also describes Washington's stated nuclear-security justification.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-08T07:40:24.599Z",
+            "method": "research-tool",
+            "note": "Full original Hill text readable on AOL; original Hill RSS timestamp corroborated via Situation Monitor https://situation.mto.sh/read/66239770 ; AOL updated 21:58 UTC, before cutoff. Direct Hill access unavailable."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-08T07:40:24.599Z",
+            "contentHash": null,
+            "evidenceNote": "Article read during this research session; timestamps denote session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ir-a",
+          "role": "contrast_a",
+          "headline": "Gulf mediators urge US Democrats not to let Iran think pressure is lifting",
+          "url": "https://www.theguardian.com/world/2026/dec/06/gulf-mediators-us-democrats-iran-pressure",
+          "publishedAt": "2026-12-06T15:40:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original reporting by Patrick Wintour",
+          "outlet": {
+            "name": "The Guardian",
+            "domain": "theguardian.com",
+            "country": "United Kingdom",
+            "ownership": "Guardian Media Group",
+            "ownershipGroup": "guardian-media-group",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Sustained pressure and bargaining leverage",
+            "rationale": "Reports Ratcliffe's endorsement of Washington's position that a deal is not indispensable, alongside mediators' preference for diplomacy."
+          },
+          "summary": "Ratcliffe predicts continued pressure will increase the prospect of concessions; mediators fear diminishing leverage but consider a deal essential.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-08T07:40:24.599Z",
+            "method": "research-tool",
+            "note": "Full report readable; displayed Dec 7 02:40 AEDT, updated Dec 7 16:09 AEDT, both within cutoff."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-08T07:40:24.599Z",
+            "contentHash": null,
+            "evidenceNote": "Article read during this research session; timestamps denote session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ir-b",
+          "role": "contrast_b",
+          "headline": "Iran seeks lasting end to war, not temporary ceasefire, Araghchi tells Tucker Carlson",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/07/782598/araghchi-iran-will-not-accept-deal-that-allows-us-to-launch-another-war",
+          "publishedAt": "2026-12-07T22:03:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "State broadcaster reporting on interview",
+          "outlet": {
+            "name": "Press TV",
+            "domain": "presstv.co.uk",
+            "country": "Iran",
+            "ownership": "Islamic Republic of Iran Broadcasting",
+            "ownershipGroup": "irib",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Durable negotiated guarantees",
+            "rationale": "Emphasizes Araghchi's rejection of coercion and insistence on assurances against renewed attacks."
+          },
+          "summary": "Araghchi argues prior negotiations and attacks have undermined trust, and acknowledges sanctions harm ordinary Iranians.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-08T07:40:24.599Z",
+            "method": "research-tool",
+            "note": "Full dated report readable; original displayed 22:03 GMT; current version has some embedded posts later than publication, not used as journalistic evidence."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-08T07:40:24.599Z",
+            "contentHash": null,
+            "evidenceNote": "Article read during this research session; timestamps denote session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Araghchi's interview was released Monday and he said lack of trust was an obstacle to a durable agreement.",
+          "sourceIds": [
+            "ir-r",
+            "ir-b"
+          ]
+        },
+        {
+          "text": "Economic pressure and restrictions on maritime commerce remained central to the diplomatic impasse.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a",
+            "ir-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: can Washington end the war without a negotiated agreement by maintaining pressure, or is a durable negotiated guarantee indispensable? Position A: Ratcliffe, quoted by The Guardian, backs the view that a deal is not necessary and predicts sanctions and trade restrictions will improve US leverage. Position B: Araghchi, quoted by Press TV, maintains that coercion has failed to resolve the dispute, citing previous diplomatic efforts followed by attacks, and insists on a settlement preventing renewed war. These positions are attributed, not editorial endorsements.",
+          "sourceIds": [
+            "ir-a",
+            "ir-b"
+          ]
+        },
+        {
+          "text": "Both accounts recognize economic hardship, but neither establishes that pressure will produce concessions or that proposed guarantees would be enforceable. Gulf mediators quoted by The Guardian favor a deal, so that article is not uniformly aligned with Ratcliffe. The Hill independently reports Araghchi's remarks and the White House rationale.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a",
+            "ir-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether the parties would agree on guarantees, inspection arrangements or maritime access.",
+        "Whether sanctions would generate concessions or escalation.",
+        "Actual future Iranian oil revenue and international trade disruption."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Ratcliffe forecasts Iranian oil revenue will disappear by year-end.",
+          "sourceIds": [
+            "ir-a"
+          ],
+          "reason": "A forecast rather than an observed result."
+        },
+        {
+          "text": "Araghchi asserts previous diplomacy shows Iran can provide sufficient nuclear assurances and attributes renewed war to US and Israeli decisions.",
+          "sourceIds": [
+            "ir-b",
+            "ir-r"
+          ],
+          "reason": "The officials' characterization of intentions and the sufficiency of prospective assurances are not independently established."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A PressTV Extra post reproduced in contemporaneous Press TV coverage rather than accessed directly on X emphasizes Araghchi's willingness to endure sanctions in defense of sovereignty. This illustrates the broadcaster's framing of resistance, not a measure of opinion or proof that sanctions are ineffective.",
+        "examples": [
+          "https://x.com/PresstvExtra/status/2130052227796779286"
+        ]
+      }
+    },
+    {
+      "id": "saudi-houthi-escalation-2026-12-07",
+      "eventId": "me-saudi-houthi-escalation-2026",
+      "title": "Saudi–Houthi exchanges damage civilian sites and deepen regional tensions",
+      "summary": "New strikes attributed to the Saudi-led coalition damaged a market in Sanaa on Monday, with Houthi authorities reporting civilian deaths. The attacks followed Sunday's Houthi strike on a mixed-use Riyadh tower, for which Saudi authorities reported no injuries. Gulf and Muslim World League officials condemned the tower strike, while Houthi officials described it as retaliation.",
+      "whyItMatters": "The escalation threatens civilian protection, Saudi regional security and the stability of Red Sea trade routes.",
+      "region": "Middle East",
+      "tags": [
+        "Yemen",
+        "Saudi Arabia",
+        "Houthis",
+        "Red Sea",
+        "civilian protection",
+        "regional security"
+      ],
+      "selectionRationale": "Renewed cross-border military escalation with civilian harm and potential international shipping consequences, distinct from US–Iran diplomacy.",
+      "evidenceNote": "AFP and EFE reporters observed damage at the market. Death totals, military necessity and intent remain unverified. Condemnations and claims of retaliation are attributed.",
+      "articles": [
+        {
+          "id": "ye-r",
+          "role": "reference",
+          "headline": "Neuf morts dans des frappes saoudiennes au Yémen, explosion entendue à Riyad",
+          "url": "https://www.boursorama.com/actualite-economique/actualites/neuf-morts-dans-des-frappes-saoudiennes-au-yemen-explosion-entendue-a-riyad-6faeb78dd1ccc36fa49fc4fbedc083eb",
+          "publishedAt": "2026-12-07",
+          "publishedPrecision": "date",
+          "genre": "Original AFP French-language wire reporting, syndicated",
+          "outlet": {
+            "name": "AFP (via Boursorama)",
+            "domain": "boursorama.com",
+            "country": "France",
+            "ownership": "Agence France-Presse",
+            "ownershipGroup": "afp",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Observed consequences and competing claims",
+            "rationale": "Includes on-the-ground observations and attributed accounts from Yemen and Saudi Arabia."
+          },
+          "summary": "AFP observed significant market damage in Sanaa, reported official casualty claims and described the previous tower strike.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-08T07:40:24.599Z",
+            "method": "research-tool",
+            "note": "Full AFP article readable; host displays Dec 7 22:16 for current version, earlier version same day; original publication clock not established."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-08T07:40:24.599Z",
+            "contentHash": null,
+            "evidenceNote": "Article read during this research session; timestamps denote session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ye-a",
+          "role": "contrast_a",
+          "headline": "Muslim World League, GCC condemn Houthi strike on Riyadh tower",
+          "url": "https://www.arabnews.com/saudi-arabia/muslim-world-league-gcc-condemn-houthi-strike-on-riyadh-tower-3015476",
+          "publishedAt": "2026-12-06",
+          "publishedPrecision": "date",
+          "genre": "Original newsroom reporting",
+          "outlet": {
+            "name": "Arab News",
+            "domain": "arabnews.com",
+            "country": "Saudi Arabia",
+            "ownership": "Saudi Research and Media Group",
+            "ownershipGroup": "srmg",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Condemnation and Saudi sovereignty",
+            "rationale": "Reports regional organizations' argument that the strike endangered civilian sites and violated sovereignty."
+          },
+          "summary": "The GCC and Muslim World League condemn the attack and support defensive measures; the reported building is mixed-use.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-08T07:40:24.599Z",
+            "method": "research-tool",
+            "note": "Full readable report; original Dec 6 22:42, updated Dec 7 17:53; date precision retained because timezone not verified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-08T07:40:24.599Z",
+            "contentHash": null,
+            "evidenceNote": "Article read during this research session; timestamps denote session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ye-b",
+          "role": "contrast_b",
+          "headline": "Civilians killed in bombings attributed to Saudi Arabia; Yemen hits Al Faisaliah Tower",
+          "url": "https://efe.com/english/latest-news/2026-12-07/civilians-killed-in-bombings-attributed-to-saudi-arabia/",
+          "publishedAt": "2026-12-07",
+          "publishedPrecision": "date",
+          "genre": "Original EFE wire reporting",
+          "outlet": {
+            "name": "EFE",
+            "domain": "efe.com",
+            "country": "Spain",
+            "ownership": "Spanish state-owned news agency EFE",
+            "ownershipGroup": "efe",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Retaliation rationale and civilian damage in Yemen",
+            "rationale": "Reports Houthi military spokesperson's justification and independently observed market damage."
+          },
+          "summary": "Houthi officials describe the tower strike as retaliation for Saudi attacks; EFE observed damage in Sanaa but could not verify casualty totals.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-08T07:40:24.599Z",
+            "method": "research-tool",
+            "note": "Full dated original EFE report readable; date-only publication precision."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-08T07:40:24.599Z",
+            "contentHash": null,
+            "evidenceNote": "Article read during this research session; timestamps denote session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "A Houthi strike hit Riyadh's Al-Faisaliah Tower on December 6; no injuries were reported.",
+          "sourceIds": [
+            "ye-r",
+            "ye-a",
+            "ye-b"
+          ]
+        },
+        {
+          "text": "AFP and EFE separately observed damage at a market in Sanaa on December 7 and reported Houthi authorities' claims of civilian casualties.",
+          "sourceIds": [
+            "ye-r",
+            "ye-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: was the tower strike justified retaliation or an illegitimate attack on a civilian site and Saudi sovereignty? Position A: GCC and Muslim World League officials quoted by Arab News condemn the strike, pointing to the mixed-use civilian building and alleging deliberate targeting. Position B: Houthi spokesperson Yahya Sarea, quoted by EFE, describes the strike as retaliation for prior Saudi attacks on Sanaa. EFE's observations document damage in Yemen, not the legality of retaliation. These are quoted actors' positions.",
+          "sourceIds": [
+            "ye-a",
+            "ye-b"
+          ]
+        },
+        {
+          "text": "The sources converge on the tower strike and lack of reported injuries. AFP and EFE independently observe market damage in Yemen; neither establishes the intended targets or independently verifies casualty totals. Retaliation does not itself justify attacking civilians, and the reported difference in weapon description is not an opposing interpretation.",
+          "sourceIds": [
+            "ye-r",
+            "ye-a",
+            "ye-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Independent casualty totals and responsibility for particular strikes.",
+        "Whether the parties would return to ceasefire arrangements.",
+        "Whether escalation would disrupt regional trade or expand further."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Muslim World League officials allege deliberate targeting of civilian facilities.",
+          "sourceIds": [
+            "ye-a"
+          ],
+          "reason": "Building damage does not independently establish intent."
+        },
+        {
+          "text": "Houthi authorities attribute civilian fatalities to Saudi-led attacks and justify the Riyadh strike as retaliation.",
+          "sourceIds": [
+            "ye-b",
+            "ye-r"
+          ],
+          "reason": "Reported casualty totals and individual strike attribution were not independently verified."
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-08T07:40:24.599Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Research completed 2026-12-08T07:40:24.599Z; article check and retrieval times denote session completion. All nine actual article pages opened with readable bodies, distinct newsroom origin per story; dates verified or date-only where clocks not established. Reuters Ukraine replaced Internazionale subscription-prompt copy with Quews; KELO and Yahoo open failed. AP date corroborated via same-wire listings; Hill origin and publication date corroborated by RSS record and accessible AOL copy. AFP current host timestamp is an update; original date same day. No historical captures or content fingerprints inspected. Local Git clone failed DNS; manual schema and semantic checks plus repository CI. X observation 2026-12-08T07:40:24.599Z: native X combined query Zelenskyy Ratcliffe Araghchi Houthis Faisaliah since 2026-12-07 until 2026-12-08 inaccessible. Ukraine: wider searches for Zelenskyy Burnham London Ratcliffe Kremlin posted on X, ZelenskyyUa, adjacent days; inspected To Vima https://www.tovima.com/world/uk-to-send-more-storm-shadow-missiles-as-zelensky-visits-london dated Dec 7 19:15, reproduces Zelenskyy post https://x.com/ZelenskyyUa/status/2129948802089947375 (Snowflake 2026-12-07T14:39:01.610Z), direct page inaccessible. Reddit lead https://x.com/ZelenskyyUa/status/2129947133092499558 not retained because reproduction timing unresolved; Guardian live coverage did not provide an eligible example in inspected entries. Iran: wider searches Carlson Araghchi interview, Hormuz, Ratcliffe and adjacent days; inspected https://www.presstv.co.uk/Detail/2026/12/07/782598/araghchi-iran-will-not-accept-deal-that-allows-us-to-launch-another-war dated Dec 7 22:03 GMT, reproduced https://x.com/PresstvExtra/status/2130052227796779286 (21:30:00.220Z), direct access failed. Excluded https://x.com/PresstvExtra/status/2130063205628014737 (22:13:37.539Z) because it postdates the reproduction's stated publication and pre-cutoff insertion not established. https://x.com/TuckerCarlson/status/2129999793066029431 (18:01:38.806Z) direct access failed; AOL linked interview but not separately reproduced post caption; not retained. Yemen: wider searches Saudi Yemen Houthis Faisaliah Riyadh Sanaa GCC CJFCSpox, December 6–8; Al Bawaba reproduction lead https://www.albawaba.com/news/saudi-defenses-intercept-houthi-missile-1642951 inaccessible on open; snippet not used. No usable reproduction established. No reliable historical daily X volume signal for any story; Corvid tracker aggregates undefined chatter and not a verified Paris-day X count. Attention omitted independently. Current reproductions not immutable and subsequent edits possible. No post used as news evidence. Existing Yemen event ID confirmed in Nov 16 edition."
+  }
+}
