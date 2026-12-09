@@ -1,0 +1,586 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-08",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-08T22:59:59Z",
+  "recordedAt": "2026-12-09T07:16:01.296Z",
+  "kind": "daily",
+  "selectionSummary": "Editorial selection based consistently on cross-border consequences, breadth of independent coverage and lasting significance. Considered Iran sanctions, Syria's transition anniversary and other international developments; chose the threatened US military-policy change, Germany's unprecedented state-level political shift and Pakistan–Afghanistan escalation.",
+  "snapshot": {
+    "summary": "Three developments show how domestic political decisions and competing security justifications can affect international relationships.",
+    "connections": [
+      "The US budget dispute and German state election both introduce uncertainty into transatlantic political and security cooperation.",
+      "Pakistan–Afghanistan escalation raises separate regional security and critical-mineral investment risks."
+    ],
+    "uncertainties": [
+      "Whether proposed US and German policies would be implemented and what their effects would be.",
+      "Whether the military attribution claims in South Asia could be independently corroborated."
+    ]
+  },
+  "stories": [
+    {
+      "id": "ukraine-us-budget-threat-2026-12-08",
+      "eventId": "eu-russia-ukraine-war-2022",
+      "title": "US shutdown threat puts Ukraine assistance and European troop commitments in doubt",
+      "summary": "On Tuesday, Volodymyr Zelenskyy urged Washington to keep assisting Ukraine and direct pressure toward Russia. A draft Pentagon memorandum obtained independently by newsrooms proposed suspending support and moving US forces out of Europe if Congress failed to fund the government. Zelenskyy spoke during a Finnish visit focused on civilian protection.",
+      "whyItMatters": "US military commitments underpin European deterrence and Ukrainian defense; linking them to a domestic budget dispute creates international security uncertainty.",
+      "region": "Europe / North America",
+      "tags": [
+        "Ukraine",
+        "United States",
+        "Russia",
+        "NATO",
+        "Finland",
+        "budget",
+        "security"
+      ],
+      "selectionRationale": "Potential discontinuity in transatlantic security and wartime assistance, widely covered and consequential beyond the immediate congressional deadline.",
+      "evidenceNote": "The draft and public statements are documented; no withdrawal or aid suspension had been established as implemented. Specific force levels and savings were not specified.",
+      "articles": [
+        {
+          "id": "uk-r",
+          "role": "reference",
+          "headline": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says",
+          "url": "https://www.reuters.com/world/europe/pentagon-readies-ukraine-aid-halt-european-troop-drawdown-if-no-budget-deal-2026-12-08/",
+          "publishedAt": "2026-12-08",
+          "publishedPrecision": "date",
+          "genre": "Original Reuters reporting by Phil Stewart",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "thomson-reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Document-based reference",
+            "rationale": "Examines an unsigned Pentagon draft and the funding deadline."
+          },
+          "summary": "The conditional memorandum anticipates a suspension of assistance and a European force redeployment.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-09T07:16:01.296Z",
+            "method": "research-tool",
+            "note": "Full body readable, displayed December 8 1:54 AM; timezone not established."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-09T07:16:01.296Z",
+            "contentHash": null,
+            "evidenceNote": "Actual page inspected during this research session; timestamps denote session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-a",
+          "role": "contrast_a",
+          "headline": "Hegseth set to halt U.S. military support for Ukraine, pull some troops from Europe if government shuts down",
+          "url": "https://www.cbsnews.com/news/hegseth-ukraine-aid-troops-europe-if-government-shutdown/",
+          "publishedAt": "2026-12-08",
+          "publishedPrecision": "date",
+          "genre": "Original CBS reporting by Duarte Dias, Jennifer Jacobs, Tucker Reals, Kaia Hubbard and Caitlin Yilek",
+          "outlet": {
+            "name": "CBS News",
+            "domain": "cbsnews.com",
+            "country": "United States",
+            "ownership": "Paramount",
+            "ownershipGroup": "paramount",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "US budget-priority rationale",
+            "rationale": "Reports the administration's asserted fiscal necessity from its draft and Trump's remarks, while also including Kyiv's reaction."
+          },
+          "summary": "Hegseth's draft treats funding shortfalls as grounds to change overseas commitments.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-09T07:16:01.296Z",
+            "method": "research-tool",
+            "note": "Full body readable; initial December 8 05:53 EST from earlier indexed version; opened page updated December 8 09:23 EST. Date precision retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-09T07:16:01.296Z",
+            "contentHash": null,
+            "evidenceNote": "Actual page inspected during this research session; timestamps denote session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-b",
+          "role": "contrast_b",
+          "headline": "Zelenskyy urges US to put more pressure on Russia after Trump threatens to cut aid to Ukraine",
+          "url": "https://www.itv.com/news/2026-12-08/zelenskyy-urges-us-to-pressure-russia-after-trump-threatens-to-cut-aid",
+          "publishedAt": "2026-12-08",
+          "publishedPrecision": "date",
+          "genre": "Original AP wire reporting, syndicated",
+          "outlet": {
+            "name": "Associated Press (via ITV)",
+            "domain": "itv.com",
+            "country": "United States",
+            "ownership": "Associated Press",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Continued assistance and pressure on Russia",
+            "rationale": "Reports Zelenskyy's opposition to conditioning assistance on US budget negotiations and his argument for continued allied solidarity."
+          },
+          "summary": "Zelenskyy calls for pressure on Moscow rather than Kyiv as officials meet on civilian shelters.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-09T07:16:01.296Z",
+            "method": "research-tool",
+            "note": "Full AP body readable on ITV with December 8 date and 12:14pm display; original wire clock uncertain."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-09T07:16:01.296Z",
+            "contentHash": null,
+            "evidenceNote": "Actual page inspected during this research session; timestamps denote session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Reuters, CBS and AP each reported seeing a conditional Pentagon draft proposing an end to Ukraine support and a European troop redeployment.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Trump tied overseas assistance and military commitments to a possible US funding lapse; Zelenskyy urged continued support during his Finnish visit.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should a US government funding lapse trigger the proposed reduction of military commitments, or should support for Ukraine be maintained and pressure directed at Russia? Position A: Trump and the Hegseth draft, reported by CBS, argue insufficient funding makes changes necessary to prioritize US defense. Position B: Zelenskyy, reported by AP, argues Kyiv needs continued assistance and the United States should focus pressure on Moscow, citing the Russian invasion and Ukraine's reliance on US capabilities. These are attributed positions, not newsroom endorsements.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "The reports converge on the draft's existence and conditionality, not the necessity or wisdom of the proposed response. The memo does not specify the scale or savings of the troop changes, and no actual implementation was established.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether Congress would avoid the funding lapse.",
+        "Whether the draft would be signed or implemented, and the scale of any changes.",
+        "Consequences for Ukrainian defense and European deterrence."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "The administration describes the proposed reductions as necessary given a funding shortfall.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a"
+          ],
+          "reason": "The draft's existence is corroborated; necessity and actual cost savings have not been independently demonstrated."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A Zelenskyy post reproduced in contemporaneous New Voice of Ukraine coverage, rather than accessed directly on X, emphasizes Finnish cooperation and assistance for civilian protection and air defense. It illustrates the president's public emphasis on continuing support, not broader opinion.",
+        "examples": [
+          "https://x.com/ZelenskyyUa/status/2130244095809315278"
+        ]
+      }
+    },
+    {
+      "id": "germany-saxony-anhalt-premier-2026-12-08",
+      "eventId": "eu-germany-afd-saxony-anhalt-2026",
+      "title": "AfD wins first German state premiership since the Second World War",
+      "summary": "The Saxony-Anhalt legislature elected Ulrich Siegmund as state premier in a second secret ballot. He received 44 of 83 votes, five more than his party's seat total. The result broke a longstanding barrier to far-right executive power in Germany, prompting both celebrations and protests.",
+      "whyItMatters": "A regional breakthrough by a party opposing parts of Germany's European and Ukraine policies could affect federal political alliances and the direction of Europe's largest economy.",
+      "region": "Europe",
+      "tags": [
+        "Germany",
+        "Saxony-Anhalt",
+        "AfD",
+        "elections",
+        "democracy",
+        "European Union"
+      ],
+      "selectionRationale": "A historically consequential shift in a leading EU member with implications for European politics and institutions, reported extensively by independent newsrooms.",
+      "evidenceNote": "The ballot result is documented. The AfD state branch's extremist designation is an official security-agency classification, not an inference from the election; the identities of additional voters remain unknown.",
+      "articles": [
+        {
+          "id": "de-r",
+          "role": "reference",
+          "headline": "AfD to lead Germany's first far-right state government since World War Two",
+          "url": "https://www.reuters.com/world/germanys-far-right-afd-party-bids-win-power-saxony-anhalt-2026-12-08/",
+          "publishedAt": "2026-12-08",
+          "publishedPrecision": "date",
+          "genre": "Original Reuters reporting by Miranda Murray and colleagues",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "thomson-reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Election result and context",
+            "rationale": "Reports the parliamentary vote, party leaders' reactions and wider political and economic implications."
+          },
+          "summary": "Siegmund obtained the required majority with support beyond the AfD's own legislators.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-09T07:16:01.296Z",
+            "method": "research-tool",
+            "note": "Full readable report, December 8 display; clock timezone uncertain. Restricted Yahoo copy not selected."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-09T07:16:01.296Z",
+            "contentHash": null,
+            "evidenceNote": "Actual page inspected during this research session; timestamps denote session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "de-a",
+          "role": "contrast_a",
+          "headline": "Sachsen-Anhalt ++ Siegmund will Migrationspolitik schnell ändern ++",
+          "url": "https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html",
+          "publishedAt": "2026-12-08",
+          "publishedPrecision": "date",
+          "genre": "ARD-aktuell original live reporting including attributed agency statements",
+          "outlet": {
+            "name": "Tagesschau",
+            "domain": "tagesschau.de",
+            "country": "Germany",
+            "ownership": "ARD public-service broadcasting",
+            "ownershipGroup": "ard",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Electoral mandate argument",
+            "rationale": "The dated 11:11 and 12:52 entries report Alice Weidel's and Siegmund's arguments that the election realizes voters' wishes."
+          },
+          "summary": "Weidel presents the parliamentary victory as democratic political change and thanks outside supporters.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-09T07:16:01.296Z",
+            "method": "research-tool",
+            "note": "Full liveblog accessible; first dated entry 00:15 December 8, updated December 9 01:48 local. Only explicitly dated December 8 entries used; Weidel statement attributed to dpa in the liveblog, independent originating live reporting overall."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-09T07:16:01.296Z",
+            "contentHash": null,
+            "evidenceNote": "Actual page inspected during this research session; timestamps denote session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "de-b",
+          "role": "contrast_b",
+          "headline": "Far-right politician elected as German state premier for first time since 1945",
+          "url": "https://www.theguardian.com/world/2026/dec/08/far-right-afd-ulrich-siegmund-elected-germany-saxony-anhalt",
+          "publishedAt": "2026-12-08T11:58:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original reporting by Kate Connolly",
+          "outlet": {
+            "name": "The Guardian",
+            "domain": "theguardian.com",
+            "country": "United Kingdom",
+            "ownership": "Guardian Media Group",
+            "ownershipGroup": "guardian-media-group",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Risks to democratic safeguards",
+            "rationale": "Reports Charlotte Knobloch's warning and the premier's proposed restrictions, documenting reasons for opposition."
+          },
+          "summary": "Knobloch urges resistance to the party; proposed changes to public media and education help explain opponents' concern.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-09T07:16:01.296Z",
+            "method": "research-tool",
+            "note": "Full body readable; first published 12:58 CET, updated 16:45 CET on December 8."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-09T07:16:01.296Z",
+            "contentHash": null,
+            "evidenceNote": "Actual page inspected during this research session; timestamps denote session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Siegmund won the second parliamentary ballot with 44 votes; the AfD held 39 of 83 seats.",
+          "sourceIds": [
+            "de-r",
+            "de-a",
+            "de-b"
+          ]
+        },
+        {
+          "text": "The vote drew protests and opposition from mainstream parties, while AfD leaders celebrated their breakthrough.",
+          "sourceIds": [
+            "de-r",
+            "de-a",
+            "de-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: is the new state premiership a democratic mandate to welcome or a development that threatens democratic protections and warrants resistance? Position A: Weidel and Siegmund, reported by Tagesschau, argue their electoral support justifies political change and describe the result as a democratic success. Position B: Holocaust survivor and Jewish community leader Charlotte Knobloch, reported by The Guardian, warns against normalizing AfD executive power; the article also documents proposals affecting public media and education. These are actors' positions rather than a fixed outlet bias.",
+          "sourceIds": [
+            "de-a",
+            "de-b"
+          ]
+        },
+        {
+          "text": "The secret vote establishes lawful parliamentary selection, not approval of every policy or the absence of democratic risks. Reuters reports the state security agency's extremist classification and Siegmund's rejection of the label. The documented classification and proposed policies give concrete context to the warnings; actual governance outcomes remain unknown.",
+          "sourceIds": [
+            "de-r",
+            "de-a",
+            "de-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "How the new administration would secure parliamentary support for legislation.",
+        "Whether proposed policies would withstand legal and constitutional scrutiny.",
+        "Whether the regional result would translate into federal electoral gains."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Weidel predicts positive change and interprets the premiership as the choice of a majority of residents.",
+          "sourceIds": [
+            "de-a"
+          ],
+          "reason": "A parliamentary majority is established; it is not direct evidence of a majority of residents endorsing the candidate or future policies."
+        },
+        {
+          "text": "Critics predict harm to democratic rights and institutions.",
+          "sourceIds": [
+            "de-b",
+            "de-r"
+          ],
+          "reason": "Concerns have documented grounds, but specific future effects remain to be observed."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "Posts reproduced in contemporaneous Guardian and Tagesschau coverage, not obtained directly on X, show Viktor Orbán welcoming a wider nationalist political advance and Friedrich Merz emphasizing that constitutional rights remain protected despite the result. They are contrasting public interpretations by two political figures, not a measure of opinion.",
+        "examples": [
+          "https://x.com/PM_ViktorOrban/status/2130294286012850502",
+          "https://x.com/bundeskanzler/status/2130288414167556485"
+        ]
+      }
+    },
+    {
+      "id": "pakistan-afghanistan-reko-diq-fallout-2026-12-08",
+      "eventId": "as-pakistan-reko-diq-mining-security-2026",
+      "title": "Pakistan strikes Afghanistan as Reko Diq attack attribution dispute widens",
+      "summary": "Pakistan confirmed an overnight strike in Afghanistan's Nimroz province, linking it to the recent attack on the Reko Diq mining development. Islamabad described the site as a militant facility; an Afghan official said a government security installation was hit. Afghanistan and India denied earlier Pakistani allegations of involvement in the mine attack.",
+      "whyItMatters": "The exchange threatens regional security and foreign investment in a major prospective copper project, and adds tension involving Pakistan, Afghanistan and India.",
+      "region": "South Asia",
+      "tags": [
+        "Pakistan",
+        "Afghanistan",
+        "India",
+        "Balochistan",
+        "Nimroz",
+        "Reko Diq",
+        "mining",
+        "security"
+      ],
+      "selectionRationale": "Cross-border military escalation following a widely covered attack affecting foreign workers and a strategic minerals project; attribution remains diplomatically consequential.",
+      "evidenceNote": "Independent newsrooms corroborate the strike and competing official accounts, not the casualty estimates or claimed external sponsorship. No tactical details or later retaliatory claims used.",
+      "articles": [
+        {
+          "id": "pk-r",
+          "role": "reference",
+          "headline": "Pakistan says strike on militant site killed 3 dozen militants, Afghan official says 3 officers died",
+          "url": "https://apnews.com/article/afghanistan-pakistan-airstrike-southwestern-nimroz-province-3b46ec5144c666b121045d68fcf2bde4",
+          "publishedAt": "2026-12-08",
+          "publishedPrecision": "date",
+          "genre": "Original AP reporting by Abdul Qahar Afghan and Munir Ahmed",
+          "outlet": {
+            "name": "Associated Press",
+            "domain": "apnews.com",
+            "country": "United States",
+            "ownership": "Associated Press",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Competing official accounts",
+            "rationale": "Reports directly attributed statements from Pakistani and Afghan officials and the diplomatic background."
+          },
+          "summary": "The two authorities agree a strike occurred but describe the site and victims differently.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-09T07:16:01.296Z",
+            "method": "research-tool",
+            "note": "Full original AP body and byline accessible; original December 8 date corroborated through same-wire readable ITV and Local10 reports; original clock uncertain."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-09T07:16:01.296Z",
+            "contentHash": null,
+            "evidenceNote": "Actual page inspected during this research session; timestamps denote session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "pk-a",
+          "role": "contrast_a",
+          "headline": "Pakistan airstrike in Afghanistan kills dozens of terrorists, including high-value targets ‘linked’ to Reko Diq attack",
+          "url": "https://www.dawn.com/news/2049862",
+          "publishedAt": "2026-12-08",
+          "publishedPrecision": "date",
+          "genre": "Original Dawn News Desk reporting",
+          "outlet": {
+            "name": "Dawn",
+            "domain": "dawn.com",
+            "country": "Pakistan",
+            "ownership": "Dawn Media Group",
+            "ownershipGroup": "dawn-media-group",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Pakistani counterterrorism rationale",
+            "rationale": "Reports the Pakistani minister's assertion of a link between the facility and the mine attack."
+          },
+          "summary": "Islamabad presents the strike as disruption of an alleged external militant threat.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-09T07:16:01.296Z",
+            "method": "research-tool",
+            "note": "Full body readable; original December 8 and update December 8 20:38 displayed, timezone not verified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-09T07:16:01.296Z",
+            "contentHash": null,
+            "evidenceNote": "Actual page inspected during this research session; timestamps denote session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "pk-b",
+          "role": "contrast_b",
+          "headline": "Afghanistan claims retaliatory raids in Pakistan after border strikes",
+          "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says",
+          "publishedAt": "2026-12-08",
+          "publishedPrecision": "date",
+          "genre": "Original Al Jazeera staff reporting including interview with Afghan official and specialist",
+          "outlet": {
+            "name": "Al Jazeera",
+            "domain": "aljazeera.com",
+            "country": "Qatar",
+            "ownership": "Al Jazeera Media Network",
+            "ownershipGroup": "al-jazeera-media-network",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Afghan sovereignty and evidentiary challenge",
+            "rationale": "Reports Afghan officials' description of the site and a regional specialist's call for credible evidence of external sponsorship."
+          },
+          "summary": "An Afghan official reports losses at a security facility; specialist Ayesha Siddiqa questions Pakistan's external-conspiracy framing.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-09T07:16:01.296Z",
+            "method": "research-tool",
+            "note": "Full body readable; original December 8 date; current version has later relative update and headline about claimed retaliation. Only earlier independently corroborated reporting and pre-cutoff context used; later-added retaliation details excluded."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-09T07:16:01.296Z",
+            "contentHash": null,
+            "evidenceNote": "Actual page inspected during this research session; timestamps denote session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Pakistan acknowledged an overnight strike in Nimroz and publicly connected it to the Reko Diq incident.",
+          "sourceIds": [
+            "pk-r",
+            "pk-a",
+            "pk-b"
+          ]
+        },
+        {
+          "text": "An Afghan official described the affected site as a security installation, contradicting Islamabad's account of its purpose and occupants.",
+          "sourceIds": [
+            "pk-r",
+            "pk-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: was the strike a justified response against a facility implicated in the Reko Diq attack, or was it an unjustified attack on Afghan security personnel without demonstrated external sponsorship? Position A: Pakistani Information Minister Attaullah Tarar, reported by Dawn, claims the site housed militants responsible for planning the mine attack. Position B: Afghan officials, reported by Al Jazeera, describe the facility as a government security site; regional scholar Ayesha Siddiqa questions Islamabad's external-attribution narrative and calls for credible evidence. These are attributed perspectives, not independently verified conclusions.",
+          "sourceIds": [
+            "pk-a",
+            "pk-b"
+          ]
+        },
+        {
+          "text": "The accounts converge on the strike's occurrence and the existence of competing allegations. The claimed casualties and the identity and role of those present remain unverified; competing descriptions are not simply different counting times. Neither the reported Pakistani intelligence nor Afghan assertions establish a definitive legal assessment.",
+          "sourceIds": [
+            "pk-r",
+            "pk-a",
+            "pk-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Independent verification of the site's function, occupants and casualties.",
+        "Whether any external sponsor was involved in the mine attack.",
+        "Whether the escalation would disrupt investment or lead to further cross-border conflict."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Pakistan alleges involvement of India and Afghanistan-based actors in the Reko Diq attack.",
+          "sourceIds": [
+            "pk-a",
+            "pk-r"
+          ],
+          "reason": "The underlying intelligence has not been independently verified; both governments deny involvement."
+        },
+        {
+          "text": "The Pakistani and Afghan authorities report incompatible accounts of those killed in the Nimroz strike.",
+          "sourceIds": [
+            "pk-a",
+            "pk-b",
+            "pk-r"
+          ],
+          "reason": "Independent verification of the identities and losses was unavailable."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "Posts by Attaullah Tarar and Sarfraz Bugti reproduced in contemporaneous Thursday Times coverage, rather than accessed directly on X, present the strike as accountability for the mine attack. Both are Pakistani officials' public justifications, not independently established evidence of sponsorship or a measure of wider opinion.",
+        "examples": [
+          "https://x.com/TararAttaullah/status/2130226432127459450",
+          "https://x.com/PakSarfrazbugti/status/2130233554353496411"
+        ]
+      }
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-09T07:16:01.296Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Research completed 2026-12-09T07:16:01.296Z; article check and retrieval times denote session completion. Nine actual article bodies read; independent origins per story. Date-only precision where original publication clocks not established. Reuters Yahoo Germany copy inaccessible; readable Reuters original used. Ukraine MarketScreener copy presented login barrier, excluded; original Reuters and AP via ITV used. AP Pakistan original date corroborated with same-wire Dec 8 publications, not counted as independent articles. Al Jazeera Pakistan current page has later update; later retaliation details excluded, earlier accounts corroborated. Tagesschau liveblog continued beyond cutoff; only dated Dec 8 entries used. No captures or fingerprints inspected. Local Git clone failed DNS; manual structural and semantic checks plus repository CI. X observation 2026-12-09T07:16:01.296Z: native X search for Siegmund OR Zelenskyy OR Nimroz since Dec 8 until Dec 9 inaccessible. Germany: wider searches for Siegmund, Weidel, Saxony-Anhalt, Merz, Orbán, #ltwst and adjacent indexing. Inspected Guardian liveblog https://www.theguardian.com/world/live/2026/dec/08/saxony-anhalt-germany-afd-far-right-state-government-premier-sweden-zelenskyy-ukraine-finland-europe-latest-news-updates 14:42 CET Dec 8 entry reproduces Orbán https://x.com/PM_ViktorOrban/status/2130294286012850502 (Snowflake 2026-12-08T13:31:51.396Z); Tagesschau https://www.tagesschau.de/newsticker/liveblog-wahl-ministerpraesident-sachsen-anhalt-100.html 14:22 CET Dec 8 entry reproduces Merz https://x.com/bundeskanzler/status/2130288414167556485 (13:08:31.439Z). Both direct pages inaccessible. NN live ticker search snippet showed Höcke but opened page lacked reproduced content; excluded. xtwittertrends.com/why/saxony-anhalt current Belgium ranking not a verified historical Paris-day signal; not used. Ukraine: wider searches Zelenskyy Helsinki Finland shelter summit Trump troop threat, ZelenskyyUa, Dec 8–9; inspected https://english.nv.ua/amp/zelenskyy-in-finland-for-shelter-coalition-summit-and-new-ukraine-aid-50666253.html dated Dec 8 16:29, reproduction https://x.com/ZelenskyyUa/status/2130244095809315278 (10:12:25.119Z), direct page inaccessible. Pakistan: searches Nimroz Tarar Reko Diq Pakistan Afghanistan, December 8–9; inspected https://thursdaytimes.com/2026/12/08/news/political/pakistan-strike-nimroz-kills-reko-diq-planner-tarar/ dated Dec 8 Islamabad bureau, no later update displayed, reproduces https://x.com/TararAttaullah/status/2130226432127459450 (09:02:13.769Z) and https://x.com/PakSarfrazbugti/status/2130233554353496411 (09:30:31.840Z), direct pages inaccessible. Dawn mentions X statements but lacks exact status links in inspected body, not used as X reproduction. Five retained creation times belong to Paris Dec 8. No verified historical X volume measure for any story; attention omitted independently. No historical capture; current reproductions may have undetected later edits. No posts used to establish news facts."
+  }
+}
