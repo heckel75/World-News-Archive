@@ -1,0 +1,620 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-09",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-09T22:59:59Z",
+  "recordedAt": "2026-12-10T08:00:47.022Z",
+  "kind": "daily",
+  "selectionSummary": "Editorial selection based consistently on cross-border consequences, breadth of independent coverage and lasting significance. The Federal Reserve decision affects worldwide borrowing conditions; US–Ukraine disagreements affect European security and war diplomacy; Pakistani–Afghan escalation affects regional stability and strategic investment. Other developments considered included Saudi–Houthi tensions, Iranian cyber allegations and Australia's social-media policy. This is not an objective ranking.",
+  "snapshot": {
+    "summary": "Three international developments illustrate the difference between announced decisions, disputed policy judgments and contested accounts of events.",
+    "connections": [
+      "Monetary policy and military assistance involve disagreements over which policy tools can achieve stated objectives.",
+      "Ukraine diplomacy and Afghanistan–Pakistan tensions illustrate why official assertions about intentions and responsibility require independent evidence."
+    ],
+    "uncertainties": [
+      "The future course of inflation and US monetary policy.",
+      "Whether Washington and Kyiv can agree on a durable negotiating strategy.",
+      "Independent confirmation of the consequences of the latest cross-border confrontation."
+    ]
+  },
+  "stories": [
+    {
+      "id": "fed-rate-rise-2026-12-09",
+      "eventId": "am-us-federal-reserve-policy-2026",
+      "title": "Federal Reserve raises rates despite pressure from Trump",
+      "summary": "The Federal Reserve unanimously raised its benchmark rate by a quarter percentage point to 4–4.25%. Officials projected further tightening in 2027 as inflation remained above target. Economists disagreed about whether higher rates were appropriate given supply-driven inflation and a weakening labour market.",
+      "whyItMatters": "US monetary policy influences dollar funding, international capital flows, sovereign borrowing and exchange rates worldwide.",
+      "region": "North America / Global",
+      "tags": [
+        "Federal Reserve",
+        "United States",
+        "inflation",
+        "interest rates",
+        "monetary policy",
+        "global markets"
+      ],
+      "selectionRationale": "A central-bank decision with broad financial spillovers and substantial international coverage.",
+      "evidenceNote": "The vote and new target range are established. The effectiveness of the rate increase and future projections remain uncertain. The contrast is between attributed policy arguments.",
+      "articles": [
+        {
+          "id": "fed-r",
+          "role": "reference",
+          "headline": "Federal Reserve lifts key interest rate, signals more hikes to come, despite Trump's pressure",
+          "url": "https://apnews.com/article/inflation-federal-reserve-rates-trump-0fc218e17a32a2ec3a4d9d17aee0137b",
+          "publishedAt": "2026-12-09",
+          "publishedPrecision": "date",
+          "genre": "Original reporting by Christopher Rugaber",
+          "outlet": {
+            "name": "Associated Press",
+            "domain": "apnews.com",
+            "country": "United States",
+            "ownership": "Associated Press",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Decision and forecasts",
+            "rationale": "Reports the vote, economic context, presidential pressure and forecasts."
+          },
+          "summary": "The central bank increased rates and signalled possible further tightening despite Trump's opposition.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-10T08:00:47.022Z",
+            "method": "research-tool",
+            "note": "Full body and byline accessible; original December 9 date corroborated through same-wire Local10 publication; original clock not established."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-10T08:00:47.022Z",
+            "contentHash": null,
+            "evidenceNote": "Actual article inspected during this session; timestamps denote session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "fed-a",
+          "role": "contrast_a",
+          "headline": "Fed votes to raise interest rates for second time this year in bid to curb inflation",
+          "url": "https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation",
+          "publishedAt": "2026-12-09T19:03:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original reporting by Gaya Gupta",
+          "outlet": {
+            "name": "The Guardian",
+            "domain": "theguardian.com",
+            "country": "United Kingdom",
+            "ownership": "Guardian Media Group",
+            "ownershipGroup": "guardian-media-group",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Inflation containment",
+            "rationale": "Reports policymakers' argument that earlier tightening could reduce the need for more drastic action later, alongside inflation research and employment risks."
+          },
+          "summary": "Officials defending tighter policy point to persistent inflation and wider price effects.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-10T08:00:47.022Z",
+            "method": "research-tool",
+            "note": "Full body readable; first published 14:03 EST; current update 17:49 EST December 9 (22:49 UTC), within cutoff."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-10T08:00:47.022Z",
+            "contentHash": null,
+            "evidenceNote": "Actual article inspected during this session; timestamps denote session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "fed-b",
+          "role": "contrast_b",
+          "headline": "Fed is about to make a big mistake, experts say",
+          "url": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000",
+          "publishedAt": "2026-12-09T10:19:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original market reporting by Omkar Godbole",
+          "outlet": {
+            "name": "CoinDesk",
+            "domain": "coindesk.com",
+            "country": "United States",
+            "ownership": "Bullish",
+            "ownershipGroup": "bullish",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Supply-shock and employment objections",
+            "rationale": "Highlights economists who question using demand restraint against supply-side pressures, while including a defence of a hike."
+          },
+          "summary": "Mark Zandi argues for holding rates given supply pressures and labour-market weakness; other economists disagree.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-10T08:00:47.022Z",
+            "method": "research-tool",
+            "note": "Readable body and byline; visible headline used rather than search metadata; original 05:19 EST December 9, subsequent December 9 morning update."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-10T08:00:47.022Z",
+            "contentHash": null,
+            "evidenceNote": "Actual article inspected during this session; timestamps denote session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "The Fed unanimously increased the policy target range by 0.25 percentage point to 4–4.25%.",
+          "sourceIds": [
+            "fed-r",
+            "fed-a"
+          ]
+        },
+        {
+          "text": "Inflation remained above the central bank's 2% objective and Trump had publicly called for lower rates.",
+          "sourceIds": [
+            "fed-r",
+            "fed-a"
+          ]
+        },
+        {
+          "text": "The policy debate includes persistent inflation and the risk of weakening employment.",
+          "sourceIds": [
+            "fed-r",
+            "fed-a",
+            "fed-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should the Fed raise rates now to contain persistent inflation or hold because much of the pressure is supply-driven? Position A: Fed officials Lisa Cook and Lorie Logan, reported by The Guardian, argue earlier action can avoid larger adjustments later; the report discusses persistent inflation and research on energy-price spillovers. Position B: economist Mark Zandi, reported by CoinDesk, favours holding, pointing to tariff, immigration and war-related supply pressures and a softer labour market. These are attributed judgments, not newsroom endorsements; CoinDesk also quotes Jason Furman supporting a hike.",
+          "sourceIds": [
+            "fed-a",
+            "fed-b"
+          ]
+        },
+        {
+          "text": "The accounts converge on inflation being above target and the policy trade-off. The vote is established by AP and The Guardian; neither the forecast of broader inflation nor the prediction of unnecessary employment damage can yet be verified as the consequence of this decision.",
+          "sourceIds": [
+            "fed-r",
+            "fed-a",
+            "fed-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether supply shocks will dissipate or generate lasting inflation.",
+        "Whether higher rates will materially weaken employment.",
+        "Whether projected 2027 hikes will actually occur."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Some Fed officials argue prompt tightening can prevent more severe inflation and larger hikes later.",
+          "reason": "A prospective policy judgment; the counterfactual cannot be observed at cutoff.",
+          "sourceIds": [
+            "fed-a"
+          ]
+        },
+        {
+          "text": "Zandi argues tightening would be inappropriate given supply-side causes of inflation and weaker employment.",
+          "reason": "Future effects remain uncertain.",
+          "sourceIds": [
+            "fed-b"
+          ]
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A ZeroHedge post reproduced in its contemporaneous coverage, rather than obtained directly on X, highlights market speculation about possible changes to Federal Reserve balance-sheet operations. This is one financial commentary account's emphasis, not confirmation of a policy change or broader sentiment.",
+        "examples": [
+          "https://x.com/zerohedge/status/2130728100057026689"
+        ]
+      }
+    },
+    {
+      "id": "ukraine-us-rubio-zelenskyy-2026-12-09",
+      "eventId": "eu-russia-ukraine-war-2022",
+      "title": "Rubio rebukes Zelenskyy over US policy towards Ukraine",
+      "summary": "US Secretary of State Marco Rubio rejected Volodymyr Zelenskyy's criticism of Washington's approach, emphasizing American assistance since Russia's full-scale invasion. Zelenskyy had argued that Washington treats enabling a Ukrainian victory as an escalation risk. The disagreement comes amid a conditional Pentagon proposal to halt assistance if government funding lapses.",
+      "whyItMatters": "US military commitments and the relationship between Washington and Kyiv influence European security, Ukrainian defence and prospects for peace.",
+      "region": "Europe / North America",
+      "tags": [
+        "Ukraine",
+        "Russia",
+        "United States",
+        "Rubio",
+        "Zelenskyy",
+        "diplomacy",
+        "military assistance"
+      ],
+      "selectionRationale": "A public disagreement between senior officials of two central actors in a major international war, amid uncertainty over assistance.",
+      "evidenceNote": "The statements and reported funding contingency are corroborated. The accounts cannot establish private US intentions or the counterfactual impact of past assistance.",
+      "articles": [
+        {
+          "id": "uk-r",
+          "role": "reference",
+          "headline": "Top US diplomat Rubio raps Ukraine's Zelenskiy for \"ungrateful\" comment, urges gratitude",
+          "url": "https://www.reuters.com/world/top-us-diplomat-rubio-raps-ukraines-zelenskiy-ungrateful-comment-urges-gratitude-2026-12-09/",
+          "publishedAt": "2026-12-09",
+          "publishedPrecision": "date",
+          "genre": "Original wire reporting by Daphne Psaledakis, Simon Lewis and Doina Chiacu",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "thomson-reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Diplomatic exchange",
+            "rationale": "Documents Rubio's response and Zelenskyy's preceding criticism."
+          },
+          "summary": "Rubio calls for appreciation of American assistance while acknowledging the war is unlikely to end soon.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-10T08:00:47.022Z",
+            "method": "research-tool",
+            "note": "Readable original body; December 9 original date established; clock not verified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-10T08:00:47.022Z",
+            "contentHash": null,
+            "evidenceNote": "Actual article inspected during this session; timestamps denote session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-a",
+          "role": "contrast_a",
+          "headline": "Trump doesn’t want Ukraine to win the war, Zelensky says",
+          "url": "https://kesq.com/news/national-world/cnn-world/2026/12/09/trump-doesnt-want-ukraine-to-win-the-war-zelensky-says/",
+          "publishedAt": "2026-12-09",
+          "publishedPrecision": "date",
+          "genre": "Original CNN reporting by Billy Stockwell and Svitlana Vlasova",
+          "outlet": {
+            "name": "CNN (via KESQ)",
+            "domain": "kesq.com",
+            "country": "United States",
+            "ownership": "CNN Worldwide (originating newsroom)",
+            "ownershipGroup": "cnn",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Criticism of assistance constraints",
+            "rationale": "Reports Zelenskyy's interpretation that US concerns over escalation limit support sufficient to defeat Russia."
+          },
+          "summary": "Zelenskyy questions Washington's willingness to enable victory, citing constraints on assistance and the approach to negotiations.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-10T08:00:47.022Z",
+            "method": "research-tool",
+            "note": "Full CNN body readable on syndication host; original December 9 date; displayed clock lacks explicit timezone. Later unrelated developments not used."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-10T08:00:47.022Z",
+            "contentHash": null,
+            "evidenceNote": "Actual article inspected during this session; timestamps denote session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-b",
+          "role": "contrast_b",
+          "headline": "Rubio calls Zelenskyy \"ungrateful\" for suggesting Trump administration doesn't want Ukraine to win",
+          "url": "https://www.cbsnews.com/news/rubio-zelenskyy-ungrateful-trump-ukraine-russia/?intcid=CNI-00-10aaa3a",
+          "publishedAt": "2026-12-09T22:48:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original reporting by Joe Walsh",
+          "outlet": {
+            "name": "CBS News",
+            "domain": "cbsnews.com",
+            "country": "United States",
+            "ownership": "CBS / Paramount",
+            "ownershipGroup": "cbs-paramount",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Defence of US support",
+            "rationale": "Reports Rubio's defence of historical and continuing US support, and his argument that Ukraine owes it appreciation."
+          },
+          "summary": "Rubio rejects the criticism as unfair and invokes US assistance in sustaining Ukrainian sovereignty.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-10T08:00:47.022Z",
+            "method": "research-tool",
+            "note": "Full body readable; published December 9 at 17:48 EST, eleven minutes before the Paris cutoff."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-10T08:00:47.022Z",
+            "contentHash": null,
+            "evidenceNote": "Actual article inspected during this session; timestamps denote session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Zelenskyy publicly argued that Washington sees enabling Ukrainian victory as a potential escalation.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Rubio responded on December 9 by criticizing Zelenskyy's remarks and emphasizing past US assistance.",
+          "sourceIds": [
+            "uk-r",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "A Pentagon funding-contingency proposal put continued support in question; implementation remained conditional.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: does Washington's approach warrant criticism for insufficient commitment to Ukrainian victory, or appreciation for indispensable assistance? Position A: Zelenskyy, reported by CNN, argues escalation concerns and limits on assistance indicate Washington does not want Ukraine to win. Position B: Rubio, reported by CBS, calls the criticism unfair and invokes American support during the invasion and thereafter. The positions disagree over the adequacy and evaluation of US policy; Rubio does not directly establish Trump's private intentions.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "The sources agree the public exchange occurred and substantial US assistance has been provided. Past assistance does not establish a commitment to a specific future military outcome; limitations on assistance do not by themselves prove an intention to prevent victory. The funding proposal was conditional, not implemented.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether a US funding agreement will prevent interruption of support.",
+        "What outcome Washington would accept in negotiations.",
+        "Whether US and Ukrainian leaders will reconcile negotiating priorities."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Zelenskyy says the Trump administration does not want Ukraine to win.",
+          "reason": "This is his interpretation of US policy; private intentions are not independently established.",
+          "sourceIds": [
+            "uk-a",
+            "uk-r"
+          ]
+        },
+        {
+          "text": "Rubio says Ukraine would not exist as a sovereign state without US support.",
+          "reason": "Substantial assistance is documented; the counterfactual cannot be verified.",
+          "sourceIds": [
+            "uk-b",
+            "uk-r"
+          ]
+        }
+      ],
+      "xDiscourse": {
+        "summary": "Posts by Politico and NEXTA reproduced in contemporaneous MLive and La Dépêche coverage, rather than accessed directly on X, respectively foreground Zelenskyy's criticism and Rubio's rebuttal. These are two media accounts' choices of emphasis, not independently established intentions or broader public opinion.",
+        "examples": [
+          "https://x.com/politico/status/2130618465274749211",
+          "https://x.com/nexta_tv/status/2130725693809963344"
+        ]
+      }
+    },
+    {
+      "id": "afghanistan-pakistan-retaliation-2026-12-09",
+      "eventId": "as-pakistan-reko-diq-mining-security-2026",
+      "title": "Afghanistan claims retaliation against Pakistan; Islamabad disputes results",
+      "summary": "Afghanistan's defence ministry announced retaliatory action against Pakistan following Pakistani strikes in Afghanistan. Officials in Pakistan's Balochistan province disputed the Afghan account of damage and casualties. The confrontation follows Islamabad's allegation of external involvement in the recent Reko Diq mining attack.",
+      "whyItMatters": "Escalating cross-border confrontation threatens regional stability, civilian security and international investment in a major prospective copper project.",
+      "region": "South Asia",
+      "tags": [
+        "Afghanistan",
+        "Pakistan",
+        "Balochistan",
+        "Reko Diq",
+        "security",
+        "regional escalation"
+      ],
+      "selectionRationale": "A new cross-border escalation with significant regional and strategic-minerals implications and multiple independently originating reports.",
+      "evidenceNote": "The competing official accounts are documented; claimed casualties, damage and foreign sponsorship are not independently established. No tactical details are included.",
+      "articles": [
+        {
+          "id": "pk-r",
+          "role": "reference",
+          "headline": "Afghanistan says it struck Pakistan in retaliation for deadly airstrikes",
+          "url": "https://apnews.com/article/afghanistan-pakistan-airstrikes-militants-taliban-c961b5c680deab3eeb55552867b59509",
+          "publishedAt": "2026-12-09",
+          "publishedPrecision": "date",
+          "genre": "Original AP reporting by Abdul Qahar Afghan and Munir Ahmed",
+          "outlet": {
+            "name": "Associated Press",
+            "domain": "apnews.com",
+            "country": "United States",
+            "ownership": "Associated Press",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Competing accounts and context",
+            "rationale": "Reports Afghanistan's announcement, Pakistan's denial of casualties and the preceding escalation."
+          },
+          "summary": "The sides give incompatible descriptions of the outcome of the retaliatory action.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-10T08:00:47.022Z",
+            "method": "research-tool",
+            "note": "Full original body and byline accessible; original December 9 date corroborated through same-wire Washington Post publication at 03:40 EST; original clock uncertain."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-10T08:00:47.022Z",
+            "contentHash": null,
+            "evidenceNote": "Actual article inspected during this session; timestamps denote session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "pk-a",
+          "role": "contrast_a",
+          "headline": "Afghanistan claims retaliatory raids in Pakistan after border strikes",
+          "url": "https://www.aljazeera.com/news/2026/12/8/pakistani-air-strike-kills-three-afghan-soldiers-in-nimroz-official-says",
+          "publishedAt": "2026-12-08",
+          "publishedPrecision": "date",
+          "genre": "Original Al Jazeera staff reporting including interviews and attributed agency material",
+          "outlet": {
+            "name": "Al Jazeera",
+            "domain": "aljazeera.com",
+            "country": "Qatar",
+            "ownership": "Al Jazeera Media Network",
+            "ownershipGroup": "al-jazeera-media-network",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Afghan retaliation claim",
+            "rationale": "Reports Afghan officials' assertion of a successful response to prior Pakistani action and includes context from the earlier dispute."
+          },
+          "summary": "Afghanistan's defence ministry presents the operation as retaliation and asserts damage and casualties.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-10T08:00:47.022Z",
+            "method": "research-tool",
+            "note": "Full body readable; original December 8 date with December 9 03:15 UTC update. Own reporting and attributed agency material distinguished."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-10T08:00:47.022Z",
+            "contentHash": null,
+            "evidenceNote": "Actual article inspected during this session; timestamps denote session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "pk-b",
+          "role": "contrast_b",
+          "headline": "Balochistan authorities dismiss Afghan Taliban's claim of cross-border airstrikes, say drone downed in Noshki",
+          "url": "https://www.dawn.com/news/2050097/balochistan-authorities-dismiss-afghan-talibans-claim-of-cross-border-airstrikes-say-drone-downed-in-noshki",
+          "publishedAt": "2026-12-09",
+          "publishedPrecision": "date",
+          "genre": "Original Dawn News Desk reporting of official statements",
+          "outlet": {
+            "name": "Dawn",
+            "domain": "dawn.com",
+            "country": "Pakistan",
+            "ownership": "Dawn Media Group",
+            "ownershipGroup": "dawn-media-group",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Pakistani denial of damage and losses",
+            "rationale": "Reports Balochistan authorities' rejection of Afghanistan's description of the outcome."
+          },
+          "summary": "Pakistani officials deny the reported losses and describe the Afghan claim as unsupported.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-10T08:00:47.022Z",
+            "method": "research-tool",
+            "note": "Full body readable; original December 9 date with update displayed at 17:35, timezone not verified; direct official statements and attributed Radio Pakistan material."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-10T08:00:47.022Z",
+            "contentHash": null,
+            "evidenceNote": "Actual article inspected during this session; timestamps denote session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Afghanistan's defence ministry announced retaliatory action after the preceding Pakistani strikes.",
+          "sourceIds": [
+            "pk-r",
+            "pk-a",
+            "pk-b"
+          ]
+        },
+        {
+          "text": "Pakistani officials disputed Afghanistan's account of casualties and damage.",
+          "sourceIds": [
+            "pk-r",
+            "pk-b"
+          ]
+        },
+        {
+          "text": "The confrontation follows the Reko Diq attack and Islamabad's allegations of links to Afghanistan-based actors.",
+          "sourceIds": [
+            "pk-r",
+            "pk-a",
+            "pk-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: did Afghan retaliatory action inflict the military losses and damage claimed by Kabul, or did it fail to produce those consequences as Pakistani authorities maintain? Position A: Afghanistan's defence ministry, reported by Al Jazeera, asserts military facilities were struck and losses inflicted, but independent verification is unavailable. Position B: Balochistan authorities, reported by Dawn, deny those losses and cite local officials' accounts of the incident. These are incompatible official descriptions of the same outcome, not differences in counting times.",
+          "sourceIds": [
+            "pk-a",
+            "pk-b"
+          ]
+        },
+        {
+          "text": "AP independently reports both official versions. The evidence establishes the announcements and escalating dispute, but not actual casualties, damage or legality. Neither account is an independently verified result; allegations of external sponsorship of the mine attack also remain unresolved.",
+          "sourceIds": [
+            "pk-r",
+            "pk-a",
+            "pk-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Independent assessment of damage and casualties.",
+        "Whether either government will pursue further retaliation or negotiations.",
+        "Whether confrontation will delay the mining development or alter foreign investment."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Afghan officials assert military losses and damage in Pakistan.",
+          "reason": "Independent evidence was unavailable, and Pakistan disputes the assertion.",
+          "sourceIds": [
+            "pk-a",
+            "pk-r"
+          ]
+        },
+        {
+          "text": "Pakistani provincial authorities deny casualties and damage.",
+          "reason": "Local official statements support the denial as an attributed account, not independent verification.",
+          "sourceIds": [
+            "pk-b",
+            "pk-r"
+          ]
+        },
+        {
+          "text": "Islamabad links the Reko Diq attack to external actors.",
+          "reason": "Underlying evidence remains unverified.",
+          "sourceIds": [
+            "pk-r",
+            "pk-a"
+          ]
+        }
+      ],
+      "xDiscourse": {
+        "summary": "Two posts reproduced in contemporaneous Express Tribune reporting, rather than accessed directly on X, show the Balochistan government's fact-check account and Noshki deputy commissioner rejecting Kabul's account of the operation. These convergent official framings are not independent confirmation of the outcome or representative of wider public opinion.",
+        "examples": [
+          "https://x.com/B_Factcheck/status/2130558022040838397",
+          "https://x.com/DcNoshki/status/2130555919742197850"
+        ]
+      }
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-10T08:00:47.022Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Research completed 2026-12-10T08:00:47.022Z; article check/retrieval timestamps denote session completion. Nine readable actual journalistic bodies inspected with distinct originating newsrooms per story; original dates checked, date-only precision where clocks/timezones uncertain. AP date corroborated by same-wire Local10 and Washington Post copies, not counted as independent articles. CNN via KESQ retains CNN attribution. CoinDesk visible headline used instead of metadata variant. Guardian Fed latest displayed update 17:49 EST Dec 9 is before cutoff; CBS Rubio 17:48 EST before cutoff; Al Jazeera original Dec 8 with Dec 9 update. No archival captures or fingerprints inspected. Structural and semantic checks performed before publication; repository CI required for full validation/build. X observation completed 2026-12-10T08:00:47.022Z. Native X searches/direct pages inaccessible through browsing tool; wider contemporaneous coverage searched independently. Fed: queries Federal Reserve Warsh rate hike FOMC Zandi inflation December 9 and adjacent dates. CoinDesk embedded Hansen, Zandi and Brooks posts decoded to Dec 1 11:57:15Z, Dec 7 00:54:32Z and Dec 1 21:07:26Z respectively; excluded outside Paris Dec 9. Webull and Kunkafa leads inaccessible. Inspected https://www.zerohedge.com/markets/watch-live-which-way-will-warsh-lean-and-will-he-raise-specter-bill-buying ; search publication metadata Dec 9 19:25, current body anticipates 14:30 EST press conference and reproduces https://x.com/zerohedge/status/2130728100057026689 (Snowflake 2026-12-09T18:15:40.724Z); direct status returned access error, reproduction lacks visible clock but contemporaneous pre-conference wording and indexed publication time support pre-cutoff inclusion; possible later edits unverified. Ukraine: searches Rubio Zelenskyy Politico Trump Ukraine win aid December 9–10; inspected https://www.mlive.com/politics/2026/12/world-leader-makes-stunning-admission-about-what-trump-really-wants-for-ukraine.html dated Dec 9 noon, reproducing https://x.com/politico/status/2130618465274749211 (11:00:01.755Z), and https://www.ladepeche.fr/2026/12/09/guerre-en-ukraine-pas-dinvitation-au-g20-pour-volodymyr-zelensky-la-charge-de-marco-rubio-pourquoi-le-ton-monte-a-nouveau-entre-kiev-et-washington-13694799.php published Dec 9 20:12 Paris, updated 20:36, reproducing https://x.com/nexta_tv/status/2130725693809963344 (18:06:07.030Z). Both direct pages inaccessible. Fox News post 2130107810339803271 decoded Dec 8 01:10:52Z, excluded. Pakistan: queries Afghanistan Taliban Pakistan Noshki retaliation Balochistan December 9–10, inspected https://tribune.com.pk/story/2644717/drone-neutralised-in-naushki-no-casualties-reported-dc dated Dec 9 with pre-cutoff reader comments and no later update displayed; reproduces https://x.com/B_Factcheck/status/2130558022040838397 (06:59:50.965Z) and https://x.com/DcNoshki/status/2130555919742197850 (06:51:29.738Z), direct pages inaccessible. Dawn also reports official denial; iVerify lead lacked verifiable exact original status links for relevant posts, excluded. All five retained Snowflakes belong to Paris Dec 9. Historical volume or trend evidence unavailable for all three; xAttention omitted independently. Current reproductions are not immutable cutoff-time captures; subsequent edits cannot be excluded. X not used to establish facts."
+  }
+}
