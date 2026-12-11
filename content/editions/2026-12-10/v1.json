@@ -1,0 +1,581 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-10",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-10T22:59:59Z",
+  "recordedAt": "2026-12-11T08:08:03.325Z",
+  "kind": "daily",
+  "selectionSummary": "Editorial selection based consistently on cross-border consequences, breadth of independent coverage and lasting significance. Israel's change of government affects regional security and diplomacy; the US-China trade truce affects global supply chains and trade policy; Russia's annual presidential press conference clarifies its negotiating position in a major war. Other candidates considered included Nvidia-related hearings, the Nobel Peace Prize and the UN water conference. This is not an objective ranking.",
+  "snapshot": {
+    "summary": "Changes in political leadership, trade policy and wartime bargaining illustrate the distinction between formal decisions, announced intentions and forecasts.",
+    "connections": [
+      "Israel's parliamentary vote is an established decision, whereas an extension of the US-China truce remains an announced intention.",
+      "The trade and Ukraine disputes reveal competing interpretations of economic and military leverage; claims require independent evidence."
+    ],
+    "uncertainties": [
+      "Durability of Israel's minority government and its regional policies.",
+      "Terms and confirmation of a renewed US-China truce.",
+      "Whether Russia's military predictions or stalled negotiations will change the war's course."
+    ]
+  },
+  "stories": [
+    {
+      "id": "israel-eisenkot-confidence-vote-2026-12-10",
+      "eventId": "me-israel-parliamentary-election-2026",
+      "title": "Eisenkot replaces Netanyahu after narrow parliamentary confidence vote",
+      "summary": "Israel's parliament approved Gadi Eisenkot's government by 58 votes to 50. He and his cabinet were sworn in. Support from outside the coalition was decisive, with Arab-led lawmakers voting for the government or abstaining. Netanyahu moved into opposition and challenged the legitimacy and durability of that arrangement.",
+      "whyItMatters": "The new administration inherits regional conflicts, strained international relationships and unresolved questions of security accountability and minority representation.",
+      "region": "Middle East",
+      "tags": [
+        "Israel",
+        "Eisenkot",
+        "Netanyahu",
+        "Knesset",
+        "coalition",
+        "regional security"
+      ],
+      "selectionRationale": "A national leadership transition with direct consequences for several regional conflicts and Israel's international partnerships.",
+      "evidenceNote": "The vote and swearing-in are corroborated. The outgoing premier's allegations about Arab-led parties and forecasts of collapse are not established by parliamentary arithmetic.",
+      "articles": [
+        {
+          "id": "il-r",
+          "role": "reference",
+          "headline": "Gadi Eisenkot wins vote to become Israel’s prime minister, unseating Benjamin Netanyahu",
+          "url": "https://www.opb.org/article/2026/12/10/gadi-eisenkot-wins-vote-to-become-israels-prime-minister-unseating-benjamin-netanyahu/",
+          "publishedAt": "2026-12-10",
+          "publishedPrecision": "date",
+          "genre": "Original AP reporting by Erin Cunningham, Avia Federman and Cara Anna",
+          "outlet": {
+            "name": "Associated Press via OPB",
+            "domain": "opb.org",
+            "country": "United States",
+            "ownership": "Associated Press",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Parliamentary outcome and policy context",
+            "rationale": "Reports the vote, minority government's vulnerability and competing statements, distinguishing unsupported accusations from the outcome."
+          },
+          "summary": "Eisenkot took office after a close vote; his government's agenda includes an inquiry and repairing international ties.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-11T08:08:03.325Z",
+            "method": "research-tool",
+            "note": "Full AP body readable on OPB; December 10 displayed, clock timezone not established. Same-day parliamentary outcome independently corroborated before cutoff; only contemporaneously supported facts used."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-11T08:08:03.325Z",
+            "contentHash": null,
+            "evidenceNote": "Actual article inspected during this research session; timestamp records session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "il-a",
+          "role": "contrast_a",
+          "headline": "Gadi Eisenkot becomes Israel’s new prime minister, replacing Netanyahu",
+          "url": "https://www.aljazeera.com/news/2026/12/10/israels-gadi-eisenkot-wins-confidence-vote-ousting-netanyahu-as-pm",
+          "publishedAt": "2026-12-10",
+          "publishedPrecision": "date",
+          "genre": "Original staff reporting including interviews",
+          "outlet": {
+            "name": "Al Jazeera",
+            "domain": "aljazeera.com",
+            "country": "Qatar",
+            "ownership": "Al Jazeera Media Network",
+            "ownershipGroup": "al-jazeera-media-network",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Inclusive parliamentary legitimacy",
+            "rationale": "Reports Eisenkot's defence of Arab citizens' equal standing and Tibi's explanation of the decisive abstentions; also includes doubts about coalition stability."
+          },
+          "summary": "Eisenkot presents inclusion as part of democratic unity; Joint List politician Ahmad Tibi explains the role of abstentions.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-11T08:08:03.325Z",
+            "method": "research-tool",
+            "note": "Full article and staff byline readable; December 10 original date, clock not verified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-11T08:08:03.325Z",
+            "contentHash": null,
+            "evidenceNote": "Actual article inspected during this research session; timestamp records session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "il-b",
+          "role": "contrast_b",
+          "headline": "Netanyahu to incoming government: Extremist Arab parties control you, you won’t survive without them",
+          "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-to-incoming-government-extremist-arab-parties-control-you-you-wont-survive-without-them/",
+          "publishedAt": "2026-12-10",
+          "publishedPrecision": "date",
+          "genre": "Original live reporting by Lazar Berman",
+          "outlet": {
+            "name": "The Times of Israel",
+            "domain": "timesofisrael.com",
+            "country": "Israel",
+            "ownership": "Times of Israel",
+            "ownershipGroup": "times-of-israel",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Opposition challenge to coalition dependency",
+            "rationale": "Reports Netanyahu's own pre-vote objections to dependence on Arab-led parties, rather than endorsing them."
+          },
+          "summary": "Netanyahu predicts instability and alleges that outside parties have effective control over the coalition.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-11T08:08:03.325Z",
+            "method": "research-tool",
+            "note": "Standalone liveblog item fully readable; December 10, 7:14 pm displayed in Israeli liveblog; date precision retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-11T08:08:03.325Z",
+            "contentHash": null,
+            "evidenceNote": "Actual article inspected during this research session; timestamp records session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "The Knesset approved Eisenkot's government 58–50 and the new cabinet was sworn in.",
+          "sourceIds": [
+            "il-r",
+            "il-a"
+          ]
+        },
+        {
+          "text": "Netanyahu objected to the proposed government's reliance on Arab-led lawmakers.",
+          "sourceIds": [
+            "il-r",
+            "il-a",
+            "il-b"
+          ]
+        },
+        {
+          "text": "The government lacked an absolute majority and required support from outside its ranks.",
+          "sourceIds": [
+            "il-r",
+            "il-a"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: is reliance on Arab-led lawmakers a legitimate basis for democratic government or a dependency that undermines its legitimacy and durability? Position A: Eisenkot, reported by Al Jazeera, defends equal civic standing and national unity; Tibi identifies abstentions as decisive. Position B: Netanyahu, reported by the Times of Israel, argues the outside parties have effective veto power and predicts a quick collapse, pointing to parliamentary dependency. These are attributed political positions.",
+          "sourceIds": [
+            "il-a",
+            "il-b"
+          ]
+        },
+        {
+          "text": "AP and Al Jazeera corroborate the confidence vote and reliance on outside support. This establishes lawful parliamentary approval, not endorsement of every policy or evidence of disloyalty. Coalition fragility is a genuine issue; AP explicitly challenges the unsupported accusations of terrorism support, and the sources do not establish that outside parties control the new cabinet.",
+          "sourceIds": [
+            "il-r",
+            "il-a",
+            "il-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether the minority coalition will sustain parliamentary support.",
+        "Whether the promised inquiry will be established and on what terms.",
+        "How the new administration will approach Gaza, Iran, Lebanon and international relations."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Netanyahu says the outside parties effectively control the government and predicts it cannot survive without them.",
+          "reason": "Dependence in a vote does not independently establish control or a future collapse.",
+          "sourceIds": [
+            "il-b",
+            "il-r"
+          ]
+        },
+        {
+          "text": "Eisenkot promises to establish an inquiry into security failures.",
+          "reason": "This is a commitment, not an implemented inquiry at cutoff.",
+          "sourceIds": [
+            "il-r",
+            "il-a"
+          ]
+        }
+      ],
+      "xDiscourse": {
+        "summary": "Posts reproduced in contemporaneous Times of Israel coverage, rather than accessed directly on X, show Yaya Fink thanking families who called for a new government and an inquiry, and journalist Noam Lehmann describing celebratory singing in Tel Aviv. These observations concern the sampled accounts' emphasis on accountability and celebration, not the views of the whole country.",
+        "examples": [
+          "https://x.com/yayafink/status/2130932140724375969",
+          "https://x.com/noamlehmann/status/2131138319425908863"
+        ]
+      }
+    },
+    {
+      "id": "us-china-truce-extension-2026-12-10",
+      "eventId": "gl-us-industrial-overcapacity-tariffs-2026",
+      "title": "Trump announces intention to extend China trade truce amid industrial-capacity dispute",
+      "summary": "US President Donald Trump said he would extend the trade truce with China due to expire on January 10. The announcement came amid continuing disagreement over China's trade surplus and proposed American tariffs. China's trade negotiator argued that foreign export restrictions and other factors limit imports and called for more open trade.",
+      "whyItMatters": "Tariffs and trade restrictions between the world's two largest economies have consequences for global supply chains, commodity producers and investment.",
+      "region": "Global / East Asia / North America",
+      "tags": [
+        "United States",
+        "China",
+        "trade",
+        "tariffs",
+        "industrial capacity",
+        "supply chains"
+      ],
+      "selectionRationale": "A prospective extension of a major bilateral trade arrangement amid wider disputes over industrial policy and tariffs.",
+      "evidenceNote": "An American announcement is not a finalized bilateral agreement; competing explanations of the trade surplus are attributed and not independently apportioned.",
+      "articles": [
+        {
+          "id": "tr-r",
+          "role": "reference",
+          "headline": "Trump says will extend China trade truce",
+          "url": "https://www.afp.com/en/trump-says-will-extend-china-trade-truce",
+          "publishedAt": "2026-12-10",
+          "publishedPrecision": "date",
+          "genre": "Original AFP wire reporting",
+          "outlet": {
+            "name": "Agence France-Presse",
+            "domain": "afp.com",
+            "country": "France",
+            "ownership": "Agence France-Presse",
+            "ownershipGroup": "afp",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Announcement and negotiation context",
+            "rationale": "Reports the intended extension and uncertainty over bilateral arrangements and the G20."
+          },
+          "summary": "Trump announced an extension of the truce due to expire January 10; the announcement did not settle all bilateral disputes.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-11T08:08:03.325Z",
+            "method": "research-tool",
+            "note": "Full AFP article readable; December 10 16:30 displayed without confirmed timezone."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-11T08:08:03.325Z",
+            "contentHash": null,
+            "evidenceNote": "Actual article inspected during this research session; timestamp records session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "tr-a",
+          "role": "contrast_a",
+          "headline": "Trump says US will extend trade truce with China",
+          "url": "https://www.investing.com/news/world-news/trump-says-us-will-extend-trade-truce-with-china-5079752",
+          "publishedAt": "2026-12-10",
+          "publishedPrecision": "date",
+          "genre": "Original Reuters wire reporting",
+          "outlet": {
+            "name": "Reuters via Investing.com",
+            "domain": "investing.com",
+            "country": "United Kingdom",
+            "ownership": "Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "US industrial-capacity rationale",
+            "rationale": "Reports the US administration's argument that excessive production and exports warrant tariff measures, as well as China's response."
+          },
+          "summary": "Washington links trade imbalances to excess capacity and proposes duties, despite the prospective extension of the truce.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-11T08:08:03.325Z",
+            "method": "research-tool",
+            "note": "Full Reuters body readable on syndication host; December 10 original publication and update displayed; original wire clock uncertain."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-11T08:08:03.325Z",
+            "contentHash": null,
+            "evidenceNote": "Actual article inspected during this research session; timestamp records session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "tr-b",
+          "role": "contrast_b",
+          "headline": "貿易順差創新高　李成鋼：中國是超級買家願意擴大進口",
+          "url": "https://www.cna.com.tw/news/acn/202612100259.aspx",
+          "publishedAt": "2026-12-10",
+          "publishedPrecision": "date",
+          "genre": "Original reporting by Li Ya-wen (Chinese-language)",
+          "outlet": {
+            "name": "Central News Agency (Taiwan)",
+            "domain": "cna.com.tw",
+            "country": "Taiwan",
+            "ownership": "Central News Agency",
+            "ownershipGroup": "central-news-agency-taiwan",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Chinese negotiator's open-trade rationale",
+            "rationale": "Reports Li Chenggang's explanation of the surplus and argument for fewer barriers and greater imports, not the agency's endorsement."
+          },
+          "summary": "Li attributes the imbalance to factors including overseas export controls, demand for AI-related products and other trade conditions, and calls for more open commerce.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-11T08:08:03.325Z",
+            "method": "research-tool",
+            "note": "Full Chinese-language body and byline readable; December 10 17:47 displayed, original date retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-11T08:08:03.325Z",
+            "contentHash": null,
+            "evidenceNote": "Actual article inspected during this research session; timestamp records session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Trump said the US-China truce would be extended beyond its scheduled January 10 expiration.",
+          "sourceIds": [
+            "tr-r",
+            "tr-a"
+          ]
+        },
+        {
+          "text": "The prospective extension comes amid unresolved disagreement over trade barriers and Chinese export competitiveness.",
+          "sourceIds": [
+            "tr-a",
+            "tr-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: does China's trade imbalance principally justify new tariffs to address industrial overcapacity, or should trading partners instead reduce barriers and facilitate imports? Position A: US officials, reported by Reuters, cite excess production in industrial sectors as grounds for tariff measures. Position B: China's negotiator Li Chenggang, reported by CNA, points to foreign export restrictions, global AI demand, foreign-invested businesses and energy trade, presenting expanded commerce rather than protection as the appropriate response. Both are attributed positions, not newsroom endorsements.",
+          "sourceIds": [
+            "tr-a",
+            "tr-b"
+          ]
+        },
+        {
+          "text": "AFP and Reuters corroborate Trump's announcement. The competing explanations could coexist, and the reporting does not quantify their relative contribution or demonstrate which policy would correct the imbalance. No final bilateral extension terms were established in the selected reports.",
+          "sourceIds": [
+            "tr-r",
+            "tr-a",
+            "tr-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether China will confirm the extension and on what terms.",
+        "Whether proposed American industrial-capacity tariffs will be implemented.",
+        "How the various causes of the surplus can be quantified and whether import growth will follow."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "US officials attribute trade distortions to excess industrial capacity.",
+          "reason": "The reports establish the rationale, not its complete causal validity.",
+          "sourceIds": [
+            "tr-a"
+          ]
+        },
+        {
+          "text": "Li Chenggang attributes import constraints in part to foreign export restrictions and says China is willing to expand imports.",
+          "reason": "This is an official causal explanation and intention; magnitude and implementation remain unresolved.",
+          "sourceIds": [
+            "tr-b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "putin-annual-press-conference-2026-12-10",
+      "eventId": "eu-russia-ukraine-war-2022",
+      "title": "Putin predicts further territorial gains but gives no timetable for ending Ukraine war",
+      "summary": "Vladimir Putin used his annual press conference to insist Russia would capture all of Ukraine's Donetsk region, without specifying when hostilities would end. He also issued warnings concerning European security. Independent reporting and Ukrainian accounts challenge the scale and momentum of the territorial gains he describes.",
+      "whyItMatters": "Russia's conditions for ending the war and its claims of battlefield leverage affect peace negotiations, European security and continued international assistance to Ukraine.",
+      "region": "Europe",
+      "tags": [
+        "Russia",
+        "Ukraine",
+        "Putin",
+        "diplomacy",
+        "European security",
+        "war"
+      ],
+      "selectionRationale": "A major public statement of Russia's negotiating and military position, with international security consequences and independent reporting.",
+      "evidenceNote": "Official predictions and competing military accounts are not independent verification. No tactical attack details or future developments included.",
+      "articles": [
+        {
+          "id": "uk-r",
+          "role": "reference",
+          "headline": "Putin gives no timeline for end of Ukraine war in marathon news conference",
+          "url": "https://www.afp.com/en/putin-gives-no-timeline-end-ukraine-war-marathon-news-conference",
+          "publishedAt": "2026-12-10",
+          "publishedPrecision": "date",
+          "genre": "Original AFP reporting",
+          "outlet": {
+            "name": "Agence France-Presse",
+            "domain": "afp.com",
+            "country": "France",
+            "ownership": "Agence France-Presse",
+            "ownershipGroup": "afp",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Negotiation context",
+            "rationale": "Reports territorial demands, lack of a timetable and stalled diplomacy in the context of continued fighting."
+          },
+          "summary": "Putin predicted capturing Donetsk but offered no deadline to end the war; negotiations remained uncertain.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-11T08:08:03.325Z",
+            "method": "research-tool",
+            "note": "Full AFP body readable; December 10 at 11:27 displayed, timezone not verified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-11T08:08:03.325Z",
+            "contentHash": null,
+            "evidenceNote": "Actual article inspected during this research session; timestamp records session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-a",
+          "role": "contrast_a",
+          "headline": "Putin takes questions on Ukraine war at annual press conference and phone-in",
+          "url": "https://www.thestar.com.my/news/world/2026/12/10/putin-takes-questions-on-ukraine-war-at-annual-press-conference-and-phone-in",
+          "publishedAt": "2026-12-10",
+          "publishedPrecision": "date",
+          "genre": "Original Reuters compilation of press-conference statements",
+          "outlet": {
+            "name": "Reuters via The Star",
+            "domain": "thestar.com.my",
+            "country": "United Kingdom",
+            "ownership": "Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Kremlin's battlefield assessment",
+            "rationale": "Documents Putin's own claims of initiative and accelerating advances; compilation does not independently verify them."
+          },
+          "summary": "Putin presents the Russian military as increasingly successful and predicts eventual control of Donetsk.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-11T08:08:03.325Z",
+            "method": "research-tool",
+            "note": "Full Reuters body readable without login; December 10 7 pm MYT displayed by host, original wire clock uncertain."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-11T08:08:03.325Z",
+            "contentHash": null,
+            "evidenceNote": "Actual article inspected during this research session; timestamp records session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-b",
+          "role": "contrast_b",
+          "headline": "Putin says war against Ukraine will end only once Russia captures eastern Ukrainian region",
+          "url": "https://abcnews.com/international/putin-hold-annual-press-conference-ukraine-war-topics/story?id=138782845",
+          "publishedAt": "2026-12-10",
+          "publishedPrecision": "date",
+          "genre": "Original reporting by David Brennan",
+          "outlet": {
+            "name": "ABC News",
+            "domain": "abcnews.com",
+            "country": "United States",
+            "ownership": "ABC News / Disney",
+            "ownershipGroup": "abc-disney",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Scrutiny of battlefield momentum",
+            "rationale": "Contrasts Putin's statements with Ukrainian accounts and assessments from independent analysts and foreign partners of limited territorial gains."
+          },
+          "summary": "The report places Putin's confidence alongside evidence of an attritional war and limited advances rather than decisive success.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-11T08:08:03.325Z",
+            "method": "research-tool",
+            "note": "Full article and byline readable; December 10 displayed, original clock precision uncertain."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-11T08:08:03.325Z",
+            "contentHash": null,
+            "evidenceNote": "Actual article inspected during this research session; timestamp records session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Putin held his annual press conference on December 10 and predicted Russian control of all Donetsk.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Russia did not yet control the entire region and Putin did not establish a date for the war to end.",
+          "sourceIds": [
+            "uk-r",
+            "uk-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: does the battlefield demonstrate accelerating Russian dominance, or limited gains in an attritional war? Position A: Putin, quoted by Reuters, claims his forces have the initiative and that gains are accelerating, but the selected compilation provides no independent substantiation. Position B: ABC News contrasts those claims with assessments from Ukraine, its partners and independent analysts that territorial progress has been limited over the past year; Ukrainian counteroffensive claims remain attributed.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "AFP and ABC establish that Putin's territorial goal remains unmet and no end date has been established. Limited gains do not mean no gains; the available assessments do not independently establish a precise current rate of progress or whether Russia can achieve its stated objectives. The claim of dominance should not be treated as a verified outcome.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "The future course of battlefield developments and independent estimates of territorial change.",
+        "Whether negotiations will resume and on what terms.",
+        "Whether Russian demands will change."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Putin asserts accelerating advances and eventual seizure of all Donetsk.",
+          "reason": "The reporting establishes his claim; the rate of advances and future outcome are not independently established.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "xDiscourse": {
+        "summary": "Two LCI posts reproduced in contemporaneous La Dépêche coverage, rather than accessed directly on X, highlight Putin's stated deterrence rationale and his denial of plans to attack Europe. They reflect one broadcaster's selection of official remarks, not independent evidence of intentions or broader public opinion.",
+        "examples": [
+          "https://x.com/LCI/status/2130964889678000496",
+          "https://x.com/LCI/status/2130961189194658015"
+        ]
+      }
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-11T08:08:03.325Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Research completed 2026-12-11T08:08:03.325Z; article check and retrieval times denote session completion. Nine readable article bodies inspected with distinct originating newsrooms per story; date-only precision retained for clocks not independently verified. AP via OPB and Reuters via Investing.com and The Star retain originating newsroom attribution. Chinese-language CNA report replaces inaccessible or incomplete ChinaNews and SCMP leads. Israel AP host clock timezone uncertain; only pre-cutoff corroborated information included. Existing event IDs reused for Israeli election, Ukraine war and industrial-overcapacity tariff dispute (the truce announcement connects to that continuing dispute). No immutable capture or fingerprint inspected. Manual structural and semantic checks before publication; full validator and build via repository CI. X observation completed 2026-12-11T08:08:03.325Z. Native X search returned access error for Eisenkot query; direct statuses below also inaccessible, so contemporaneous reproductions were inspected. Israel: wider search Eisenkot Netanyahu coalition confidence vote December 10–11; https://www.timesofisrael.com/liveblog-december-10-2026/ entries 10:07 and 23:40 Israeli time December 10 reproduce https://x.com/yayafink/status/2130932140724375969 (Snowflake 2026-12-10T07:46:27.810Z) and https://x.com/noamlehmann/status/2131138319425908863 (2026-12-10T21:25:44.643Z), both pre-cutoff; direct pages inaccessible. i24 lead status 2131155086168744131 lacked visible substantive content, excluded. Ukraine: wider search Putin annual press conference Ukraine Donetsk December 10–11, inspected https://www.ladepeche.fr/2026/12/10/vladimir-poutine-fin-de-la-guerre-en-ukraine-arsenal-nucleaire-russe-presidentielle-en-france-que-retenir-de-sa-conference-de-presse-annuelle-a-moscou-13695948.php published 13:11 Paris, updated 13:15; reproduces https://x.com/LCI/status/2130964889678000496 (2026-12-10T09:56:35.769Z) and https://x.com/LCI/status/2130961189194658015 (2026-12-10T09:41:53.505Z); direct pages inaccessible. All four retained posts fall on Paris December 10. Trade: native X search unavailable during session; wider queries Trump Xi trade truce Li Chenggang G20 December 10–11, on X and pic.twitter.com. Archyde lead https://www.archyde.com/trump-says-us-will-extend-trade-truce-with-china/ returned access error; exact Bloomberg status and content not verified, publication time unresolved; older September results outside window, generic X profile links insufficient. No usable trade discourse sample. Historical volume or trend evidence unavailable for all three; xAttention omitted independently. Current reproductions are not immutable cutoff-time captures; subsequent edits cannot be excluded. X not used to establish facts."
+  }
+}
