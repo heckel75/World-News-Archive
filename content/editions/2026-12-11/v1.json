@@ -1,0 +1,580 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-11",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-11T22:59:59Z",
+  "recordedAt": "2026-12-12T07:18:34.958Z",
+  "kind": "daily",
+  "selectionSummary": "Selected by cross-border consequences, breadth of independent reporting and lasting significance, not an objective ranking. Ukraine ceasefire diplomacy, congressional authority over the Iran war and the G20 membership dispute have distinct international effects. Other developments considered included Israel's government transition and US budget negotiations.",
+  "snapshot": {
+    "summary": "The day's developments concern the conditions for international cooperation and the authority to set them: negotiating leverage in Ukraine, legislative limits on the Iran war, and membership of the G20.",
+    "connections": [
+      "Announced ceasefires are not implemented agreements; parliamentary resolutions are not necessarily binding restrictions; proposed trade concessions are not signed deals.",
+      "The three stories distinguish official justifications from evidence of actual outcomes."
+    ],
+    "uncertainties": [
+      "Whether the holiday pauses will hold, whether Congress will constrain the Iran war, and whether South Africa's diplomatic exclusion will be resolved."
+    ]
+  },
+  "stories": [
+    {
+      "id": "ukraine-holiday-ceasefire-2026-12-11",
+      "eventId": "eu-russia-ukraine-war-2022",
+      "title": "Trump announces proposed Ukraine holiday ceasefires amid dispute over battlefield leverage",
+      "summary": "Donald Trump announced that Vladimir Putin had agreed to temporary pauses over the New Year and Orthodox Christmas holidays. Volodymyr Zelenskyy supported the proposal and sought to turn a pause into negotiations for lasting peace. The leaders' assessments of military leverage remain sharply different; operational arrangements and a permanent settlement were not established at cutoff.",
+      "whyItMatters": "Temporary pauses could reduce civilian suffering and create negotiating opportunities, while competing assessments of leverage affect European security and the conditions of any settlement.",
+      "region": "Europe",
+      "tags": [
+        "Ukraine",
+        "Russia",
+        "United States",
+        "ceasefire",
+        "diplomacy",
+        "European security"
+      ],
+      "selectionRationale": "Direct humanitarian and cross-border security consequences, multiple independent reports and substantial implications for negotiations.",
+      "evidenceNote": "The announcement and stated support are documented; implementation and battlefield claims are not independently established. Only Friday's timestamped Sky entries before cutoff were used, not subsequent coverage.",
+      "articles": [
+        {
+          "id": "uk-r",
+          "role": "reference",
+          "headline": "Russia's Putin agrees to a holiday ceasefire in Ukraine",
+          "url": "https://www.reuters.com/world/europe/trump-says-russias-putin-has-agreed-holiday-ceasefire-2026-12-11/",
+          "publishedAt": "2026-12-11",
+          "publishedPrecision": "date",
+          "genre": "Original wire reporting by Simon Lewis and Gleb Stolyarov",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Diplomatic developments",
+            "rationale": "Reports the US announcement, responses and remaining arrangements without treating the pause as implemented."
+          },
+          "summary": "Trump reported agreement to holiday pauses and a prisoner exchange; Kyiv expressed support, with details still under discussion.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-12T07:18:34.958Z",
+            "method": "research-tool",
+            "note": "Readable wire body and byline; original date verified, clock precision not retained. Updated text used only where corroborated by pre-cutoff reporting."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-12T07:18:34.958Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected during this research session; timestamp records session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-a",
+          "role": "contrast_a",
+          "headline": "Putin says war against Ukraine will end only once Russia captures eastern Ukrainian region",
+          "url": "https://abcnews.com/international/putin-hold-annual-press-conference-ukraine-war-topics/story?id=138782845",
+          "publishedAt": "2026-12-10",
+          "publishedPrecision": "date",
+          "genre": "Original reporting by David Brennan",
+          "outlet": {
+            "name": "ABC News",
+            "domain": "abcnews.com",
+            "country": "United States",
+            "ownership": "ABC News / Disney",
+            "ownershipGroup": "abc-disney",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Putin's claimed battlefield leverage",
+            "rationale": "Documents Putin's territorial condition and claims of military momentum while also scrutinizing them using independent assessments; not an endorsement."
+          },
+          "summary": "Putin asserted the initiative and predicted seizure of the remaining Donetsk territory; the article notes evidence of limited advances.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-12T07:18:34.958Z",
+            "method": "research-tool",
+            "note": "Full body and byline readable; December 10 original date verified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-12T07:18:34.958Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected during this research session; timestamp records session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-b",
+          "role": "contrast_b",
+          "headline": "Ukraine war latest: Zelenskyy tells Sky News he backs Christmas ceasefire deal with Putin",
+          "url": "https://news.sky.com/story/ukraine-war-latest-british-troops-digging-trenches-estonia-russia-border-12541713?postid=13025430",
+          "publishedAt": "2026-12-11T22:10:07Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original live reporting and Stuart Ramsay interview",
+          "outlet": {
+            "name": "Sky News",
+            "domain": "news.sky.com",
+            "country": "United Kingdom",
+            "ownership": "Sky / Comcast",
+            "ownershipGroup": "sky-comcast",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Zelenskyy's assessment and negotiated peace",
+            "rationale": "The president describes Russian battlefield problems and favors using a pause for lasting peace; the liveblog also reports the Kremlin's contrary assessment."
+          },
+          "summary": "Zelenskyy supports temporary pauses, asserts Russian forces face difficulties and says he wants a durable settlement.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-12T07:18:34.958Z",
+            "method": "research-tool",
+            "note": "Readable Friday entries at 20:14, 21:03 and 22:10 UK time; timestamp refers to selected 22:10 interview entry. Parent headline and update clock reflect December 12 retrieval; later entries excluded."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-12T07:18:34.958Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected during this research session; timestamp records session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Trump announced holiday pauses and Zelenskyy expressed support; dates and arrangements were still being discussed.",
+          "sourceIds": [
+            "uk-r",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "No permanent settlement was established; Russia's territorial demands remained unresolved.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: does Russia possess decisive battlefield leverage sufficient to dictate an end on its territorial terms, or are its forces constrained and pressure needed to reach a negotiated peace? Position A: Putin, quoted by ABC, claims the strategic initiative and predicts further territorial conquest as a condition of ending the war. Position B: Zelenskyy, interviewed by Sky, describes Russian battlefield problems and advocates a lasting negotiated peace, citing Russia's increasing attacks on civilians and welcoming pressure on Moscow. These are attributed assessments, not the newsrooms' positions.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "ABC cites independent assessments of limited territorial advances that qualify Putin's claims. Civilian harm does not itself establish military intent or exact momentum. Reuters and Sky establish convergence on the idea of a temporary pause, not agreement on permanent terms or actual implementation.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether the holiday pauses will be implemented and observed.",
+        "Whether the prisoner exchange will take place as announced.",
+        "Whether talks can bridge the territorial and security disputes; precise battlefield leverage remains uncertain."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Putin asserts accelerating gains and eventual seizure of the remaining Donetsk territory.",
+          "reason": "Official forecast and assessment, not independently established.",
+          "sourceIds": [
+            "uk-a"
+          ]
+        },
+        {
+          "text": "Zelenskyy says Russia faces major battlefield problems and has shifted toward targeting civilians.",
+          "reason": "The interview establishes his assessment, not an independent determination of intent or military capacity.",
+          "sourceIds": [
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Trump says a large prisoner exchange and holiday pauses have been agreed.",
+          "reason": "Announcements do not establish implementation; arrangements were still being discussed.",
+          "sourceIds": [
+            "uk-r",
+            "uk-b"
+          ]
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A commentary account reposting Trump's Truth Social statement, reproduced in contemporaneous AFP coverage on The Times of Israel rather than accessed directly on X, emphasizes optimism about his discussion with Putin and the proposed holiday pauses. This is one aggregator's amplification of an official statement, not an original Trump X post or a measure of public opinion.",
+        "examples": [
+          "https://x.com/TrumpTruthOnX/status/2131435641884086438"
+        ]
+      }
+    },
+    {
+      "id": "us-iran-war-congress-funding-2026-12-11",
+      "eventId": "me-iran-us-israel-war-hormuz-2026",
+      "title": "US Senate funding debate exposes disagreement over congressional authority for Iran war",
+      "summary": "The Senate moved a temporary government-funding measure forward as legislators disputed whether to restrict financing for offensive operations against Iran. A proposed restriction was blocked. The previous day's House resolution sought to end unauthorized hostilities; the administration rejected its legal effect. The funding measure's final disposition was not established within the Paris cutoff.",
+      "whyItMatters": "Congressional constraints on the Iran war could affect military escalation, civilian welfare, maritime commerce and international energy security.",
+      "region": "Middle East / North America",
+      "tags": [
+        "Iran",
+        "United States",
+        "Congress",
+        "war powers",
+        "government funding",
+        "Hormuz"
+      ],
+      "selectionRationale": "A consequential institutional dispute over the continuation of an international war, documented by independent reporting.",
+      "evidenceNote": "Only the pre-cutoff Senate procedural action is included. Later final votes and signing developments are excluded. Legal claims are attributed.",
+      "articles": [
+        {
+          "id": "ir-r",
+          "role": "reference",
+          "headline": "US Senate advances short-term funding bill to avert government shutdown",
+          "url": "https://www.theguardian.com/us-news/2026/dec/11/short-term-government-funding-bill-advances",
+          "publishedAt": "2026-12-11T17:42:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original reporting by Chris Stein",
+          "outlet": {
+            "name": "The Guardian",
+            "domain": "theguardian.com",
+            "country": "United Kingdom",
+            "ownership": "Guardian Media Group / Scott Trust",
+            "ownershipGroup": "guardian",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Funding and legislative process",
+            "rationale": "Reports the procedural vote and contrasting senators' arguments about a proposed Iran restriction."
+          },
+          "summary": "Senate advanced a stopgap measure; Duckworth sought to restrict offensive-war funding and Barrasso objected.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-12T07:18:34.958Z",
+            "method": "research-tool",
+            "note": "Readable article; original 12:42 EST and update 12:54 EST verified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-12T07:18:34.958Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected during this research session; timestamp records session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ir-a",
+          "role": "contrast_a",
+          "headline": "Another measure to end Iran war clears the House after 4 Republicans vote to constrain Trump",
+          "url": "https://www.cbsnews.com/news/house-war-powers-iran-resolution-vote/",
+          "publishedAt": "2026-12-10",
+          "publishedPrecision": "date",
+          "genre": "Original reporting by Caitlin Yilek",
+          "outlet": {
+            "name": "CBS News",
+            "domain": "cbsnews.com",
+            "country": "United States",
+            "ownership": "CBS News",
+            "ownershipGroup": "cbs",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Congressional authorization",
+            "rationale": "Reports lawmakers' constitutional case for requiring authorization or ending hostilities, as well as opposition."
+          },
+          "summary": "A bipartisan House majority supported a war-powers measure; Massie and Davidson argued that Congress must exercise its constitutional authority.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-12T07:18:34.958Z",
+            "method": "research-tool",
+            "note": "Full readable report and December 10 date; exact original clock not retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-12T07:18:34.958Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected during this research session; timestamp records session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ir-b",
+          "role": "contrast_b",
+          "headline": "US House backs resolution seeking to end Iran war",
+          "url": "https://www.reuters.com/world/us/us-house-backs-resolution-seeking-end-iran-war-2026-12-10/",
+          "publishedAt": "2026-12-10",
+          "publishedPrecision": "date",
+          "genre": "Original wire reporting by Patricia Zengerle",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Executive authority and security objection",
+            "rationale": "Reports the White House's legal and security objections alongside congressional criticism, without endorsing either."
+          },
+          "summary": "The administration disputed the resolution's binding effect and argued it could jeopardize US forces and executive authority.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-12T07:18:34.958Z",
+            "method": "research-tool",
+            "note": "Full readable wire body, original December 10 date verified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-12T07:18:34.958Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected during this research session; timestamp records session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "The House approved the war-powers resolution 213–208 on December 10 with four Republicans supporting it.",
+          "sourceIds": [
+            "ir-a",
+            "ir-b"
+          ]
+        },
+        {
+          "text": "Congressional critics sought limits on continued offensive operations without congressional authorization; administration supporters opposed such constraints.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a",
+            "ir-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should Congress require explicit authorization or restrict continued offensive operations against Iran, or should the executive retain discretion to continue them? Position A: Massie and Davidson, reported by CBS, invoke Congress's constitutional war authority to support the resolution. Position B: the White House, reported by Reuters, argues the concurrent resolution lacks binding legal force and would undermine the commander in chief and troop security. Both positions are attributed.",
+          "sourceIds": [
+            "ir-a",
+            "ir-b"
+          ]
+        },
+        {
+          "text": "The House vote and Senate funding debate establish institutional disagreement, not a binding end to the conflict. Duckworth's funding restriction did not advance after Barrasso objected; their competing predictions about safety and escalation are not established outcomes.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a",
+            "ir-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether the temporary funding measure will clear the remaining legislative steps.",
+        "Whether Congress will successfully constrain or authorize the war.",
+        "Whether any restriction would reduce or increase risks to forces and civilians; future negotiations remain uncertain."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "The White House argues the House resolution lacks legal effect and would endanger troops.",
+          "reason": "The selected reports establish the assertion, not a definitive judicial ruling or future security outcome.",
+          "sourceIds": [
+            "ir-b"
+          ]
+        },
+        {
+          "text": "Barrasso predicts funding restrictions would encourage escalation.",
+          "reason": "A policy forecast, not an established consequence.",
+          "sourceIds": [
+            "ir-r"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "south-africa-g20-exclusion-2026-12-11",
+      "eventId": "gl-g20-south-africa-exclusion-2026",
+      "title": "South Africa challenges G20 exclusion as government disputes ambassador's trade mandate",
+      "summary": "Foreign Minister Ronald Lamola called on G20 members to challenge South Africa's exclusion from the forthcoming US-hosted summit. He also said the country's ambassador had not received a negotiating mandate for a reported trade proposal involving energy and minerals. Washington had justified exclusion with allegations about treatment of the white minority; Pretoria disputes the legitimacy of proceeding without a founding member.",
+      "whyItMatters": "Exclusion from a major economic forum raises questions about multilateral representation; the bilateral dispute also affects trade preferences, critical mineral supply chains and diplomatic relations.",
+      "region": "Africa / Global",
+      "tags": [
+        "South Africa",
+        "United States",
+        "G20",
+        "trade",
+        "critical minerals",
+        "diplomacy",
+        "AGOA"
+      ],
+      "selectionRationale": "Consequences for major-economy coordination, African representation and cross-border trade, with independently reported developments.",
+      "evidenceNote": "The reported trade letter is not public; Lamola did not confirm the specific terms. No signed agreement was established. Claims of genocide against white farmers are false according to AP reporting; the American justification is documented, not validated.",
+      "articles": [
+        {
+          "id": "sa-r",
+          "role": "reference",
+          "headline": "South Africa urges G20 nations to challenge its US summit exclusion",
+          "url": "https://apnews.com/article/south-africa-us-g20-florida-1e85ef3f087556f665283860eb938e9e",
+          "publishedAt": "2026-12-11",
+          "publishedPrecision": "date",
+          "genre": "Original reporting by Michelle Gumede",
+          "outlet": {
+            "name": "Associated Press",
+            "domain": "apnews.com",
+            "country": "United States",
+            "ownership": "Associated Press",
+            "ownershipGroup": "ap",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Membership and diplomatic context",
+            "rationale": "Explains exclusion, the US rationale, Lamola's response and the reported trade outreach; challenges false genocide allegations."
+          },
+          "summary": "Lamola urged other participants to object and described trade outreach as needing formal authorization.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-12T07:18:34.958Z",
+            "method": "research-tool",
+            "note": "Readable original body and headline; December 11 publication day corroborated through dated AP syndication."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-12T07:18:34.958Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected during this research session; timestamp records session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "sa-a",
+          "role": "contrast_a",
+          "headline": "South Africa says ambassador lacked mandate for reported US trade offer",
+          "url": "https://www.reuters.com/business/energy/south-africa-offers-us-minerals-deal-lng-buys-reset-ties-ft-reports-2026-12-11/",
+          "publishedAt": "2026-12-11",
+          "publishedPrecision": "date",
+          "genre": "Original reporting by Bipasha Dey, Nellie Peyton and Sfundo Parakozov",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "US exclusion rationale and bilateral bargaining",
+            "rationale": "Reports Trump's stated human-rights rationale for excluding South Africa and the reported trade approach, while also documenting Lamola's rejection of unauthorized negotiations."
+          },
+          "summary": "The reported proposal would seek trade concessions and an invitation; Lamola said the ambassador lacked a mandate and refused concessions compromising sovereignty.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-12T07:18:34.958Z",
+            "method": "research-tool",
+            "note": "Readable wire body and byline; original December 11 date verified. Reported letter attributed to FT, not independently accessed."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-12T07:18:34.958Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected during this research session; timestamp records session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "sa-b",
+          "role": "contrast_b",
+          "headline": "SA looks ahead to 2027 UK G20 summit after being snubbed by Washington",
+          "url": "https://www.ewn.co.za/2026/12/11/sa-looks-ahead-to-2027-uk-g20-summit-after-being-snubbed-by-washington",
+          "publishedAt": "2026-12-11",
+          "publishedPrecision": "date",
+          "genre": "Original reporting by Lindsay Dentlinger",
+          "outlet": {
+            "name": "Eyewitness News",
+            "domain": "ewn.co.za",
+            "country": "South Africa",
+            "ownership": "Primedia",
+            "ownershipGroup": "primedia",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Founding-member representation",
+            "rationale": "Reports Lamola's objection to the legitimacy of proceeding without South Africa and his hope for participation under the next presidency."
+          },
+          "summary": "Pretoria questions whether the summit can be properly constituted without a founding member and urges other countries to challenge its exclusion.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-12T07:18:34.958Z",
+            "method": "research-tool",
+            "note": "Full readable article and byline; December 11 displayed, clock precision not retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-12T07:18:34.958Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected during this research session; timestamp records session completion, not a cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "South Africa was not invited to the forthcoming US-hosted G20 summit and did not expect to participate.",
+          "sourceIds": [
+            "sa-r",
+            "sa-a",
+            "sa-b"
+          ]
+        },
+        {
+          "text": "Lamola said the ambassador's reported trade outreach had not received a formal negotiating mandate; the specific proposed terms were not confirmed by him.",
+          "sourceIds": [
+            "sa-r",
+            "sa-a"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: is Washington justified in excluding South Africa from the G20 over its stated human-rights objections, or does exclusion undermine the legitimacy of a forum with South Africa as a founding member? Position A: Trump, as reported by Reuters, cites alleged abuses of the white minority as grounds for exclusion. Position B: Lamola, reported by EWN, invokes founding membership and questions whether the meeting can be properly constituted without South Africa. These are attributed political arguments, not newsroom endorsements.",
+          "sourceIds": [
+            "sa-a",
+            "sa-b"
+          ]
+        },
+        {
+          "text": "AP corroborates the exclusion and Lamola's objections, and explicitly identifies Trump's genocide allegation as false. The reports establish a membership dispute but do not validate the US allegations or settle the procedural legitimacy question. A reported trade offer is not an agreed price for admission.",
+          "sourceIds": [
+            "sa-r",
+            "sa-a",
+            "sa-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether other G20 governments will formally challenge the exclusion.",
+        "Whether Pretoria and Washington can repair relations or reach a trade agreement.",
+        "Whether the planned suspension of trade preferences will proceed and how future summit participation will be handled."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Trump cited alleged human-rights abuses against white South Africans to justify exclusion.",
+          "reason": "The existence of the allegation is documented; it is not proof of systematic persecution. AP identifies the related genocide assertion as false.",
+          "sourceIds": [
+            "sa-a",
+            "sa-r"
+          ]
+        },
+        {
+          "text": "The Financial Times reported proposed energy purchases and preferential access to minerals in an ambassadorial letter.",
+          "reason": "The letter was not inspected; Lamola did not confirm the specific terms and no binding agreement was established.",
+          "sourceIds": [
+            "sa-a",
+            "sa-r"
+          ]
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-12T07:18:34.958Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Research completed 2026-12-12T07:18:34.958Z; article check and retrieval times denote session completion. Nine readable article bodies or explicitly timestamped live entries inspected, independent origins within each story. Date-only precision where original clocks uncertain. Sky parent updated Dec 12; only Dec 11 entries at 20:14, 21:03 and 22:10 UTC used. Reuters Ukraine updated copy limited to corroborated pre-cutoff content. Later final US funding votes excluded, including later AFP/AP/CBS updates. AP South Africa original date confirmed with dated syndication; FT letter not independently inspected, only attributed reporting. Existing Ukraine and Iran IDs reused; new G20 exclusion ID assigned after archive search and prior edition checks found no matching event. No historical capture or fingerprint inspected. X observation completed 2026-12-12T07:18:34.958Z. Native X search returned access error; direct status pages unavailable. Ukraine: wider search Zelenskyy Trump Putin holiday ceasefire, Christmas, prisoner exchange, Dec 11–12; inspected https://www.timesofisrael.com/liveblog_entry/trump-says-putin-agreed-to-ukraine-holiday-ceasefires-prisoner-swap/ AFP entry Dec 11 19:31 Israel time reproduces commentary aggregator https://x.com/TrumpTruthOnX/status/2131435641884086438 (Snowflake 2026-12-11T17:07:11.841Z); direct status failed. Polypunter reproduction inaccessible; Tribune reproduction published Dec 12, excluded; Reuters video reproduction of Zelenskyy's post lacked exact original status URL. Iran: wider search Massie, Duckworth, war powers, funding, Iran December 10–12; https://fmep.org/resource/fmep-legislative-round-up-december-11-2026/ reproduces https://x.com/senduckworth/status/2131218528543842425 (2026-12-11T02:44:27.987Z) and https://x.com/justfp/status/2131374060793647452 (2026-12-11T13:02:29.765Z); direct access failed, dated US roundup lacks verified pre-cutoff publication clock, excluded despite eligible creation dates. Iran International https://www.iranintl.com/en/202612103797 lacked exact original status link in opened body. South Africa: wider search Lamola, Roelf Meyer, G20 exclusion, Doral Accords, LNG, minerals Dec 11–12; Sandstone Group and https://energynewsbeat.com/critical-minerals/south-africas-envoy-offered-washington-up-to-31-billion-of-u-s-lng-and-first-call-on-critical-minerals-and-pretoria-says-he-had-no-mandate/ discuss https://x.com/BehizyTweets/status/2131327533539057805 (2026-12-11T09:57:36.803Z); direct status failed, reproductions lacked verified pre-cutoff publication clocks and substantive content limited to paraphrase, excluded. No eligible Iran or G20 discourse retained. Historical volume or trend evidence unavailable for all three; xAttention omitted independently. Current reproductions are not immutable cutoff-time captures; subsequent edits cannot be excluded. X not used to establish facts. Repository schema check executed successfully; full validator requires URL functionality unavailable in this execution environment. Manual semantic checks performed before publication; full validation and build via CI."
+  }
+}
