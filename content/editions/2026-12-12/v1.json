@@ -1,0 +1,565 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-12",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-12T22:59:59Z",
+  "recordedAt": "2026-12-13T07:20:54.323Z",
+  "kind": "daily",
+  "selectionSummary": "Editorial selection based consistently on cross-border consequences, breadth of independent reporting and durable significance: Ukraine peace diplomacy, G20 representation ahead of the summit, and Belgium's fiscal and coalition crisis. Iran's electricity shortages, developments in Yemen and the Serbian industrial disaster were also considered. The G20 story concerns institutional membership rather than the Ukraine negotiating track.",
+  "snapshot": {
+    "summary": "Negotiating pressure, multilateral inclusion and the distribution of fiscal adjustment each raise questions about who should bear the costs of collective action.",
+    "connections": [
+      "Diplomatic announcements do not establish implemented agreements; exclusion does not validate its stated justification; a deficit target does not determine the appropriate policy mix.",
+      "All three stories involve competing approaches to achieving a shared or stated objective."
+    ],
+    "uncertainties": [
+      "Whether the proposed Ukraine pauses hold and talks progress, whether G20 members challenge South Africa's exclusion, and whether Belgium can form a government and agree a budget."
+    ]
+  },
+  "stories": [
+    {
+      "id": "ukraine-diplomatic-pressure-2026-12-12",
+      "eventId": "eu-russia-ukraine-war-2022",
+      "title": "Trump urges Kyiv to reach a peace deal as Zelenskyy calls for pressure on Moscow",
+      "summary": "Donald Trump said on Saturday that he had urged Volodymyr Zelenskyy to reach a settlement during their Friday call. Zelenskyy renewed his invitation for Trump to visit Ukraine, welcomed proposed holiday pauses, and urged China to use its influence on Russia. Two short ceasefires and a prisoner exchange had been announced, but a lasting settlement remained unresolved.",
+      "whyItMatters": "The allocation of diplomatic pressure could shape negotiating leverage, European security and the prospects of reducing civilian suffering.",
+      "region": "Europe / Global",
+      "tags": [
+        "Ukraine",
+        "Russia",
+        "United States",
+        "China",
+        "ceasefire",
+        "diplomacy"
+      ],
+      "selectionRationale": "A major interstate war with wide security consequences and newly reported negotiating positions from independent newsrooms.",
+      "evidenceNote": "The FT account of a tense call is secondhand in Reuters and Sky; Trump publicly characterized the call positively. Only pre-cutoff live entries and contemporaneously corroborated material from the AP updated article are used.",
+      "articles": [
+        {
+          "id": "uk-r",
+          "role": "reference",
+          "headline": "Zelenskyy renews invitation for Trump to visit Ukraine as holiday ceasefires are set",
+          "url": "https://apnews.com/article/russia-ukraine-war-trump-putin-zelenskyy-d7ecc72e5c3a384ca8af2275cf22151d",
+          "publishedAt": "2026-12-12",
+          "publishedPrecision": "date",
+          "genre": "Original wire reporting by Volodymyr Yurchuk and Elise Morton",
+          "outlet": {
+            "name": "Associated Press",
+            "domain": "apnews.com",
+            "country": "United States",
+            "ownership": "Associated Press",
+            "ownershipGroup": "ap",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Diplomatic chronology",
+            "rationale": "Reports the invitation, proposed pauses and competing accounts of the initiative."
+          },
+          "summary": "Zelenskyy renewed his invitation to Trump and supported temporary pauses; details of a planned exchange were announced.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-13T07:20:54.323Z",
+            "method": "research-tool",
+            "note": "Readable body and byline; December 12 original date corroborated through dated syndication; later updates excluded."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-13T07:20:54.323Z",
+            "contentHash": null,
+            "evidenceNote": "Readable article inspected during this session; timestamp is the research completion time, not an archived capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-a",
+          "role": "contrast_a",
+          "headline": "Trump, on eve of G20 summit, urges Zelenskiy to agree to peace deal",
+          "url": "https://www.reuters.com/world/europe/trump-urges-zelenskiy-go-moscow-peace-negotiations-ft-reports-2026-12-12/",
+          "publishedAt": "2026-12-12",
+          "publishedPrecision": "date",
+          "genre": "Original wire reporting by Steve Holland",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Pressure on Kyiv for a quick deal",
+            "rationale": "Reports Trump's public demand for a settlement, his casualty assertion and the FT's attributed account of the call."
+          },
+          "summary": "Trump urged Zelenskyy to conclude a deal and cited the human cost of continued war.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-13T07:20:54.323Z",
+            "method": "research-tool",
+            "note": "Readable body and original December 12 date; exact original publication clock not retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-13T07:20:54.323Z",
+            "contentHash": null,
+            "evidenceNote": "Readable article inspected during this session; timestamp is the research completion time, not an archived capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-b",
+          "role": "contrast_b",
+          "headline": "Ukraine war latest: Zelenskyy 'exasperated and tired' as his Russia warnings fall on deaf ears",
+          "url": "https://news.sky.com/story/ukraine-russia-war-latest-kremlin-responds-to-claims-russia-is-targeting-olympics-12541713",
+          "publishedAt": "2026-12-12",
+          "publishedPrecision": "date",
+          "genre": "Original live reporting by Adam Arnold; December 12 entries at 18:15, 19:15 and 20:06 GMT",
+          "outlet": {
+            "name": "Sky News",
+            "domain": "news.sky.com",
+            "country": "United Kingdom",
+            "ownership": "Sky Group / Comcast",
+            "ownershipGroup": "comcast",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Pressure on Moscow",
+            "rationale": "The 19:15 entry reports Zelenskyy's argument that China could press Russia; the 20:06 entry features analyst Sam Greene on European pressure."
+          },
+          "summary": "Zelenskyy welcomed Polish diplomacy in China and called for Beijing to push Russia toward peace; Greene described European efforts to press Moscow.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-13T07:20:54.323Z",
+            "method": "research-tool",
+            "note": "Readable timestamped entries; parent updated at 23:00 GMT, after cutoff, so only identified earlier entries used."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-13T07:20:54.323Z",
+            "contentHash": null,
+            "evidenceNote": "Readable article inspected during this session; timestamp is the research completion time, not an archived capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Trump and Zelenskyy spoke on Friday; both acknowledged the conversation and the goal of ending hostilities.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Ukraine supported proposed holiday ceasefires; dates discussed included December 31–January 2 and January 6–8, with December 24–26 also under discussion.",
+          "sourceIds": [
+            "uk-r",
+            "uk-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: where should diplomatic pressure be directed to secure peace? Position A: Trump, reported by Reuters, urges Kyiv to get a settlement concluded, citing the human cost of continued fighting. Position B: Zelenskyy, reported by Sky, argues that Beijing has leverage over Moscow and should use it; analyst Sam Greene points to European pressure on Russia. The positions differ in the proposed target of diplomatic pressure, not in their stated wish to stop the war.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Both leaders support ending hostilities, and Kyiv welcomed temporary pauses. The reporting establishes statements and proposals, not that Ukraine is obstructing peace or that pressure on Russia would secure a durable settlement. The FT account of the call is not independently corroborated merely because both outlets cite it.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether the announced pauses will be implemented and extended.",
+        "Whether the prisoner exchange will take place as announced.",
+        "Whether outside pressure can bridge territorial and security disagreements."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Trump cited an estimate of monthly deaths to support his demand for a deal.",
+          "reason": "The underlying estimate was not independently established by the selected articles.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "The FT reported that Trump accused Kyiv of obstructing peace and urged talks in Moscow.",
+          "reason": "The original FT report and its unnamed sources were not independently inspected; Trump publicly described the call positively.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "xDiscourse": {
+        "summary": "In a post reproduced in contemporaneous La Dépêche coverage, European Council President António Costa framed the proposed holiday pauses as an opening for diplomacy while reaffirming EU support for Ukraine. This is one official's public position, not direct live-X access or evidence of platform-wide opinion.",
+        "examples": [
+          "https://x.com/eucopresident/status/2131701171366539590"
+        ]
+      }
+    },
+    {
+      "id": "g20-miami-representation-2026-12-12",
+      "eventId": "gl-g20-south-africa-exclusion-2026",
+      "title": "G20 arrivals in Miami highlight dispute over South Africa's exclusion",
+      "summary": "Leaders and delegations were arriving in Florida for the December 14–15 G20 summit, with trade, energy and technology among the planned topics. Founding member South Africa remained excluded. Washington had cited allegations about treatment of the white minority, while Pretoria questioned the legitimacy of the forum proceeding without it and looked to the UK's 2027 presidency.",
+      "whyItMatters": "The dispute concerns representation in a major forum for economic coordination and the credibility of multilateral cooperation.",
+      "region": "Global / Africa / Americas",
+      "tags": [
+        "G20",
+        "South Africa",
+        "United States",
+        "multilateralism",
+        "trade",
+        "diplomacy"
+      ],
+      "selectionRationale": "New summit preparations and arrivals give immediate relevance to a dispute involving global economic governance.",
+      "evidenceNote": "The summit had not started at cutoff. The US allegations are contested and are not established facts; the reports do not adjudicate the procedural legitimacy question.",
+      "articles": [
+        {
+          "id": "g20-r",
+          "role": "reference",
+          "headline": "World leaders arrive in Miami for G20 summit hosted by an embattled Trump",
+          "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+          "publishedAt": "2026-12-12T21:48:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original reporting by Andrew Roth",
+          "outlet": {
+            "name": "The Guardian",
+            "domain": "theguardian.com",
+            "country": "United Kingdom",
+            "ownership": "Guardian Media Group",
+            "ownershipGroup": "guardian",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Summit preparations",
+            "rationale": "Describes the planned agenda, attendance and expectations, with an assessment of limited potential agreements."
+          },
+          "summary": "Delegations were arriving ahead of Monday's meeting; South Africa was not invited.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-13T07:20:54.323Z",
+            "method": "research-tool",
+            "note": "Readable body; first published 22:48 CET, modified 23:05 CET, both before cutoff."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-13T07:20:54.323Z",
+            "contentHash": null,
+            "evidenceNote": "Readable article inspected during this session; timestamp is the research completion time, not an archived capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "g20-a",
+          "role": "contrast_a",
+          "headline": "G20 summit revives debate about the relevance of big global groupings",
+          "url": "https://apnews.com/article/g20-trump-miami-doral-china-iran-russia-2fae2c5c166e7c91132910f8aaa9356c",
+          "publishedAt": "2026-12-12",
+          "publishedPrecision": "date",
+          "genre": "Original reported analysis by Farnoush Amiri and Matthew Lee",
+          "outlet": {
+            "name": "Associated Press",
+            "domain": "apnews.com",
+            "country": "United States",
+            "ownership": "Associated Press",
+            "ownershipGroup": "ap",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "US exclusion rationale in multilateral context",
+            "rationale": "Reports Trump's allegation about treatment of Afrikaners, South Africa's denial and other members' support for its return; does not endorse the allegation."
+          },
+          "summary": "AP places the exclusion within disagreements over the utility and inclusiveness of major international forums.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-13T07:20:54.323Z",
+            "method": "research-tool",
+            "note": "Readable original body; December 12 publication day corroborated through dated AP syndication."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-13T07:20:54.323Z",
+            "contentHash": null,
+            "evidenceNote": "Readable article inspected during this session; timestamp is the research completion time, not an archived capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "g20-b",
+          "role": "contrast_b",
+          "headline": "SA looks ahead to 2027 UK G20 summit after being snubbed by Washington",
+          "url": "https://www.ewn.co.za/2026/12/11/sa-looks-ahead-to-2027-uk-g20-summit-after-being-snubbed-by-washington",
+          "publishedAt": "2026-12-11",
+          "publishedPrecision": "date",
+          "genre": "Original reporting by Lindsay Dentlinger",
+          "outlet": {
+            "name": "Eyewitness News",
+            "domain": "ewn.co.za",
+            "country": "South Africa",
+            "ownership": "Primedia",
+            "ownershipGroup": "primedia",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Founding-member participation",
+            "rationale": "Reports Lamola's objection on membership grounds and plans for engagement with the UK's presidency."
+          },
+          "summary": "Lamola questioned whether the summit could be properly constituted without South Africa and expected other members to object.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-13T07:20:54.323Z",
+            "method": "research-tool",
+            "note": "Readable article, original December 11 date and 13:23 local display; date-only precision retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-13T07:20:54.323Z",
+            "contentHash": null,
+            "evidenceNote": "Readable article inspected during this session; timestamp is the research completion time, not an archived capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "The US-hosted summit was scheduled to begin Monday in Miami; South Africa was not invited.",
+          "sourceIds": [
+            "g20-r",
+            "g20-a",
+            "g20-b"
+          ]
+        },
+        {
+          "text": "South Africa is a founding member; Pretoria contests its exclusion and Britain is expected to welcome its return under the next presidency.",
+          "sourceIds": [
+            "g20-a",
+            "g20-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: is the host justified in excluding South Africa on its stated human-rights grounds, or does excluding a founding member undermine the forum's legitimacy? Position A: Trump, reported by AP, cites alleged violent persecution of Afrikaners. Position B: Lamola, reported by EWN, invokes founding membership and questions whether the meeting can be properly constituted without South Africa. These are attributed positions, not newsroom endorsements.",
+          "sourceIds": [
+            "g20-a",
+            "g20-b"
+          ]
+        },
+        {
+          "text": "The sources establish the absence of an invitation and the diplomatic dispute. They do not substantiate Trump's allegation of systematic persecution or resolve the membership procedure. AP reports South Africa's denial and other members' support for its return; the stated justification should not be equated with evidence.",
+          "sourceIds": [
+            "g20-r",
+            "g20-a",
+            "g20-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether members will object formally at the summit.",
+        "Whether a consensus statement or concrete economic agreements will emerge.",
+        "Whether South Africa's relationship with Washington will improve."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Trump alleges violent persecution of the Afrikaner minority.",
+          "reason": "The assertion is denied by Pretoria and is not substantiated by the selected articles; reporting the accusation does not verify it.",
+          "sourceIds": [
+            "g20-a",
+            "g20-r"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "belgium-budget-coalition-collapse-2026-12-12",
+      "eventId": "eu-belgium-budget-coalition-crisis-2026",
+      "title": "Belgian government falls over how to reduce the deficit",
+      "summary": "Prime Minister Bart De Wever tendered his coalition's resignation after budget negotiations failed. King Philippe accepted it and asked the government to remain in a caretaker role. The parties had disagreed over the mix of spending reductions and taxation needed to improve public finances.",
+      "whyItMatters": "A prolonged impasse in a highly indebted euro-area state could complicate fiscal adjustment, defence spending and its role in EU negotiations.",
+      "region": "Europe",
+      "tags": [
+        "Belgium",
+        "budget",
+        "debt",
+        "European Union",
+        "coalition",
+        "taxation"
+      ],
+      "selectionRationale": "A government collapse with implications for euro-area finances and European policy, independently reported by three newsrooms.",
+      "evidenceNote": "The deficit-reduction target is a policy goal, not an enacted budget; estimates of debt ratios differ by forecast year and are not treated as a disagreement.",
+      "articles": [
+        {
+          "id": "be-r",
+          "role": "reference",
+          "headline": "Belgium's prime minister resigns after failing to break budget deadlock",
+          "url": "https://abcnews.com/Business/wireStory/belgiums-prime-minister-resigns-after-failing-break-budget-138870266",
+          "publishedAt": "2026-12-12",
+          "publishedPrecision": "date",
+          "genre": "Original AP wire reporting by Lorne Cook, hosted by ABC News",
+          "outlet": {
+            "name": "Associated Press via ABC News",
+            "domain": "abcnews.com",
+            "country": "United States",
+            "ownership": "Associated Press (originating newsroom)",
+            "ownershipGroup": "ap",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Resignation and budget context",
+            "rationale": "Reports the palace statement, debt context, protests and next-step uncertainty."
+          },
+          "summary": "The king accepted the resignation and retained the cabinet as caretaker; coalition negotiations had focused on reducing the deficit.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-13T07:20:54.323Z",
+            "method": "research-tool",
+            "note": "Readable AP syndication with December 12 date and byline; original newsroom AP, not ABC."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-13T07:20:54.323Z",
+            "contentHash": null,
+            "evidenceNote": "Readable article inspected during this session; timestamp is the research completion time, not an archived capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "be-a",
+          "role": "contrast_a",
+          "headline": "Belgium in crisis as government collapses amid months-long budget spat",
+          "url": "https://www.reuters.com/world/europe/belgian-government-collapses-premier-de-wever-resigns-2026-12-12/",
+          "publishedAt": "2026-12-12",
+          "publishedPrecision": "date",
+          "genre": "Original wire reporting by Christian Levaux and Bart H. Meijer",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Fiscal consolidation through cuts",
+            "rationale": "Reports De Wever's rationale for savings, rising borrowing costs and the socialist party's tax alternative."
+          },
+          "summary": "De Wever argued substantial savings were necessary, citing interest-rate and inflation pressures; he believed compromise was feasible.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-13T07:20:54.323Z",
+            "method": "research-tool",
+            "note": "Readable body and December 12 date, exact original clock not retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-13T07:20:54.323Z",
+            "contentHash": null,
+            "evidenceNote": "Readable article inspected during this session; timestamp is the research completion time, not an archived capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "be-b",
+          "role": "contrast_b",
+          "headline": "Belgian prime minister resigns after failure to agree cost-cutting budget",
+          "url": "https://www.theguardian.com/world/2026/dec/12/belgium-government-resigns-failure-agree-cost-cutting-budget",
+          "publishedAt": "2026-12-12T17:09:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original reporting by Jane Clinton with AFP contribution",
+          "outlet": {
+            "name": "The Guardian",
+            "domain": "theguardian.com",
+            "country": "United Kingdom",
+            "ownership": "Guardian Media Group",
+            "ownershipGroup": "guardian",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Taxation to offset welfare cuts",
+            "rationale": "Reports the left coalition party and unions' alternative and the backdrop of strikes."
+          },
+          "summary": "Opponents favored greater taxation of high earners to limit spending cuts.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-13T07:20:54.323Z",
+            "method": "research-tool",
+            "note": "Readable body; first published 12:09 EST, last updated 13:38 EST on December 12, before cutoff."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-13T07:20:54.323Z",
+            "contentHash": null,
+            "evidenceNote": "Readable article inspected during this session; timestamp is the research completion time, not an archived capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "King Philippe accepted De Wever's resignation and asked the cabinet to continue as caretaker following failed budget negotiations.",
+          "sourceIds": [
+            "be-r",
+            "be-a",
+            "be-b"
+          ]
+        },
+        {
+          "text": "The coalition had been trying to find roughly €10 billion in deficit reduction by 2029; disagreement over the means prevented a budget agreement.",
+          "sourceIds": [
+            "be-r",
+            "be-a",
+            "be-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should fiscal consolidation rely primarily on expenditure reductions or greater taxation of affluent households to protect welfare? Position A: De Wever, reported by Reuters, stresses substantial savings as necessary given rising borrowing costs and inflation. Position B: the left coalition party and unions, reported by the Guardian, advocate higher taxes on high earners to offset cuts. These are policy positions, not endorsements by the newsrooms.",
+          "sourceIds": [
+            "be-a",
+            "be-b"
+          ]
+        },
+        {
+          "text": "The reporting converges on fiscal pressure and a breakdown in negotiations. It does not establish that either proposed mix would reach the target or deliver better growth and social outcomes. The disagreement is over distribution and instruments, not whether the deficit exists.",
+          "sourceIds": [
+            "be-r",
+            "be-a",
+            "be-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether another coalition can be formed or elections will be needed.",
+        "Whether a lasting budget compromise can be reached and how it would distribute costs.",
+        "Whether borrowing costs or EU negotiations will be affected."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "De Wever maintained that a balanced compromise had been possible but lacked political will.",
+          "reason": "This is his account of negotiations, not an independently established allocation of responsibility.",
+          "sourceIds": [
+            "be-a"
+          ]
+        }
+      ],
+      "xDiscourse": {
+        "summary": "In a post reproduced in contemporaneous 21 News coverage, De Wever framed his resignation announcement as an obligation to explain his decision after months of silence. The reproduced text reflects his own public presentation, not direct live-X access or evidence of who caused the deadlock.",
+        "examples": [
+          "https://x.com/Bart_DeWever/status/2131805575784648725"
+        ]
+      }
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-13T07:20:54.323Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Research completed 2026-12-13T07:20:54.323Z; access and retrieval timestamps denote session completion. Nine readable source bodies or individually timed live entries inspected, independent origins within each story. Original dates verified; date-only precision when original clocks uncertain. AP Belgium hosted by ABC, AP origin retained. Guardian Belgium has AFP contribution, neither AP nor Reuters. Sky parent updated Dec 12 at 23:00 GMT after cutoff: used only Dec 12 18:15, 19:15 and 20:06 GMT entries. AP Ukraine late updates excluded; only pre-cutoff corroborated information used. FT call account remains attributed and original FT not accessed. Ukraine and G20 event IDs reused; Belgium ID assigned after archive search for De Wever returned no matches. No archival captures or hashes inspected. X observation completed 2026-12-13T07:20:54.323Z; native X search for Zelenskyy OR De Wever OR G20 since Dec 12 until Dec 13 returned access error, direct statuses inaccessible. Ukraine: wider searches Zelenskyy Trump Tusk holiday ceasefire peace Dec 11–13. https://www.ladepeche.fr/2026/12/12/direct-guerre-en-ukraine-vladimir-poutine-donne-son-accord-pour-deux-treves-pendant-les-fetes-du-31-decembre-au-2-janvier-et-du-6-au-8-janvier-13698406.php published Dec 12 07:01 Paris, updated 13:22; 12:18 entry reproduces https://x.com/eucopresident/status/2131701171366539590 (Snowflake 2026-12-12T10:42:19.003Z), direct status access error. Zelenskyy invitation https://x.com/ZelenskyyUa/status/2131515627957281152 (2026-12-11T22:25:02.007Z, Dec 11 Paris) excluded. G20: wider searches G20 Miami South Africa Lamola Vance summit and pic.twitter.com, Dec 11–13. https://wflaorlando.iheart.com/featured/florida-news/content/2026-12-11-unprecedented-security-across-south-florida-for-g20-summit/ Dec 11 lead for Miami mayor security post did not yield verifiable exact status URL and Dec 12 Paris membership in inspected body; older security reports and unrelated posts excluded. No eligible G20 discourse retained. Belgium: searches De Wever ontslag Rousseau Magnette Dec 12–13 and pic.twitter.com; https://www.21news.be/la-volonte-politique-faisait-malheureusement-defaut-bart-de-wever-sort-du-silence-et-explique-sa-demission/ published Dec 12 19:20 Paris reproduces https://x.com/Bart_DeWever/status/2131805575784648725 (Snowflake 2026-12-12T17:37:10.956Z); direct status access error. Video not independently inspected; note limited to reproduced post text. Thai Dec 13 reproduction and duplicate language versions excluded. No historical volume or trend evidence for any story, xAttention omitted independently. Current pages are not immutable captures; later edits cannot be excluded. X was not used as evidence for news facts. Structural schema check and manual semantic checks before publication; full CI validation required."
+  }
+}
