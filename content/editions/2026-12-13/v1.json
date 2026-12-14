@@ -1,0 +1,585 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-13",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-13T22:59:59Z",
+  "recordedAt": "2026-12-14T07:41:49.530Z",
+  "kind": "daily",
+  "selectionSummary": "Editorial selection based consistently on cross-border consequences, breadth of independent coverage and lasting significance. G20 participation in the Ukraine war diplomacy, Iranian economic coercion and regional outreach, and accountability in Israel's government transition were prioritized; Canada–India trade talks, the Serbian industrial disaster and other Middle East developments were also considered.",
+  "snapshot": {
+    "summary": "Three developments test how governments use diplomatic access, economic leverage and independent institutions to address international conflicts.",
+    "connections": [
+      "Membership and diplomatic recognition do not resolve responsibility for war.",
+      "Economic damage is not proof of political concessions.",
+      "An announced inquiry is not an adjudication of responsibility."
+    ],
+    "uncertainties": [
+      "Whether the G20 produces meaningful diplomatic progress.",
+      "Whether sanctions lead to talks or extended civilian hardship.",
+      "Whether Israel's proposed commission is established and trusted."
+    ]
+  },
+  "stories": [
+    {
+      "id": "ukraine-g20-participation-2026-12-13",
+      "eventId": "eu-russia-ukraine-war-2022",
+      "title": "Putin to join G20 remotely as Kyiv objects to its exclusion",
+      "summary": "On Sunday the Kremlin confirmed Vladimir Putin would participate remotely in the forthcoming Miami G20 summit. Volodymyr Zelenskyy, who was not invited, urged leaders to remember Russia's responsibility for the invasion and the continuing harm to Ukraine's energy network. Washington cited Ukraine's nonmembership.",
+      "whyItMatters": "Diplomatic participation and the summit's treatment of the war can affect negotiations, international support for Ukraine and European security.",
+      "region": "Europe / Global",
+      "tags": [
+        "Ukraine",
+        "Russia",
+        "G20",
+        "United States",
+        "diplomacy",
+        "energy"
+      ],
+      "selectionRationale": "A new participation announcement and Ukrainian response immediately before a major international summit, with implications for war diplomacy and independent coverage.",
+      "evidenceNote": "The summit was still prospective. AP's earlier account refers to Putin not attending in person; the subsequent remote-participation announcement is a timing clarification, not a competing interpretation.",
+      "articles": [
+        {
+          "id": "uk-r",
+          "role": "reference",
+          "headline": "Global leaders head to Miami for the G20 as questions abound about relevance of big global forums",
+          "url": "https://www.beaumontenterprise.com/news/article/global-leaders-head-to-miami-for-the-g20-as-22577535.php",
+          "publishedAt": "2026-12-12",
+          "publishedPrecision": "date",
+          "genre": "Reported analysis by Farnoush Amiri and Matthew Lee, AP wire hosted by Beaumont Enterprise",
+          "outlet": {
+            "name": "Associated Press via Beaumont Enterprise",
+            "domain": "beaumontenterprise.com",
+            "country": "United States",
+            "ownership": "Associated Press (originating newsroom)",
+            "ownershipGroup": "ap",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Multilateral context",
+            "rationale": "Explains participation rules, disputed exclusions and limits of summit commitments."
+          },
+          "summary": "AP contextualizes Kyiv's exclusion alongside other disputes over participation and the effectiveness of global forums.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-14T07:41:49.530Z",
+            "method": "research-tool",
+            "note": "Full AP body readable; original Dec 12 date and updated clock displayed; date precision retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-14T07:41:49.530Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected in the research session; timestamp denotes completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-a",
+          "role": "contrast_a",
+          "headline": "Putin to join G20 by video link, says Kremlin, as Trump prepares to host Miami summit",
+          "url": "https://www.theguardian.com/world/2026/dec/12/world-leaders-arrive-in-miami-for-g20-summit-hosted-by-an-embattled-trump",
+          "publishedAt": "2026-12-12T21:48:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original reporting by Andrew Roth",
+          "outlet": {
+            "name": "The Guardian",
+            "domain": "theguardian.com",
+            "country": "United Kingdom",
+            "ownership": "Guardian Media Group",
+            "ownershipGroup": "guardian",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Membership rationale",
+            "rationale": "Reports Trump's membership distinction and exceptions."
+          },
+          "summary": "The Kremlin confirmed remote participation; Trump cited Ukraine's nonmembership.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-14T07:41:49.530Z",
+            "method": "research-tool",
+            "note": "Readable full article; first published Dec 12 16:48 EST; updated Dec 13 07:11 EST, both before cutoff."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-14T07:41:49.530Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected in the research session; timestamp denotes completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-b",
+          "role": "contrast_b",
+          "headline": "Ukraine's Zelenskiy urges allies not to ignore intensifying Russian attacks",
+          "url": "https://www.reuters.com/world/russia-says-it-struck-three-cargo-ships-near-ukraines-odesa-2026-12-13/",
+          "publishedAt": "2026-12-13",
+          "publishedPrecision": "date",
+          "genre": "Original Reuters reporting by Dan Peleschuk and Alessandra Prentice",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Ukraine's case against sidelining the invasion",
+            "rationale": "Reports Zelenskyy's objection alongside reports of Russian attacks and power disruption."
+          },
+          "summary": "Zelenskyy asked allies to maintain support for Ukraine and warned that welcoming Moscow risked obscuring responsibility for the invasion.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-14T07:41:49.530Z",
+            "method": "research-tool",
+            "note": "Readable article, December 13 date; original clock precision not retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-14T07:41:49.530Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected in the research session; timestamp denotes completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Ukraine was not invited to the Miami summit; Russia was invited and represented in the planned proceedings.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Zelenskyy objected to Ukraine's exclusion while Russian attacks continued.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Nonmembership was cited as a reason to exclude Ukraine, but Poland and other nonmembers were invited.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: is excluding Kyiv while welcoming Moscow justified by membership, or does it undermine efforts to end the invasion? Position A: Trump cites Russia's membership; Rubio also invokes economic eligibility. Position B: Zelenskyy argues that welcoming Russia during ongoing attacks risks sidelining the aggressor's responsibility; Reuters documents reported power disruption. These are attributed positions, not newsroom endorsements.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b",
+            "uk-r"
+          ]
+        },
+        {
+          "text": "The reports corroborate the invitation disparity and objections, not a Russian veto or the likely success of either diplomatic approach. Nonmember invitations show that nonmembership alone is not a categorical barrier. Earlier reports of Putin's physical absence do not contradict his subsequent announced remote attendance.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether the summit agenda gives the war sustained attention.",
+        "Whether the announced holiday pauses are implemented.",
+        "Whether negotiations or future invitations change."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Zelenskyy attributes the exclusion to apparent Russian influence over US invitations.",
+          "sourceIds": [
+            "uk-r"
+          ],
+          "reason": "His interpretation of diplomatic motives is not independently established."
+        },
+        {
+          "text": "Zelenskyy accuses Moscow of deliberately derailing peace efforts.",
+          "sourceIds": [
+            "uk-b"
+          ],
+          "reason": "The attacks and diplomatic impasse do not independently establish the full intention behind each decision."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "Posts reproduced in contemporaneous La Dépêche and Novinky reporting show Zelenskyy foregrounding the human cost of Russia's attacks, while journalist Aaron Rupar shares Trump's membership-based explanation for excluding Kyiv. These are framings from two sampled accounts, not direct live-X observations or evidence of platform-wide opinion.",
+        "examples": [
+          "https://x.com/ZelenskyyUa/status/2132047004494643363",
+          "https://x.com/atrupar/status/2131932812357906774"
+        ]
+      }
+    },
+    {
+      "id": "iran-libya-economic-pressure-2026-12-13",
+      "eventId": "me-iran-us-israel-war-hormuz-2026",
+      "title": "Iran courts Libya as Tehran rejects economic coercion",
+      "summary": "Iranian Foreign Minister Abbas Araghchi visited Tripoli with a political and economic delegation amid worsening energy shortages at home and US sanctions and restrictions on oil exports. On Sunday he called for dialogue instead of economic coercion. Washington portrayed the closures of Iranian public institutions as evidence of mounting economic pressure.",
+      "whyItMatters": "The confrontation affects energy and shipping markets, civilian living conditions and the prospects for a negotiated regional settlement; Iran's outreach also has implications for African trade and diplomacy.",
+      "region": "Middle East / Africa",
+      "tags": [
+        "Iran",
+        "Libya",
+        "United States",
+        "sanctions",
+        "energy",
+        "diplomacy",
+        "Hormuz"
+      ],
+      "selectionRationale": "A fresh diplomatic initiative amid a conflict with broad economic, humanitarian and geopolitical consequences; reporting offers a directly opposed policy assessment.",
+      "evidenceNote": "The National's account of economic conditions and planned meetings and Press TV's account of the visit may draw on Iranian officials; they establish announcements and the visit, not the success of the proposed partnerships. Economic effects and coercive effectiveness are separate questions.",
+      "articles": [
+        {
+          "id": "ir-r",
+          "role": "reference",
+          "headline": "Iran's Araghchi visits Libya to boost ties amid mounting economic pressure",
+          "url": "https://www.thenationalnews.com/news/mena/2026/12/13/irans-araghchi-visits-libya-to-boost-ties-amid-mounting-economic-pressure/",
+          "publishedAt": "2026-12-13",
+          "publishedPrecision": "date",
+          "genre": "Original reporting by Amr Mostafa",
+          "outlet": {
+            "name": "The National",
+            "domain": "thenationalnews.com",
+            "country": "United Arab Emirates",
+            "ownership": "International Media Investments",
+            "ownershipGroup": "imi",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Diplomatic and economic context",
+            "rationale": "Describes the visit, planned commercial cooperation and sanctions pressure, including Bessent's criticism."
+          },
+          "summary": "The delegation seeks wider economic cooperation with Libya; a Niger visit is planned while Iranian households face energy and price pressures.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-14T07:41:49.530Z",
+            "method": "research-tool",
+            "note": "Full body readable; Dec 13 original date; same-day updated 12:09 displayed without confirmed timezone."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-14T07:41:49.530Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected in the research session; timestamp denotes completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ir-a",
+          "role": "contrast_a",
+          "headline": "‘Holidays’ declared in Iran amount to public-sector shutdown under U.S. pressure",
+          "url": "https://www.washingtonpost.com/world/2026/12/12/holidays-declared-iran-amount-public-sector-shutdown-under-us-pressure/",
+          "publishedAt": "2026-12-12T15:35:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original reporting by Susannah George and Setare Talebzade",
+          "outlet": {
+            "name": "The Washington Post",
+            "domain": "washingtonpost.com",
+            "country": "United States",
+            "ownership": "Nash Holdings",
+            "ownershipGroup": "washington-post",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "US pressure claim tested",
+            "rationale": "Reports the US claim of effectiveness and analysts' caveats."
+          },
+          "summary": "US officials cite closures as evidence of leverage; analysts caution against predicting collapse.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-14T07:41:49.530Z",
+            "method": "research-tool",
+            "note": "Complete article body returned without login/payment prompt in the ordinary research reader; no bypass used. Subscription publisher; access may differ for other readers. Original Dec 12 10:35 EST."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-14T07:41:49.530Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected in the research session; timestamp denotes completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ir-b",
+          "role": "contrast_b",
+          "headline": "Araghchi: Iran cannot be sanctioned or blockaded, will never surrender to economic pressure",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/13/783099/araghchi-iran-cannot-be-sanctioned-or-blockaded-into-submission",
+          "publishedAt": "2026-12-13T21:58:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Iranian state broadcaster's original report of Tripoli press conference",
+          "outlet": {
+            "name": "Press TV",
+            "domain": "presstv.co.uk",
+            "country": "Iran",
+            "ownership": "Islamic Republic of Iran Broadcasting (IRIB)",
+            "ownershipGroup": "irib",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Dialogue instead of coercion",
+            "rationale": "Foregrounds Araghchi's rejection of the US strategy; state outlet's presentation is not independent proof of its claims."
+          },
+          "summary": "Araghchi called for negotiated solutions and argued further sanctions would fail, citing what he regarded as the failure of military pressure.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-14T07:41:49.530Z",
+            "method": "research-tool",
+            "note": "Readable body and Dec 13 21:58 GMT timestamp, before cutoff."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-14T07:41:49.530Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected in the research session; timestamp denotes completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Iran has announced public-sector closures to conserve energy amid US economic pressure.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a"
+          ]
+        },
+        {
+          "text": "Araghchi led a delegation to Libya to discuss bilateral cooperation, and planned to travel to Niger afterward.",
+          "sourceIds": [
+            "ir-r",
+            "ir-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: does mounting economic hardship show that sustained US pressure will secure concessions, or should pressure give way to dialogue? Position A: US officials point to closures as evidence that pressure is working. Position B: Araghchi says coercion will not induce compliance and advocates talks instead, citing previous military pressure as unsuccessful. The positions are attributed, not evidence that the newsrooms endorse them.",
+          "sourceIds": [
+            "ir-a",
+            "ir-b"
+          ]
+        },
+        {
+          "text": "The reports show economic hardship and attempts to manage fuel shortages, but not a decisive political concession. Bessent also attributes hardship to Iranian spending priorities. The accounts do not establish that the government is about to collapse or that the proposed diplomatic course would succeed.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a",
+            "ir-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether sanctions produce negotiations or policy concessions.",
+        "Whether the Libya and Niger outreach yields concrete agreements.",
+        "How winter energy shortages and restrictions on oil exports develop."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Araghchi predicts Iran will never yield to economic coercion.",
+          "sourceIds": [
+            "ir-b"
+          ],
+          "reason": "A stated position about future behavior, not an independently established outcome."
+        },
+        {
+          "text": "US officials characterize the shutdown as evidence their strategy is working.",
+          "sourceIds": [
+            "ir-a",
+            "ir-r"
+          ],
+          "reason": "Economic damage does not demonstrate achievement of the political objective."
+        }
+      ]
+    },
+    {
+      "id": "israel-state-inquiry-2026-12-13",
+      "eventId": "me-israel-parliamentary-election-2026",
+      "title": "Eisenkot announces plan for independent October 7 inquiry",
+      "summary": "Israeli Prime Minister Gadi Eisenkot told Supreme Court President Isaac Amit that the cabinet would approve establishing a state commission of inquiry on Monday. The proposal follows the change of government and the previous administration's resistance to an independent investigation. The former prime minister had favored a government-backed inquiry.",
+      "whyItMatters": "An independent inquiry into the failures before the October 7 attack and subsequent war could affect Israeli security policy, institutional accountability, public trust and regional diplomacy.",
+      "region": "Middle East",
+      "tags": [
+        "Israel",
+        "Eisenkot",
+        "Netanyahu",
+        "accountability",
+        "judiciary",
+        "government",
+        "Gaza"
+      ],
+      "selectionRationale": "A consequential new policy commitment by Israel's incoming government with potential long-term implications for conflict accountability and security institutions.",
+      "evidenceNote": "The commission had not been established by the edition cutoff. The dispute concerns its institutional design; the reporting does not assign individual legal responsibility.",
+      "articles": [
+        {
+          "id": "il-r",
+          "role": "reference",
+          "headline": "Eisenkot says cabinet to approve October 7 state commission of inquiry tomorrow",
+          "url": "https://www.timesofisrael.com/liveblog_entry/eisenkot-says-cabinet-to-approve-october-7-state-commission-of-inquiry-tomorrow/",
+          "publishedAt": "2026-12-13",
+          "publishedPrecision": "date",
+          "genre": "Original individually dated live report by Lazar Berman",
+          "outlet": {
+            "name": "The Times of Israel",
+            "domain": "timesofisrael.com",
+            "country": "Israel",
+            "ownership": "Times of Israel",
+            "ownershipGroup": "times-of-israel",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Cabinet plan",
+            "rationale": "Reports the prime minister's office announcement and the prior government's objections."
+          },
+          "summary": "Eisenkot informed Amit of his intention to approve the commission at Monday's cabinet meeting.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-14T07:41:49.530Z",
+            "method": "research-tool",
+            "note": "Readable individually dated Dec 13 12:07 local entry; surrounding later news not used."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-14T07:41:49.530Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected in the research session; timestamp denotes completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "il-a",
+          "role": "contrast_a",
+          "headline": "October 7 commission of inquiry will be an early test of Eisenkot’s leadership - editorial",
+          "url": "https://www.jpost.com/opinion/article-917954",
+          "publishedAt": "2026-12-13",
+          "publishedPrecision": "date",
+          "genre": "Editorial by the Jerusalem Post editorial board",
+          "outlet": {
+            "name": "The Jerusalem Post",
+            "domain": "jpost.com",
+            "country": "Israel",
+            "ownership": "Jerusalem Post Group",
+            "ownershipGroup": "jerusalem-post",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Independent inquiry with safeguards",
+            "rationale": "The editorial explicitly supports a state inquiry while proposing consultation with a conservative deputy justice to build confidence."
+          },
+          "summary": "The editorial advocates establishing the statutory inquiry and involving Deputy Supreme Court President Noam Sohlberg in consultation to address mistrust.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-14T07:41:49.530Z",
+            "method": "research-tool",
+            "note": "Readable full editorial; December 13 05:54 displayed, date precision retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-14T07:41:49.530Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected in the research session; timestamp denotes completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "il-b",
+          "role": "contrast_b",
+          "headline": "Netanyahu may face October 7 reckoning as Eisenkot lines up state probe",
+          "url": "https://www.reuters.com/world/middle-east/netanyahu-may-face-october-7-reckoning-eisenkot-lines-up-state-probe-2026-12-11/",
+          "publishedAt": "2026-12-11",
+          "publishedPrecision": "date",
+          "genre": "Original reported analysis by Alexander Cornwell",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Former government's objection and accountability context",
+            "rationale": "Reports Netanyahu's allegation of political bias and alternative government-backed inquiry, while explaining statutory powers and experts' assessments."
+          },
+          "summary": "Netanyahu opposed a state commission, arguing it would be biased; legal experts explain that the inquiry could compel testimony and address responsibility.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-14T07:41:49.530Z",
+            "method": "research-tool",
+            "note": "Readable original body, Dec 11 publication and update; original displayed clock 4:05 without confirmed timezone."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-14T07:41:49.530Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected in the research session; timestamp denotes completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Eisenkot's coalition committed to establishing a state commission within two weeks of entering government.",
+          "sourceIds": [
+            "il-r",
+            "il-a",
+            "il-b"
+          ]
+        },
+        {
+          "text": "Netanyahu previously resisted a state inquiry and advanced an alternative government-backed inquiry.",
+          "sourceIds": [
+            "il-r",
+            "il-b"
+          ]
+        },
+        {
+          "text": "Under the state inquiry model, the government sets its scope and the Supreme Court president appoints its members.",
+          "sourceIds": [
+            "il-a",
+            "il-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should accountability be pursued through a statutory state commission with judicially selected members, or through a government-backed inquiry because of alleged judicial bias? Position A: the Jerusalem Post editorial favors the state commission, citing victims' need for answers and polling favoring judicial appointments, while proposing consultation with Sohlberg. Position B: Netanyahu, as reported by Reuters, rejected a state inquiry as politically biased and pursued a government-backed alternative. The latter is Netanyahu's position, not Reuters' editorial view.",
+          "sourceIds": [
+            "il-a",
+            "il-b"
+          ]
+        },
+        {
+          "text": "The sources establish the coalition pledge, previous resistance and statutory appointment process. Legal powers and the editorial's proposed safeguards do not ensure impartiality in practice; Netanyahu's claim does not demonstrate bias. A commission could scrutinize figures in both the former and current administrations, without prejudging its findings.",
+          "sourceIds": [
+            "il-r",
+            "il-a",
+            "il-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether cabinet approval proceeds as announced.",
+        "The panel's composition, remit and duration.",
+        "Whether its findings command public confidence and are implemented."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Netanyahu argues a state inquiry selected by Amit would be politically biased.",
+          "sourceIds": [
+            "il-r",
+            "il-b"
+          ],
+          "reason": "A political allegation about a panel not yet appointed; the selected reporting does not independently establish bias."
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-14T07:41:49.530Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Source inspection completed 2026-12-14T07:41:49.530Z; access and retrieval timestamps denote completion of checks. Nine readable article bodies or dated live entries inspected, independent origins within each story. AP original reporting accessed at Beaumont Enterprise; AP ownership retained. The Guardian headline changed since Dec 12 original publication; Dec 13 update preceded cutoff. Washington Post article body was readable in the ordinary research reader without subscription or login prompt; publisher uses subscriptions and future/browser-specific access cannot be guaranteed. Date-only precision where original clocks or timezones uncertain. No archive captures or actual hashes inspected. Later related stories and current navigation excluded. Existing Ukraine, Iran and Israel transition event IDs reused. X observation completed 2026-12-14T07:41:49.530Z; native X search for Zelenskyy/G20, Araghchi/Libya, Eisenkot/inquiry on Dec 13 returned access error. Ukraine: wider searches for Zelenskyy, Trump, Putin, G20 invitations and attack response, Dec 12–14; https://www.ladepeche.fr/2026/12/13/direct-guerre-en-ukraine-vladimir-poutine-va-participer-au-sommet-du-g20-a-miami-en-visioconference-13701058.php published Dec 13 09:40 Paris, updated 11:42; 10:27 entry reproduces https://x.com/ZelenskyyUa/status/2132047004494643363 (Snowflake 2026-12-13T09:36:32.046Z, 10:36 Paris, after entry label but before stated update and cutoff; potential insertion during update, not proof of original entry contents). https://www.novinky.cz/clanek/valka-na-ukrajine-nezapominejte-kdo-je-agresor-vzkazal-zelenskyj-ucastnikum-summitu-skupiny-g20-40613621 dated Dec 13 18:14 local reproduces https://x.com/atrupar/status/2131932812357906774 (Snowflake 2026-12-13T02:02:46.519Z, 03:02 Paris). Direct statuses return access errors. Iran: wider searches Araghchi Libya Bessent pressure, pic.twitter.com, adjacent dates; Press TV report contains no eligible linked reproduction. Forum lead https://x.com/AJEnglish/status/2132070526936023121 returned direct access error; forum summary did not supply verifiable original post text and author context. Bluesky/RSS and Telegram results not X; no eligible discourse retained. Israel: wider searches Eisenkot Netanyahu inquiry commission Dec 12–13, English and dated Israeli election social records; https://www.israelielections.com/social/2026-12-13/ contains relevant Telegram and Bluesky items, not verified relevant X posts; earlier Dec 10 and Dec 8 records outside window; no eligible discourse retained. No suitable historical trend/volume data for any story; attention omitted independently. No inference of low attention. Reproductions are current retrievals of dated pages, not immutable historical captures; undetected edits possible. X not used to establish news facts. Manual structural checks against repository schema and semantic checks before publication; full CI required."
+  }
+}
