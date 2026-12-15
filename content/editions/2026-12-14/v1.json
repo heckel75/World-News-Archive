@@ -1,0 +1,579 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-14T22:59:59Z",
+  "recordedAt": "2026-12-15T07:30:27.852Z",
+  "kind": "daily",
+  "selectionSummary": "Selected three distinct developments based on cross-border consequences, breadth of independent coverage and lasting significance. G20 trade and technology negotiations were also considered. The Ukraine summit confrontation, Hormuz navigation dispute and Israeli inquiry each combine a consequential new development with a material, evidenced disagreement.",
+  "snapshot": {
+    "summary": "International security disputes revolve around who defines legitimate authority, safe navigation and accountability. Official assurances and allegations do not establish their predicted outcomes.",
+    "connections": [
+      "Diplomatic conditions and sanctions link the Ukraine and Iran conflicts to international economic security.",
+      "The Hormuz and Israeli stories concern regional security but are distinct events; the inquiry concerns institutional accountability rather than maritime restrictions."
+    ],
+    "uncertainties": [
+      "Implementation of Ukraine ceasefires and prospects for settlement.",
+      "Actual shipping hazards and restoration of commercial passage.",
+      "Commission appointments, findings and implementation."
+    ]
+  },
+  "stories": [
+    {
+      "id": "ukraine-g20-putin-2026-12-14",
+      "eventId": "eu-russia-ukraine-war-2022",
+      "title": "European leaders challenge Putin’s account of the Ukraine war at G20",
+      "summary": "Vladimir Putin addressed the Miami G20 remotely and expressed readiness to work towards a settlement, while disputing the characterization of Russia's war as an invasion and questioning the legitimacy of Ukraine's leadership. European leaders challenged his account and urged Russia to end the war. No permanent agreement was announced.",
+      "whyItMatters": "The dispute over responsibility and preconditions for negotiations affects European security, sanctions policy and the prospects for ending the war.",
+      "region": "Europe",
+      "tags": [
+        "Ukraine",
+        "Russia",
+        "G20",
+        "diplomacy",
+        "sanctions",
+        "ceasefire"
+      ],
+      "selectionRationale": "Direct confrontation between major powers at a global summit over an ongoing interstate war with broad international consequences.",
+      "evidenceNote": "Russia launched its full-scale invasion in 2022. Putin's denial does not overturn that established history; the proposed ceasefires and peace terms are not verified implementation.",
+      "articles": [
+        {
+          "id": "uk-r",
+          "role": "reference",
+          "headline": "Putin tells the G20 that Russia is open to peace with Ukraine",
+          "url": "https://abcnews.com/US/wireStory/putin-tells-g20-russia-open-peace-ukraine-european-138917730",
+          "publishedAt": "2026-12-14",
+          "publishedPrecision": "date",
+          "genre": "Original Associated Press reporting by Ben Finley and Vladimir Isachenkov",
+          "outlet": {
+            "name": "Associated Press (via ABC News)",
+            "domain": "abcnews.com",
+            "country": "United States",
+            "ownership": "Associated Press cooperative",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Summit exchanges and context",
+            "rationale": "Reports Putin's statements and European objections, with context on Ukraine's leadership and the war."
+          },
+          "summary": "Putin addressed the summit remotely; European leaders contested his position and the proposed holiday ceasefires remained prospective.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-15T07:30:27.852Z",
+            "method": "research-tool",
+            "note": "Readable AP body on ABC News; December 14 original publication, displayed 3:09 PM without verified timezone."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-15T07:30:27.852Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected during this research session; timestamp records completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-a",
+          "role": "contrast_a",
+          "headline": "European leaders at G20 summit confront Vladimir Putin over Ukraine",
+          "url": "https://www.theguardian.com/world/2026/dec/14/european-leaders-at-g20-summit-confront-vladimir-putin-over-ukraine",
+          "publishedAt": "2026-12-14T19:39:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original reporting by Andrew Roth, Ben Doherty and Jessica Elgot",
+          "outlet": {
+            "name": "The Guardian",
+            "domain": "theguardian.com",
+            "country": "United Kingdom",
+            "ownership": "Guardian Media Group / Scott Trust",
+            "ownershipGroup": "guardian",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Russian responsibility and pressure",
+            "rationale": "Foregrounds European leaders' challenge to Putin and their argument that Russia can stop the war."
+          },
+          "summary": "European leaders cited Russia's invasion and limited territorial progress, and urged Putin to end hostilities.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-15T07:30:27.852Z",
+            "method": "research-tool",
+            "note": "Readable body, first published December 14 at 14:39 EST; same-day update 14:41 EST."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-15T07:30:27.852Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected during this research session; timestamp records completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-b",
+          "role": "contrast_b",
+          "headline": "Putin says Russia is ready to work with Ukraine, US and Europe on peace settlement",
+          "url": "https://www.reuters.com/world/europe/putin-says-russia-is-ready-work-with-ukraine-us-europe-peace-settlement-2026-12-14/",
+          "publishedAt": "2026-12-14",
+          "publishedPrecision": "date",
+          "genre": "Original Reuters reporting of Putin's remarks",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Russian negotiating preconditions",
+            "rationale": "Concentrates on Putin's stated willingness to negotiate and his challenge to the legitimacy of Ukrainian authorities; these are attributed positions, not Reuters conclusions."
+          },
+          "summary": "Putin claimed a settlement requires legitimate Ukrainian authorities, referring to the presidential term and constitutional questions.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-15T07:30:27.852Z",
+            "method": "research-tool",
+            "note": "Readable original Reuters wire; December 14 dateline confirmed by separately inspected StreetInsider syndication dated December 14; original clock not established on direct page."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-15T07:30:27.852Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected during this research session; timestamp records completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Putin addressed the Miami G20 remotely and said Russia was prepared to work towards a settlement.",
+          "sourceIds": [
+            "uk-r",
+            "uk-b",
+            "uk-a"
+          ]
+        },
+        {
+          "text": "Putin raised the legitimacy of Ukraine's leadership as an issue for a settlement.",
+          "sourceIds": [
+            "uk-r",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "European leaders challenged Putin's account of the war and called for an end to hostilities.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should Russia end its invasion without imposing its own test of Kyiv's political legitimacy, or should a settlement be contingent on that test? Position A: European leaders argue Putin can end the war, citing Russia's initiation of the invasion and limited gains. Position B: Putin says Russia is open to talks but questions the authority of Ukraine's current leadership, citing the elapsed presidential term and constitutional issues. These are attributed positions, not the respective newsrooms' endorsements.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "The reports establish the diplomatic exchange, not a change in Russia's responsibility for launching the full-scale invasion. Ukraine's wartime restrictions on elections are relevant context; Putin's allegations do not establish that Kyiv lacks authority. The accounts converge on the expressed goal of peace but not its conditions.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether the announced holiday pauses will be implemented.",
+        "Whether the parties can agree on territorial and security conditions.",
+        "Whether the summit exchange changes sanctions or diplomatic engagement."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Putin questions the legitimacy of Ukraine's current leadership.",
+          "sourceIds": [
+            "uk-b",
+            "uk-r"
+          ],
+          "reason": "The selected reports establish the allegation, not its legal validity."
+        },
+        {
+          "text": "Putin characterizes Russia's actions as something other than an invasion.",
+          "sourceIds": [
+            "uk-a",
+            "uk-r"
+          ],
+          "reason": "This conflicts with the established history of Russia's full-scale invasion; the statement is not proof."
+        }
+      ]
+    },
+    {
+      "id": "hormuz-mine-claims-shipping-2026-12-14",
+      "eventId": "me-iran-us-israel-war-hormuz-2026",
+      "title": "Iranian mine claims and US navigation assurances collide in Hormuz",
+      "summary": "Iran's navy claimed that tankers had caught fire after striking mines in waters it said were restricted. US authorities disputed Iranian accounts of mine incidents in internationally recognized shipping lanes, while US Energy Secretary Chris Wright urged greater coordinated shipping despite acknowledged risks. Independent maritime reporting indicated continuing danger, without establishing the Iranian claims.",
+      "whyItMatters": "The strait is a key route for international energy supplies. Conflicting safety assurances and navigation restrictions affect crews, shipping costs and energy security.",
+      "region": "Middle East",
+      "tags": [
+        "Iran",
+        "United States",
+        "Hormuz",
+        "shipping",
+        "energy",
+        "maritime security"
+      ],
+      "selectionRationale": "Potential disruption to a major international energy chokepoint, with contrasting claims by parties and independent trade reporting.",
+      "evidenceNote": "Iran's four- and five-tanker statements appeared at different reporting times and are not independent counts. US denials concern internationally recognized lanes, not every incident in the wider strait. Do not equate reports of projectiles with mine strikes.",
+      "articles": [
+        {
+          "id": "ir-r",
+          "role": "reference",
+          "headline": "Five tankers ablaze in Strait of Hormuz, Iran says, blaming mines",
+          "url": "https://www.reuters.com/world/middle-east/four-tankers-ablaze-strait-hormuz-iran-says-blaming-mines-2026-12-14/",
+          "publishedAt": "2026-12-14",
+          "publishedPrecision": "date",
+          "genre": "Original Reuters Dubai newsroom reporting",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Competing official accounts",
+            "rationale": "Attributes Iranian statements and notes the American rebuttal rather than verifying the alleged mine incidents."
+          },
+          "summary": "Iran's navy reported further tanker fires and attributed them to mines; US authorities had rejected earlier Iranian claims concerning the recognized shipping lanes.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-15T07:30:27.852Z",
+            "method": "research-tool",
+            "note": "Readable original Reuters body with December 14 dateline; date precision retained; subscriber-only L'Orient Today copy excluded."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-15T07:30:27.852Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected during this research session; timestamp records completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ir-a",
+          "role": "contrast_a",
+          "headline": "Fourth tanker catches fire after hitting naval mine east of Strait of Hormuz: Iran’s Navy",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/14/783146/fourth-tanker-catches-fire-after-hitting-naval-mine-east-of-strait-of-hormuz-irans-navy",
+          "publishedAt": "2026-12-14T10:52:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Iranian state broadcaster reporting of naval statements",
+          "outlet": {
+            "name": "Press TV",
+            "domain": "presstv.co.uk",
+            "country": "Iran",
+            "ownership": "Islamic Republic of Iran Broadcasting",
+            "ownershipGroup": "irib",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Iranian restrictions and mine warning",
+            "rationale": "Foregrounds the navy's claim and warning that ships must respect Tehran's navigation restrictions."
+          },
+          "summary": "Iran's navy attributed the alleged incidents to mines and said vessels should comply with Iranian restrictions; the report did not independently verify the vessels or cause.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-15T07:30:27.852Z",
+            "method": "research-tool",
+            "note": "Readable body with December 14 10:52 GMT publication timestamp."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-15T07:30:27.852Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected during this research session; timestamp records completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ir-b",
+          "role": "contrast_b",
+          "headline": "Two confirmed attacks in Hormuz as US and Iran trade counter claims",
+          "url": "https://www.seatrade-maritime.com/security/two-confirmed-attacks-in-hormuz-as-us-and-iran-trade-counter-claims",
+          "publishedAt": "2026-12-14",
+          "publishedPrecision": "date",
+          "genre": "Original specialist maritime reporting by Marcus Hand",
+          "outlet": {
+            "name": "Seatrade Maritime News",
+            "domain": "seatrade-maritime.com",
+            "country": "United Kingdom",
+            "ownership": "Informa",
+            "ownershipGroup": "informa",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Coordinated transit despite continuing risk",
+            "rationale": "Reports US officials' encouragement of traffic and their qualified denials, alongside maritime security reports indicating real dangers."
+          },
+          "summary": "Wright advocated more coordinated transit; US Central Command disputed Iranian mine claims in recognized lanes. Maritime notices described continuing incidents, without confirming the Iranian attribution.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-15T07:30:27.852Z",
+            "method": "research-tool",
+            "note": "Readable December 14 article; date precision retained; details of subsequently reported crew abandonment not used."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-15T07:30:27.852Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected during this research session; timestamp records completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Iran's navy publicly attributed alleged tanker fires to mines.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a"
+          ]
+        },
+        {
+          "text": "US Central Command disputed Iranian accounts of mine incidents in internationally recognized shipping lanes.",
+          "sourceIds": [
+            "ir-r",
+            "ir-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should vessels resume greater coordinated transit through internationally recognized routes, or comply with Iranian restrictions because passage without Tehran's approval is unsafe? Position A: Iran's navy claims mines have caused fires and warns shipping to obey its restrictions. Position B: US officials advocate more coordinated shipping and dispute reports of mine strikes in recognized lanes; Wright acknowledges continuing risk. These are official positions reported by the selected newsrooms.",
+          "sourceIds": [
+            "ir-a",
+            "ir-b"
+          ]
+        },
+        {
+          "text": "The sources establish conflicting statements, not independent confirmation of the claimed mine incidents or universal safety. The US denial is geographically limited; separate maritime incident reports do not establish the mine attribution. Different Iranian counts at different publication times are not an editorial disagreement.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a",
+            "ir-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether the alleged mine incidents occurred as described.",
+        "The safety of particular shipping routes and the scale of disruption.",
+        "Whether coordination arrangements or negotiations can restore normal commercial traffic."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Iran's navy claims multiple tankers caught fire after striking mines.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a"
+          ],
+          "reason": "The selected reporting does not independently verify the vessels, number or cause."
+        },
+        {
+          "text": "US officials say recognized lanes have been cleared of mines.",
+          "sourceIds": [
+            "ir-b"
+          ],
+          "reason": "An official assurance is not an independent survey of all waters or a guarantee of safe passage."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "In a post reproduced in contemporaneous SANA coverage, the UK Maritime Trade Operations account labeled its notice an attack warning and directed readers to the advisory without assigning responsibility in the reproduced text. This is one account's operational warning framing, not independent verification of the incident or a measure of public opinion; direct X access was unavailable.",
+        "examples": [
+          "https://x.com/UK_MTO/status/2132294477452849294"
+        ]
+      }
+    },
+    {
+      "id": "israel-state-inquiry-approval-2026-12-14",
+      "eventId": "me-israel-parliamentary-election-2026",
+      "title": "Israel approves state inquiry as Netanyahu disputes its independence",
+      "summary": "Israel's cabinet approved establishing a state commission of inquiry into the failures surrounding October 7 and the subsequent war. The statutory model provides for judicial appointments. Former prime minister Benjamin Netanyahu objected, alleging that the outcome would be politically predetermined and calling for a judge acceptable to all sides.",
+      "whyItMatters": "The inquiry could affect institutional accountability, public trust, security policy and Israel's future regional decisions.",
+      "region": "Middle East",
+      "tags": [
+        "Israel",
+        "Eisenkot",
+        "Netanyahu",
+        "accountability",
+        "judiciary",
+        "government"
+      ],
+      "selectionRationale": "A major institutional decision after a change of government, with implications for security accountability and regional policy.",
+      "evidenceNote": "Approval establishes the commission framework, not the findings or individual responsibility. The editorial was published the preceding day and explicitly anticipated the cabinet decision.",
+      "articles": [
+        {
+          "id": "il-r",
+          "role": "reference",
+          "headline": "Israel’s new government launches inquiry into October 7 security lapses",
+          "url": "https://www.investing.com/news/world-news/israels-new-government-launches-longawaited-october-7-inquest-5084782",
+          "publishedAt": "2026-12-14",
+          "publishedPrecision": "date",
+          "genre": "Original Reuters reporting by Maayan Lubell and Steven Scheer",
+          "outlet": {
+            "name": "Reuters (via Investing.com)",
+            "domain": "investing.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters (originating newsroom)",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Cabinet approval and statutory process",
+            "rationale": "Reports the unanimous decision, planned remit and appointment procedure, with prior government context."
+          },
+          "summary": "Cabinet approved a five-member commission with a proposed two-year timetable, after earlier resistance to an independent state inquiry.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-15T07:30:27.852Z",
+            "method": "research-tool",
+            "note": "Readable Reuters original wire on Investing.com; December 14 publication displayed 05:42 and 07:42 update, timezone not verified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-15T07:30:27.852Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected during this research session; timestamp records completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "il-a",
+          "role": "contrast_a",
+          "headline": "October 7 commission of inquiry will be an early test of Eisenkot’s leadership - editorial",
+          "url": "https://www.jpost.com/opinion/article-917954",
+          "publishedAt": "2026-12-13",
+          "publishedPrecision": "date",
+          "genre": "Editorial by the Jerusalem Post editorial board",
+          "outlet": {
+            "name": "The Jerusalem Post",
+            "domain": "jpost.com",
+            "country": "Israel",
+            "ownership": "Jerusalem Post Group",
+            "ownershipGroup": "jerusalem-post",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Statutory inquiry with confidence-building safeguards",
+            "rationale": "Explicit editorial support for judicial appointments while advocating consultation with Deputy Supreme Court President Noam Sohlberg."
+          },
+          "summary": "The editorial cites victims' demand for answers and polling, proposing consultation with Sohlberg to strengthen confidence in the statutory model.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-15T07:30:27.852Z",
+            "method": "research-tool",
+            "note": "Readable full editorial; December 13 at 05:54 displayed, date precision retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-15T07:30:27.852Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected during this research session; timestamp records completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "il-b",
+          "role": "contrast_b",
+          "headline": "Netanyahu decries state commission of inquiry as ‘political whitewash,’ claims government will censor social media",
+          "url": "https://www.timesofisrael.com/liveblog_entry/netanyahu-decries-state-commission-of-inquiry-as-political-whitewash-claims-government-will-censor-social-media/",
+          "publishedAt": "2026-12-14",
+          "publishedPrecision": "date",
+          "genre": "Original individually dated live report by Ariela Karmel",
+          "outlet": {
+            "name": "The Times of Israel",
+            "domain": "timesofisrael.com",
+            "country": "Israel",
+            "ownership": "Times of Israel",
+            "ownershipGroup": "times-of-israel",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Opposition challenge to the appointment model",
+            "rationale": "Reports Netanyahu's allegation of predetermined conclusions and his demand for a mutually accepted judge, with caveats regarding unsupported accusations."
+          },
+          "summary": "Netanyahu rejected the state commission model and advocated a judge agreed upon by both sides; no proof of bias was supplied.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-15T07:30:27.852Z",
+            "method": "research-tool",
+            "note": "Readable individual December 14 entry, 3:54 pm displayed; date precision retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-15T07:30:27.852Z",
+            "contentHash": null,
+            "evidenceNote": "Article body inspected during this research session; timestamp records completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Israel's cabinet approved the state commission of inquiry unanimously.",
+          "sourceIds": [
+            "il-r",
+            "il-b"
+          ]
+        },
+        {
+          "text": "Netanyahu has opposed the judicially appointed state commission model.",
+          "sourceIds": [
+            "il-r",
+            "il-a",
+            "il-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should the inquiry use statutory judicial appointments or require a judge accepted by all political sides? Position A: the Jerusalem Post editorial endorses a state commission, citing victims' need for accountability and polling support, while recommending consultation with Sohlberg. Position B: Netanyahu alleges the statutory commission would deliver predetermined political conclusions and calls for agreement on a judge. This is Netanyahu's position, not the Times of Israel's editorial conclusion.",
+          "sourceIds": [
+            "il-a",
+            "il-b"
+          ]
+        },
+        {
+          "text": "The sources establish the cabinet decision, the appointment model and political objections. Polling and institutional safeguards do not guarantee impartiality in practice; Netanyahu's allegation does not establish bias. The inquiry has not determined individual responsibility.",
+          "sourceIds": [
+            "il-r",
+            "il-a",
+            "il-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Composition and practical operation of the commission.",
+        "Whether the proposed timetable can be met.",
+        "The findings, recommendations and public response."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Netanyahu alleges the state inquiry will be a political whitewash.",
+          "sourceIds": [
+            "il-b"
+          ],
+          "reason": "A prediction of bias, not evidence of predetermined findings."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A post by the Israeli prime minister's official account, reproduced in contemporaneous Siasat coverage rather than observed directly on X, presents the inquiry as acknowledging failures and accepting responsibility. This is one official account's public framing, not evidence of the inquiry's eventual findings or wider public opinion.",
+        "examples": [
+          "https://x.com/IsraeliPM/status/2132410129983160584"
+        ]
+      }
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-15T07:30:27.852Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Source inspection completed 2026-12-15T07:30:27.852Z; timestamps indicate completion of checks, not historical captures. Nine readable article bodies or individual dated entries inspected; independent newsroom ownership groups within each story. AP accessed on ABC News after an inaccessible Local10 lead; IranWire and a subscription-only L'Orient Today copy excluded. Reuters direct Iran and Ukraine articles readable; Reuters Israel via Investing.com. Date precision retained where original publication clocks or timezones not verified. Later navigation and unrelated updates excluded; no hashes or archive captures claimed. Continuing Ukraine, Iran and Israel transition event IDs reused. X checks completed 2026-12-15T07:30:27.852Z; public native search combining Putin/G20, Hormuz/CENTCOM and Eisenkot/inquiry for Dec 14 returned access error. Ukraine: wider searches for Putin, Zelenskyy, G20, ceasefire and X posts Dec 14–15; direct https://x.com/ZelenskyyUa/status/2132583158457794681 inaccessible; decoded 2026-12-14T21:07:01.112Z (22:07 Paris). Current Tweetstream display of text lacks a verified pre-cutoff reproduction publication time or historical capture; excluded. Yahoo and inkl reproduction leads inaccessible; Independent redirected to updated Dec 15 liveblog lacking original X content. Guardian Dec 14 21:27 Paris entry reproduced Telegram rather than X; La Depeche Dec 14 14:06 report quoted X without an exact status link. No eligible discourse established. Hormuz: wider searches for UKMTO, CENTCOM, mines, tankers and Hormuz; https://sana.sy/es/middle-east/2349151/ dated Dec 14 10:14, updated 10:15, reproduces https://x.com/UK_MTO/status/2132294477452849294, direct access failed, Snowflake 2026-12-14T01:59:54.197Z (02:59 Paris); retained only reproduced warning framing. DOSADI report appeared after cutoff and cited UKMTO warning 244 post at 23:35 UTC Dec 14 (Dec 15 Paris), excluded; preceding Dec 13 CENTCOM post out of window. Israel: wider searches for Eisenkot, Netanyahu, state commission and IsraeliPM Dec 14–15; https://www.siasat.com/eisenkot-orders-october-7-inquiry-renews-18-month-hamas-pledge-3600926/ published Dec 14 15:43 IST (10:13 UTC), reproduces https://x.com/IsraeliPM/status/2132410129983160584, direct access failed, Snowflake 2026-12-14T09:39:27.909Z (10:39 Paris); retained. No suitable historical topic volume or trend evidence for any story; attention omitted independently, no inference of low attention. Reproductions are present-day retrievals of dated pages, not immutable historical captures; undetected edits possible. X not used to establish facts. Local repository access failed DNS resolution; structural and semantic checks conducted against repository schema before commit; full CI required."
+  }
+}
