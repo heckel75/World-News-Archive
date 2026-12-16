@@ -1,0 +1,579 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-15",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-15T22:59:59Z",
+  "recordedAt": "2026-12-16T07:13:43.758Z",
+  "kind": "daily",
+  "selectionSummary": "Selected three distinct developments by cross-border consequences, breadth of independent coverage and lasting significance. Ukraine prisoner exchange, renewed Hormuz incident reporting and other G20 discussions were considered. The selected stories each have a concrete policy development and a documented material disagreement. This is an editorial selection, not an objective ranking.",
+  "snapshot": {
+    "summary": "Three international debates concern the appropriate conditions for cooperation: AI safety rules, regional nuclear deterrence, and diplomatic normalization. Official intentions and forecasts do not establish outcomes.",
+    "connections": [
+      "AI and nuclear governance illustrate competing approaches to international security and national discretion.",
+      "The EU-Israel reset and AI talks both depend on whether stated commitments produce concrete measures."
+    ],
+    "uncertainties": [
+      "Whether AI oversight discussions yield common safeguards.",
+      "Whether North Korea changes nuclear policy and how neighbors respond.",
+      "Whether proposed EU restrictions are withdrawn and promised changes implemented."
+    ]
+  },
+  "stories": [
+    {
+      "id": "g20-ai-oversight-2026-12-15",
+      "eventId": "gl-g20-ai-governance-2026",
+      "title": "G20 divisions over international AI oversight",
+      "summary": "At the Miami G20 summit, US President Donald Trump rejected a broad international AI regulatory regime while leaving open discussions with China about safeguards. British Prime Minister Andy Burnham advocated international safety standards and further talks in 2027. The summit exposed disagreement over the appropriate scope of oversight.",
+      "whyItMatters": "AI rules influence cross-border technology development, economic competition, public safety and the ability to manage shared risks.",
+      "region": "Global",
+      "tags": [
+        "G20",
+        "AI",
+        "United States",
+        "United Kingdom",
+        "China",
+        "regulation"
+      ],
+      "selectionRationale": "Major economies disagree on the governance of a technology with worldwide economic and security consequences.",
+      "evidenceNote": "The UK proposal and US statements are documented positions, not an adopted regulatory agreement. The Guardian article predates the final summit day and anticipates the discussions.",
+      "articles": [
+        {
+          "id": "ai-r",
+          "role": "reference",
+          "headline": "Trump says he’s open to AI guardrail talks but rejects establishing broad global regulation",
+          "url": "https://thebusinessjournal.com/trump-ai-regulation-china-g20-summit/",
+          "publishedAt": "2026-12-15",
+          "publishedPrecision": "date",
+          "genre": "Original Associated Press reporting by Farnoush Amiri and Aamer Madhani",
+          "outlet": {
+            "name": "Associated Press (via The Business Journal)",
+            "domain": "thebusinessjournal.com",
+            "country": "United States",
+            "ownership": "Associated Press (originating newsroom)",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Summit positions and context",
+            "rationale": "Reports Trump's distinction between global regulation and narrower safeguards alongside other leaders' concerns."
+          },
+          "summary": "Trump rejected broad regulation but left open talks with China. The report describes other leaders' concerns and the economic potential of AI noted in the declaration.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-16T07:13:43.758Z",
+            "method": "research-tool",
+            "note": "Readable AP wire body on syndication host; December 15 2:17 PM displayed, timezone not verified; later dinner outcomes not used."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-16T07:13:43.758Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and displayed publication metadata inspected during this session; timestamp records completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ai-a",
+          "role": "contrast_a",
+          "headline": "Trump rejects AI global rules, says U.S., China will decide next steps",
+          "url": "https://globalnews.ca/news/12193333/trump-ai-guardrails-xi-jinping-china-g20/",
+          "publishedAt": "2026-12-15",
+          "publishedPrecision": "date",
+          "genre": "Original reporting by Uday Rana and Alex Boutilier",
+          "outlet": {
+            "name": "Global News",
+            "domain": "globalnews.ca",
+            "country": "Canada",
+            "ownership": "Corus Entertainment",
+            "ownershipGroup": "corus",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "National competitiveness and selective cooperation",
+            "rationale": "Foregrounds Trump's preference for limited cooperation and preserving US technological leadership, while also reporting Canada's different proposal."
+          },
+          "summary": "Trump opposes a broad international regime and envisages discussion with China. Canadian Prime Minister Mark Carney proposes an international board.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-16T07:13:43.758Z",
+            "method": "research-tool",
+            "note": "Readable full article; December 15 12:23 PM, updated 1:13 PM displayed; timezone not verified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-16T07:13:43.758Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and displayed publication metadata inspected during this session; timestamp records completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ai-b",
+          "role": "contrast_b",
+          "headline": "Burnham ramps up warnings on threat of ‘catastrophic’ AI event as he sets out case for G20 deal",
+          "url": "https://www.theguardian.com/world/2026/dec/14/andy-burnham-g20-summit-miami-global-agreement-ai-safety",
+          "publishedAt": "2026-12-14T17:00:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original reporting by Jessica Elgot",
+          "outlet": {
+            "name": "The Guardian",
+            "domain": "theguardian.com",
+            "country": "United Kingdom",
+            "ownership": "Guardian Media Group",
+            "ownershipGroup": "guardian",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "International safety standards",
+            "rationale": "Reports Burnham's case for coordinated safety standards and trust, including his warnings after discussions with technology executives."
+          },
+          "summary": "Burnham advocates international coordination on AI safety and further G20 talks in 2027. His forecasts of catastrophic risk are attributed rather than established.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-16T07:13:43.758Z",
+            "method": "research-tool",
+            "note": "Readable article; first publication December 14 18:00 CET, modified 23:54 CET."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-16T07:13:43.758Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and displayed publication metadata inspected during this session; timestamp records completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Trump publicly left open the possibility of discussing AI safeguards with China.",
+          "sourceIds": [
+            "ai-r",
+            "ai-a"
+          ]
+        },
+        {
+          "text": "Burnham advocated international AI safety cooperation and further talks in 2027.",
+          "sourceIds": [
+            "ai-r",
+            "ai-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should governments pursue broad international safety standards or primarily national and limited-group oversight to preserve competitiveness? Position A: Trump rejects broad regulation, citing the need for US technological leadership, but allows for talks with China. Position B: Burnham advocates international standards, citing risks to public trust and conversations with AI executives. These are attributed political positions, not necessarily newsroom views.",
+          "sourceIds": [
+            "ai-a",
+            "ai-b"
+          ]
+        },
+        {
+          "text": "The reports converge on the possibility of safeguards but establish neither a common regulatory regime nor the predicted effects on competitiveness or safety. A preference for selective cooperation is not a rejection of every safeguard.",
+          "sourceIds": [
+            "ai-r",
+            "ai-a",
+            "ai-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether further international talks will produce common standards.",
+        "Whether US-China discussions will occur or yield enforceable safeguards.",
+        "How different regulatory choices would affect safety and competition."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Burnham warns of potentially catastrophic AI events on a short timescale.",
+          "sourceIds": [
+            "ai-b"
+          ],
+          "reason": "A political risk assessment; the selected reports do not establish its probability or timing."
+        },
+        {
+          "text": "Trump argues broad regulation would undermine US leadership.",
+          "sourceIds": [
+            "ai-a"
+          ],
+          "reason": "A policy judgment about future competitive effects, not a verified outcome."
+        }
+      ]
+    },
+    {
+      "id": "north-korea-nuclear-policy-2026-12-15",
+      "eventId": "as-north-korea-nuclear-deterrence-2026",
+      "title": "North Korea signals revised nuclear buildup as Japan rejects threat rationale",
+      "summary": "North Korean officials indicated that nuclear buildup plans would be reconsidered at a year-end party meeting and linked expansion to US-South Korean deterrence consultations and Japanese military policy. Japan rejected Pyongyang's justification and characterized North Korea's nuclear and missile development as a major danger.",
+      "whyItMatters": "Competing military policies affect nuclear proliferation, regional deterrence and the security of Northeast Asia and its allies.",
+      "region": "East Asia",
+      "tags": [
+        "North Korea",
+        "Japan",
+        "South Korea",
+        "United States",
+        "nuclear policy",
+        "deterrence"
+      ],
+      "selectionRationale": "Nuclear-policy announcements and competing regional threat assessments have direct international security implications.",
+      "evidenceNote": "Official statements document the parties' positions; they do not establish military intentions or the necessity of further buildup. Reuters' December 14 report includes December 15 reporting; only developments corroborated by the same-day sources are used.",
+      "articles": [
+        {
+          "id": "nk-r",
+          "role": "reference",
+          "headline": "North Korea to revise nuclear buildup plans, names Japan as target",
+          "url": "https://www.reuters.com/business/aerospace-defense/north-korea-revise-nuclear-buildup-plans-names-japan-target-2026-12-14/",
+          "publishedAt": "2026-12-14T22:16:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original Reuters reporting by Kyu-Seok Shim with Suzuki Hina and Anton Bridge",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Announcements and regional response",
+            "rationale": "Reports North Korea's announced policy discussions and Japan's response with regional context."
+          },
+          "summary": "Pyongyang signaled a revised nuclear policy at a party meeting; Tokyo rejected North Korea's characterization of its defense posture.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-16T07:13:43.758Z",
+            "method": "research-tool",
+            "note": "Readable Reuters original, initial publication December 14 22:16 UTC, subsequently updated December 15; only corroborated pre-cutoff statements used."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-16T07:13:43.758Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and displayed publication metadata inspected during this session; timestamp records completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "nk-a",
+          "role": "contrast_a",
+          "headline": "(2nd LD) N. Korea cites S. Korea-U.S. nuclear deterrence talks as 'impetus' for nuclear buildup",
+          "url": "https://en.yna.co.kr/view/AEN20261215000752315",
+          "publishedAt": "2026-12-15",
+          "publishedPrecision": "date",
+          "genre": "Original reporting by Woo Jae-yeon",
+          "outlet": {
+            "name": "Yonhap News Agency",
+            "domain": "yna.co.kr",
+            "country": "South Korea",
+            "ownership": "Yonhap News Agency",
+            "ownershipGroup": "yonhap",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Pyongyang's stated deterrence rationale",
+            "rationale": "Reports North Korean official Kim Jong-sik's justification linking allied deterrence talks to further nuclear development."
+          },
+          "summary": "Kim Jong-sik presents US-South Korean consultations and denuclearization objectives as reasons to accelerate nuclear buildup. This is his argument, not Yonhap's endorsement.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-16T07:13:43.758Z",
+            "method": "research-tool",
+            "note": "Readable dated December 15 report; 12:01 displayed for later lead; date precision retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-16T07:13:43.758Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and displayed publication metadata inspected during this session; timestamp records completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "nk-b",
+          "role": "contrast_b",
+          "headline": "Japan rebuffs North Korea's 'key target' threat, says Pyongyang's nuclear, missile programs are bigger danger",
+          "url": "https://biz.heraldcorp.com/article/10970094",
+          "publishedAt": "2026-12-15",
+          "publishedPrecision": "date",
+          "genre": "Original reporting by Na Eun-jung; disclosed AI-assisted translation",
+          "outlet": {
+            "name": "Herald Business",
+            "domain": "heraldcorp.com",
+            "country": "South Korea",
+            "ownership": "Herald Corporation",
+            "ownershipGroup": "herald-corp",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Japanese defensive justification",
+            "rationale": "Foregrounds Japanese Chief Cabinet Secretary Kihara's rejection of North Korean threats and his account of Japanese defense policy."
+          },
+          "summary": "Kihara says Japanese defense policy is intended to protect the population and describes North Korea's nuclear and missile programs as unacceptable.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-16T07:13:43.758Z",
+            "method": "research-tool",
+            "note": "Readable English rendering of original Korean newsroom report; December 15 14:39:58 displayed; timezone not verified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-16T07:13:43.758Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and displayed publication metadata inspected during this session; timestamp records completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "North Korean officials announced that nuclear buildup policy would be discussed at a year-end party meeting.",
+          "sourceIds": [
+            "nk-r",
+            "nk-a"
+          ]
+        },
+        {
+          "text": "Japanese officials publicly rejected the North Korean characterization of Japan's defense policy.",
+          "sourceIds": [
+            "nk-r",
+            "nk-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: which military buildup is a justified defensive response and which increases regional danger? Position A: Kim Jong-sik cites US-South Korean deterrence consultations as grounds for nuclear expansion. Position B: Kihara argues Japan's defense posture is protective and Pyongyang's nuclear and missile development threatens international security. The reporting conveys the officials' positions, not editorial endorsement.",
+          "sourceIds": [
+            "nk-a",
+            "nk-b"
+          ]
+        },
+        {
+          "text": "The reports establish announced policy deliberations and competing statements. Each side cites the other's military activity; neither statement establishes offensive intent or the necessity of escalation. Japan's rebuttal does not establish that all regional security risks have been resolved.",
+          "sourceIds": [
+            "nk-r",
+            "nk-a",
+            "nk-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "What the year-end meeting will decide.",
+        "How other regional governments will respond.",
+        "Whether the announced posture will result in actual changes to nuclear capabilities."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "North Korea says allied consultations justify accelerated nuclear expansion.",
+          "sourceIds": [
+            "nk-a"
+          ],
+          "reason": "The stated rationale is documented, but the necessity of expansion is not independently established."
+        },
+        {
+          "text": "Japan describes its buildup as defensive.",
+          "sourceIds": [
+            "nk-b"
+          ],
+          "reason": "Official statement of purpose; intentions and future consequences are not established solely by that assurance."
+        }
+      ]
+    },
+    {
+      "id": "israel-eu-relations-2026-12-15",
+      "eventId": "me-israel-parliamentary-election-2026",
+      "title": "EU and Israel seek diplomatic reset while proposed sanctions remain under review",
+      "summary": "EU foreign policy chief Kaja Kallas met Israeli Foreign Minister Yair Lapid and described the new government as an opportunity to improve relations. Prime Minister Gadi Eisenkot sought the removal of proposed EU measures, while European officials continued to review a proposed research-programme restriction and called for concrete action on outstanding issues.",
+      "whyItMatters": "The relationship affects European leverage, regional diplomacy, humanitarian policy and research cooperation.",
+      "region": "Middle East and Europe",
+      "tags": [
+        "Israel",
+        "European Union",
+        "Kallas",
+        "Eisenkot",
+        "Lapid",
+        "sanctions",
+        "Gaza"
+      ],
+      "selectionRationale": "A consequential change in diplomatic engagement following the Israeli government transition, with concrete policy disagreements.",
+      "evidenceNote": "A reported freeze and a formal withdrawal are not equivalent. The proposed Horizon restriction had not been adopted. The discussion does not establish that sanctions have been lifted.",
+      "articles": [
+        {
+          "id": "il-r",
+          "role": "reference",
+          "headline": "EU foreign policy chief visits Israel, sees a chance to improve relations",
+          "url": "https://www.investing.com/news/world-news/eu-foreign-policy-chief-visits-israel-sees-a-chance-to-improve-relations-5087063",
+          "publishedAt": "2026-12-15",
+          "publishedPrecision": "date",
+          "genre": "Original Reuters reporting by Pesha Magid and Lili Bayer",
+          "outlet": {
+            "name": "Reuters (via Investing.com)",
+            "domain": "investing.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters (originating newsroom)",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Diplomatic meetings and priorities",
+            "rationale": "Reports the reset opportunity and the EU's outstanding policy concerns."
+          },
+          "summary": "Kallas met Lapid and identified an opportunity to improve ties, while emphasizing Gaza, settler violence and humanitarian and financial issues.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-16T07:13:43.758Z",
+            "method": "research-tool",
+            "note": "Readable Reuters wire body; December 15 06:32 AM, updated 06:36 AM displayed, timezone not verified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-16T07:13:43.758Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and displayed publication metadata inspected during this session; timestamp records completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "il-a",
+          "role": "contrast_a",
+          "headline": "EU foreign policy chief says new government opens door to resetting Israel-Europe ties",
+          "url": "https://www.timesofisrael.com/eu-foreign-policy-chief-says-new-government-opens-door-to-resetting-israel-europe-ties/",
+          "publishedAt": "2026-12-15",
+          "publishedPrecision": "date",
+          "genre": "Original reporting by Lazar Berman and Times of Israel staff",
+          "outlet": {
+            "name": "The Times of Israel",
+            "domain": "timesofisrael.com",
+            "country": "Israel",
+            "ownership": "Times of Israel",
+            "ownershipGroup": "times-of-israel",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Israeli request to remove proposed restrictions",
+            "rationale": "Reports the new government's request that EU measures be dropped and the opportunity to rebuild trust."
+          },
+          "summary": "Eisenkot sought removal of proposed sanctions; Lapid pledged to address concerns. A reported suspension of the Horizon proposal is attributed to Channel 12 rather than independently confirmed.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-16T07:13:43.758Z",
+            "method": "research-tool",
+            "note": "Readable article dated December 15, 4:51 PM displayed; date precision retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-16T07:13:43.758Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and displayed publication metadata inspected during this session; timestamp records completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "il-b",
+          "role": "contrast_b",
+          "headline": "EU reviews plan to suspend Israeli start-ups from research programme as reset takes first steps",
+          "url": "https://www.euronews.com/2026/12/15/eu-reviews-plan-to-suspend-israeli-start-ups-from-research-programme-as-reset-takes-first-",
+          "publishedAt": "2026-12-15T16:41:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original reporting by Luca Bertuzzi",
+          "outlet": {
+            "name": "Euronews",
+            "domain": "euronews.com",
+            "country": "France",
+            "ownership": "Euronews",
+            "ownershipGroup": "euronews",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Review pending concrete policy changes",
+            "rationale": "Reports Brussels' continuing review and concrete conditions for improved relations rather than a completed withdrawal."
+          },
+          "summary": "An EU official confirms continuing discussion of the proposed research restriction, as the EU tests the new government's actions on outstanding concerns.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-16T07:13:43.758Z",
+            "method": "research-tool",
+            "note": "Readable December 15 article with 17:41 GMT+1 timestamp; no later outcome used."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-16T07:13:43.758Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and displayed publication metadata inspected during this session; timestamp records completion of source checks, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Kallas met Lapid and described the new government as an opportunity to improve EU-Israel ties.",
+          "sourceIds": [
+            "il-r",
+            "il-a",
+            "il-b"
+          ]
+        },
+        {
+          "text": "The Israeli government sought removal of proposed EU restrictions.",
+          "sourceIds": [
+            "il-a",
+            "il-b"
+          ]
+        },
+        {
+          "text": "Addressing settler violence was among the concerns raised in the reset discussions.",
+          "sourceIds": [
+            "il-r",
+            "il-a",
+            "il-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should a change in Israeli leadership be sufficient to remove proposed EU measures now, or should they remain under review until concrete policy changes? Position A: Eisenkot asks for the proposals to be dropped as relations are rebuilt; Lapid pledges action. Position B: European officials continue reviewing the proposal and Kallas identifies concrete policy priorities. These are reported positions, not newsroom endorsements.",
+          "sourceIds": [
+            "il-a",
+            "il-b"
+          ]
+        },
+        {
+          "text": "The accounts converge on an opportunity for better relations. The Horizon restriction was proposed, not adopted; a reported freeze and a formal withdrawal are different statuses, not necessarily contradictory accounts. The evidence establishes discussions and intentions, not implementation or their effects.",
+          "sourceIds": [
+            "il-r",
+            "il-a",
+            "il-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether the EU will formally withdraw proposed measures.",
+        "Whether Israeli commitments lead to concrete policy changes.",
+        "Whether improved diplomatic ties will translate into humanitarian and research outcomes."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Channel 12 reportedly indicated a freeze of the proposed Horizon restriction.",
+          "sourceIds": [
+            "il-a"
+          ],
+          "reason": "The report is attributed, not independently established as a formal EU decision."
+        },
+        {
+          "text": "The new government's commitments will rebuild trust and improve conditions.",
+          "sourceIds": [
+            "il-a",
+            "il-b"
+          ],
+          "reason": "The outcomes of announced commitments remain uncertain."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "In a post reproduced by contemporaneous Times of Israel coverage rather than observed directly on X, former foreign minister Gideon Sa'ar portrays welcoming Kaja Kallas as diplomatic weakness, citing his opposition to EU sanctions. This is one opposition politician's public framing, not evidence of future concessions or wider public opinion.",
+        "examples": [
+          "https://x.com/gidonsaar/status/2132778700588347799"
+        ]
+      }
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-16T07:13:43.758Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Source checks completed 2026-12-16T07:13:43.758Z. Nine readable original article bodies or independently originated syndicated copies inspected, three ownership groups per story. AP Local10 access failed; readable AP Business Journal replacement used. Late Yahoo update excluded. Reuters North Korea original publication Dec 14 22:16 UTC and Dec 15 update, only pre-cutoff corroborated content retained; other date-only precision where original clock or timezone uncertain. No historical capture or fingerprint claimed. Existing Israel transition event ID reused; new IDs assigned for G20 AI governance and North Korean nuclear policy after archive inspection. X observation completed 2026-12-16T07:13:43.758Z; native public search for G20 AI, DPRK/Japan nuclear policy and Israel/Kallas returned access error. AI: wider searches for Burnham, Trump, guardrails, G20, RapidResponse47, Dec 14–16; direct https://x.com/RapidResponse47/status/2132876231322333273 inaccessible; News4U reproduction https://news4u.ai/briefings/ais_ec013bde1a701acfc7d4544eedaba61b inaccessible; Meaww published Dec 16 after cutoff; Techmeme current snapshot Dec 16 2am ET, pre-cutoff snapshot inaccessible; https://www.advanceintelligence.ai/2026-12-15 scan Dec 15 9:30pm ET after cutoff; https://marketbrief.now/geopolitics/trump-rejects-global-ai-regulation-will-discuss-guardrails-with-xi-742e400e displayed inconsistent chronology, pre-cutoff reproduction not established. Anonymous forum reproduction excluded, no eligible content established. DPRK: wider searches for North Korea, Japan, Kim Jong Sik, Kihara, DPRK, nuclear and X posts Dec 14–15 yielded predominantly wire reports without exact status URLs and attributable reproduced post content; no eligible discourse established. Israel: wider search for Kallas, Lapid, Eisenkot, Sa'ar, EU sanctions; direct https://x.com/gidonsaar/status/2132778700588347799 inaccessible, reproduced with substantive attributed text in https://www.timesofisrael.com/eu-foreign-policy-chief-says-new-government-opens-door-to-resetting-israel-europe-ties/ dated Dec 15 4:51pm; Snowflake 2026-12-15T10:04:01.989Z (11:04 Paris), retained. https://x.com/Osint613/status/2132765433488974163 direct access failed, decoded 2026-12-15T09:11:18.866Z (10:11 Paris); reproduced meeting notice, not selected as it adds no meaningful framing. No historical trend or volume signal found for any story, attention omitted independently; not evidence of low attention. Reproductions are present-day retrievals of dated pages, not immutable historical captures; undetected edits possible. X not used to establish news facts. Local repository access failed DNS resolution; schema and semantic checks before commit, full validation required through CI."
+  }
+}
