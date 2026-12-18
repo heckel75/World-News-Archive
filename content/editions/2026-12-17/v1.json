@@ -1,0 +1,589 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-17",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-17T22:59:59Z",
+  "recordedAt": "2026-12-18T07:55:00.871Z",
+  "kind": "daily",
+  "selectionSummary": "Selected three distinct developments for cross-border consequences, breadth of independent coverage and lasting institutional significance: Ukraine's diplomatic and security divide, EU digital-platform enforcement, and the Philippine constitutional succession crisis. Considered continuing Hormuz claims, other European decisions and ICC Venezuela warrants; selection is editorial, not an objective ranking. Repeated and unverified claims about maritime incidents did not displace the documented developments.",
+  "snapshot": {
+    "summary": "European security coordination, a global-platform enforcement precedent and an impeachment judgment illustrate disputes over the justification and effectiveness of institutional action.",
+    "connections": [
+      "Public statements about intent, regulatory findings and impeachment judgments require different kinds of evidence.",
+      "In each case the practical consequences depend on subsequent negotiations, compliance or legal and political processes."
+    ],
+    "uncertainties": [
+      "Whether diplomacy produces a durable Ukraine ceasefire.",
+      "Whether the TikTok remedy or appeal changes platform design.",
+      "Whether the Philippine judgment faces legal challenge and how leadership succession proceeds."
+    ]
+  },
+  "stories": [
+    {
+      "id": "ukraine-brussels-peace-dispute-2026-12-17",
+      "eventId": "eu-russia-ukraine-war-2022",
+      "title": "EU leaders rally behind Ukraine as Zelenskyy challenges Trump's peace assessment",
+      "summary": "European Commission and Council leaders met Volodymyr Zelenskyy in Brussels on Thursday, announcing closer defence-industrial cooperation and progress on accession negotiations. Zelenskyy rejected Donald Trump's suggestion that Kyiv is unwilling to negotiate, proposing a monitored ceasefire and direct talks with European involvement.",
+      "whyItMatters": "The divergence between Washington and European partners affects Ukraine's security, future assistance and the prospects for a durable settlement to Russia's invasion.",
+      "region": "Europe",
+      "tags": [
+        "Ukraine",
+        "Russia",
+        "European Union",
+        "United States",
+        "diplomacy",
+        "ceasefire",
+        "security"
+      ],
+      "selectionRationale": "Continuing major war, immediate alliance-level decisions and broad independent coverage with lasting international security consequences.",
+      "evidenceNote": "The Brussels meeting and cooperation announcements are described in AP; the contrasting articles address the negotiating dispute, including the previous day's interview. The stated €45 billion in additional funding was a possibility, not a final appropriation. A declaration of willingness does not settle private intent.",
+      "articles": [
+        {
+          "id": "uk-r",
+          "role": "reference",
+          "headline": "European Union leaders rally behind Zelenskyy as the US moves closer to Putin",
+          "url": "https://www.itv.com/news/2026-12-17/zelenskyy-welcomed-in-brussels-as-eu-shows-support-tensions-with-trump",
+          "publishedAt": "2026-12-17",
+          "genre": "Associated Press original wire reporting, hosted by ITV",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Associated Press (via ITV News)",
+            "domain": "itv.com",
+            "country": "United States",
+            "ownership": "Associated Press (originating newsroom)",
+            "ownershipGroup": "ap",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Brussels diplomacy and war context",
+            "rationale": "Connects EU support, accession and defence cooperation with the dispute over negotiating willingness and continuing war."
+          },
+          "summary": "Reports the meeting with EU leaders, announced cooperation, proposed funding, Trump's criticism and Zelenskyy's rebuttal. Distinguishes limited diplomatic progress from unresolved territorial demands.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-18T07:55:00.871Z",
+            "method": "research-tool",
+            "note": "Readable AP article credited as wire reporting; ITV date 17 December 10:45 am, timezone not expressly stated."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-18T07:55:00.871Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and displayed publication metadata inspected during this run; current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-a",
+          "role": "contrast_a",
+          "headline": "Trump says his 'gut' tells him Zelenskyy doesn't want deal to end war but Putin does",
+          "url": "https://www.euronews.com/2026/12/16/trump-says-his-gut-tells-him-zelenskyy-doesnt-want-deal-to-end-war-but-putin-does",
+          "publishedAt": "2026-12-16T06:19:00Z",
+          "genre": "Original reporting by Gavin Blackburn",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "Euronews",
+            "domain": "euronews.com",
+            "country": "France",
+            "ownership": "Euronews (originating newsroom)",
+            "ownershipGroup": "euronews",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Trump's assessment of willingness",
+            "rationale": "Foregrounds Trump's personal assessment that Putin is more willing than Zelenskyy to reach a deal; reports his own qualification and European disagreement."
+          },
+          "summary": "Trump attributes the absence of a peace deal partly to Kyiv's reluctance, while acknowledging uncertainty about his own judgment. The report includes limited diplomatic progress and European reactions.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-18T07:55:00.871Z",
+            "method": "research-tool",
+            "note": "Readable; first published 16 December 07:19 GMT+1, same-day update shown."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-18T07:55:00.871Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and displayed publication metadata inspected during this run; current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-b",
+          "role": "contrast_b",
+          "headline": "'These are dangerous signals' — Zelensky slams Trump for saying Kyiv doesn't want peace",
+          "url": "https://kyivindependent.com/these-are-dangerous-signals-zelensky-slams-trump-for-saying-kyiv-doesnt-want-peace/",
+          "publishedAt": "2026-12-17",
+          "genre": "Original reporting by Lachlan Hyatt",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "The Kyiv Independent",
+            "domain": "kyivindependent.com",
+            "country": "Ukraine",
+            "ownership": "The Kyiv Independent (originating newsroom)",
+            "ownershipGroup": "kyiv-independent",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Kyiv's rebuttal and conditional ceasefire",
+            "rationale": "Explains Zelenskyy's counterargument and his stated negotiating proposals rather than adopting Trump's assessment."
+          },
+          "summary": "Zelenskyy proposes talks involving Putin, Trump and European partners and a ceasefire along existing lines before broader negotiations. He criticizes pressure on Ukraine and seeks monitoring and security guarantees.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-18T07:55:00.871Z",
+            "method": "research-tool",
+            "note": "Readable; 17 December 05:17 am displayed, timezone not expressly stated."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-18T07:55:00.871Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and displayed publication metadata inspected during this run; current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Trump publicly expressed the belief that Putin wants a deal but Zelenskyy does not; the statement was a personal assessment, not demonstrated fact.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Zelenskyy publicly rejected Trump's characterization in a French television interview and expressed willingness to pursue a ceasefire and talks.",
+          "sourceIds": [
+            "uk-r",
+            "uk-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: is Kyiv's lack of willingness a barrier to peace, or is Kyiv willing to negotiate but unwilling to accept a settlement at its own expense without security guarantees? Position A: Trump says his personal judgment favors Putin's willingness and doubts Zelenskyy's, while acknowledging he could be wrong. Position B: Zelenskyy says the accusation misrepresents Ukraine, cites his proposal for direct or trilateral talks with European participation and a ceasefire along current lines, and stresses guarantees against renewed fighting. These are attributed positions, not newsroom endorsements.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "The reports agree on the exchange of statements and on the absence of a permanent settlement. Public offers and temporary cooperation provide observable evidence of limited engagement, not proof of either leader's private intentions or willingness to accept the other's territorial demands. Russia launched the full-scale invasion; the disagreement does not alter that fact.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether proposed holiday ceasefires will be implemented and extended.",
+        "Whether the parties will agree on territory, monitoring and security guarantees.",
+        "Whether proposed additional EU funding and accession steps will be implemented."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Trump assesses Putin as willing and Zelenskyy as unwilling to reach a deal.",
+          "reason": "His expressed personal impression does not establish private intentions.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a"
+          ]
+        },
+        {
+          "text": "Zelenskyy argues that Washington finds it easier to press Ukraine into concessions than Russia.",
+          "reason": "An attributed interpretation of American motives, not independently established.",
+          "sourceIds": [
+            "uk-b"
+          ]
+        }
+      ],
+      "xDiscourse": {
+        "summary": "In posts reproduced in contemporaneous La Dépêche and Observador coverage rather than observed directly on X, Zelenskyy foregrounds Ukraine's EU accession progress, while NATO Secretary General Mark Rutte emphasizes sustained military support and a diplomatic path to lasting peace. The sampled officials' messages converge on continued European support, not a measure of public opinion or proof of negotiating intentions.",
+        "examples": [
+          "https://x.com/ZelenskyyUa/status/2133511628196905200",
+          "https://x.com/SecGenNATO/status/2133568803573264881"
+        ]
+      }
+    },
+    {
+      "id": "eu-tiktok-dsa-fine-2026-12-17",
+      "eventId": "eu-tiktok-dsa-addictive-design-2026",
+      "title": "EU fines TikTok €1.91 billion over platform design; company vows challenge",
+      "summary": "The European Commission imposed its largest Digital Services Act fine to date on TikTok, finding deficiencies in its assessment and mitigation of risks associated with compulsive use. It ordered changes to platform features and a remedial action plan by May 2027. TikTok disputed the decision and said it would appeal.",
+      "whyItMatters": "The decision sets a major precedent for the regulation of global social media design, children's online safety, and the relationship between platform business models and public health.",
+      "region": "Europe / global technology",
+      "tags": [
+        "European Union",
+        "TikTok",
+        "ByteDance",
+        "Digital Services Act",
+        "technology",
+        "children",
+        "regulation"
+      ],
+      "selectionRationale": "A binding regulatory action affecting a major international platform and a precedent for digital safety enforcement across jurisdictions.",
+      "evidenceNote": "The Commission's finding and the announced appeal are established. The studies and usage figures cited by the regulator are reported evidence, not an independent clinical assessment by the selected newsrooms. Full underlying decision and evidence were not independently reviewed.",
+      "articles": [
+        {
+          "id": "tt-r",
+          "role": "reference",
+          "headline": "TikTok fined record $2 billion by EU over harmful addictive designs",
+          "url": "https://www.investing.com/news/stock-market-news/tiktok-fined-191-billion-by-eu-over-harmful-addictive-designs-5092157",
+          "publishedAt": "2026-12-17",
+          "genre": "Original Reuters reporting by Inti Landauro and Foo Yun Chee",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Reuters (via Investing.com)",
+            "domain": "investing.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters (originating newsroom)",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Enforcement decision and consequences",
+            "rationale": "Reports the fine, compliance timetable, possible further sanctions, EU reasoning and company's announced legal challenge."
+          },
+          "summary": "The Commission imposes a €1.91 billion penalty and requires effective changes to design features. TikTok contests the reasoning and intends to appeal; additional enforcement proceedings remain possible.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-18T07:55:00.871Z",
+            "method": "research-tool",
+            "note": "Readable Reuters wire; published Dec 17 06:10 AM and updated 02:24 PM on host, timezone not expressly stated."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-18T07:55:00.871Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and displayed publication metadata inspected during this run; current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "tt-a",
+          "role": "contrast_a",
+          "headline": "EU fines TikTok 1.9 bn euros for 'harmful impact' on users",
+          "url": "https://www.afp.com/en/eu-fines-tiktok-19-bn-euros-harmful-impact-users",
+          "publishedAt": "2026-12-17",
+          "genre": "Original AFP wire reporting",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Agence France-Presse",
+            "domain": "afp.com",
+            "country": "France",
+            "ownership": "Agence France-Presse (originating newsroom)",
+            "ownershipGroup": "afp",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Regulator's risk and mitigation rationale",
+            "rationale": "Foregrounds the Commission's evidence of excessive use and research linking it to adverse effects, as well as alleged deficiencies in TikTok's remedial proposals."
+          },
+          "summary": "The regulator argues that risk assessment and mitigation were inadequate and cites patterns of heavy use and studies on well-being. TikTok disputes the decision. The report places the fine in a wider enforcement context.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-18T07:55:00.871Z",
+            "method": "research-tool",
+            "note": "Readable AFP article dated 17 December 12:12; timezone not expressly stated."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-18T07:55:00.871Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and displayed publication metadata inspected during this run; current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "tt-b",
+          "role": "contrast_b",
+          "headline": "EU fines TikTok €1.91 billion and orders overhaul of addictive features",
+          "url": "https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features",
+          "publishedAt": "2026-12-17T11:50:00Z",
+          "genre": "Original reporting by Jonathan Benton",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "Euronews",
+            "domain": "euronews.com",
+            "country": "France",
+            "ownership": "Euronews (originating newsroom)",
+            "ownershipGroup": "euronews",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Platform's evidence and adequacy challenge",
+            "rationale": "Includes the company's substantive objections to the regulator's interpretation and its account of risk assessments, usage controls and proposed remedies, alongside the Commission's case."
+          },
+          "summary": "TikTok disputes the assessment of risks and the measurement of harms, points to existing user and parental controls and says the Commission rejected its proposals for political rather than evidentiary reasons. The article also describes the regulator's order.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-18T07:55:00.871Z",
+            "method": "research-tool",
+            "note": "Readable; first published Dec 17 12:50 GMT+1, updated 12:55 GMT+1."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-18T07:55:00.871Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and displayed publication metadata inspected during this run; current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "The European Commission imposed a €1.91 billion fine on TikTok under the Digital Services Act and ordered design changes.",
+          "sourceIds": [
+            "tt-r",
+            "tt-a",
+            "tt-b"
+          ]
+        },
+        {
+          "text": "TikTok publicly rejected the decision and said it would challenge it in court.",
+          "sourceIds": [
+            "tt-r",
+            "tt-a",
+            "tt-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: do TikTok's design risks and insufficient mitigation warrant the EU's sanction and redesign order, or did the Commission disregard adequate controls and rely on a flawed assessment? Position A: the Commission says TikTok inadequately assessed and mitigated the risks of compulsive use; it cites usage patterns and research on sleep and attention and says proposed changes were insufficient. Position B: TikTok argues that it assessed risk, already has usage limits, nighttime reminders and parental controls, and offered meaningful changes; it disputes the interpretation of usage as harm and calls the decision political. Both articles report the competing positions; neither position is assigned to the newsroom.",
+          "sourceIds": [
+            "tt-a",
+            "tt-b"
+          ]
+        },
+        {
+          "text": "The regulator's legal decision and the company's disagreement are documented. Heavy use and research cited by the regulator support investigating risk but do not by themselves establish the magnitude of causal harm for every user. The existence of controls does not establish their effectiveness. The penalty stands as an enforcement decision subject to legal challenge, not a final adjudication of every disputed scientific claim.",
+          "sourceIds": [
+            "tt-r",
+            "tt-a",
+            "tt-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether an appeal will overturn or modify the decision.",
+        "What practical changes the company will propose and how the Commission will assess them.",
+        "Whether changes will reduce harmful use and whether comparable platforms will face similar sanctions."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "The Commission says the design and insufficient risk mitigation cause or reinforce excessive and compulsive use.",
+          "reason": "Reported regulator finding and cited research, not a separate independent causal evaluation of individual users.",
+          "sourceIds": [
+            "tt-r",
+            "tt-a",
+            "tt-b"
+          ]
+        },
+        {
+          "text": "TikTok claims the decision was political rather than evidence-based.",
+          "reason": "The company disputes the findings; improper political motivation is not independently established.",
+          "sourceIds": [
+            "tt-r",
+            "tt-a",
+            "tt-b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "philippines-duterte-impeachment-verdict-2026-12-17",
+      "eventId": "as-philippines-sara-duterte-impeachment-2026",
+      "title": "Philippine Senate removes Vice President Sara Duterte after impeachment trial",
+      "summary": "The Philippine Senate voted 15 to 4 to convict Vice President Sara Duterte on an unexplained-wealth impeachment charge, with one senator declining to vote on guilt and calling for a mistrial. The judgment removed her from office and barred her from public office for life, disrupting her plans to seek the presidency in 2028.",
+      "whyItMatters": "The verdict changes the succession landscape in a major Southeast Asian democracy and US treaty ally, with potential implications for its long-term regional security and foreign policy.",
+      "region": "Southeast Asia",
+      "tags": [
+        "Philippines",
+        "Sara Duterte",
+        "impeachment",
+        "Senate",
+        "accountability",
+        "elections"
+      ],
+      "selectionRationale": "A decisive constitutional and political development with widespread independent coverage and lasting consequences for leadership in a strategically important country.",
+      "evidenceNote": "The Senate judgment is distinct from a criminal conviction. Reporting establishes the verdict and arguments presented in the trial, not independent verification of every financial allegation or the accuracy of the forensic calculations.",
+      "articles": [
+        {
+          "id": "ph-r",
+          "role": "reference",
+          "headline": "Philippine senators remove Vice President Sara Duterte from office over unexplained wealth",
+          "url": "https://www.khaosodenglish.com/news/international/2026/12/17/philippine-senators-remove-vice-president-sara-duterte-from-office-over-unexplained-wealth/",
+          "publishedAt": "2026-12-17",
+          "genre": "Original Associated Press wire reporting",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Associated Press (via Khaosod English)",
+            "domain": "khaosodenglish.com",
+            "country": "United States",
+            "ownership": "Associated Press (originating newsroom)",
+            "ownershipGroup": "ap",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Verdict and political consequences",
+            "rationale": "Reports the vote, removal, disqualification, allegations, trial evidence and defense objections."
+          },
+          "summary": "The Senate convicts Duterte on the remaining impeachment charge and imposes removal and lifetime disqualification. The report explains the political consequences, prosecution evidence and defense objections.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-18T07:55:00.871Z",
+            "method": "research-tool",
+            "note": "Readable AP credited wire; 17 December 18:42 shown by host, timezone not explicitly displayed."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-18T07:55:00.871Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and displayed publication metadata inspected during this run; current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ph-a",
+          "role": "contrast_a",
+          "headline": "Tito Sotto's vote: Sara Duterte guilty",
+          "url": "https://www.gmanetwork.com/news/topstories/nation/1012964/tito-sotto-s-vote-sara-duterte-guilty/story/?just_in=",
+          "publishedAt": "2026-12-17",
+          "genre": "Original reporting by Lyjah Tiffany Bonzo",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "GMA News",
+            "domain": "gmanetwork.com",
+            "country": "Philippines",
+            "ownership": "GMA Network",
+            "ownershipGroup": "gma",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Evidence for impeachment conviction",
+            "rationale": "Reports Senator Tito Sotto's reasoning for conviction, citing financial records and the defense's response, as his position."
+          },
+          "summary": "Sotto considers discrepancies in financial disclosures, testimony and documentary evidence sufficient for conviction. He argues constitutional accountability applies regardless of electoral mandate or office.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-18T07:55:00.871Z",
+            "method": "research-tool",
+            "note": "Readable; 17 December 4:25 PM displayed, timezone not explicit."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-18T07:55:00.871Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and displayed publication metadata inspected during this run; current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ph-b",
+          "role": "contrast_b",
+          "headline": "Duterte lawyer says prosecution promised evidence, but delivered 'campaign built on noise, personal attacks'",
+          "url": "https://www.abs-cbn.com/news/nation/2026/12/16/duterte-lawyer-prosecution-delivered-campaign-built-on-noise-personal-attacks-1641",
+          "publishedAt": "2026-12-16T08:41:00Z",
+          "genre": "Original reporting by Rowegie Abanto",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "ABS-CBN News",
+            "domain": "abs-cbn.com",
+            "country": "Philippines",
+            "ownership": "ABS-CBN Corporation",
+            "ownershipGroup": "abs-cbn",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Defense challenge to evidentiary sufficiency",
+            "rationale": "Foregrounds defense counsel's argument for acquittal and specific criticism of the forensic analysis; also reports prosecution's closing argument."
+          },
+          "summary": "Lead counsel Sheila Sison argues the prosecution did not meet its burden, challenges the financial analyst's calculations and asks the Senate to acquit. The prosecution argues the defense failed to rebut its evidence.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-18T07:55:00.871Z",
+            "method": "research-tool",
+            "note": "Readable; first published 16 December 4:41 PM PHT, updated 6:57 PM PHT."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-18T07:55:00.871Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and displayed publication metadata inspected during this run; current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "The remaining impeachment case concerned alleged unexplained wealth of about 817 million pesos, asset disclosures and business interests; the sum is an allegation, not independently established by the reporting.",
+          "sourceIds": [
+            "ph-r",
+            "ph-a",
+            "ph-b"
+          ]
+        },
+        {
+          "text": "Duterte's defense challenged the sufficiency of the prosecution's financial evidence and denied wrongdoing.",
+          "sourceIds": [
+            "ph-r",
+            "ph-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: did the financial evidence justify conviction for unexplained wealth and breach of public trust, or was it insufficient to satisfy the prosecution's burden? Position A: Senator-judge Tito Sotto voted to convict, citing discrepancies between asset disclosures and documentary evidence from financial and tax sources; he considered the defense's rebuttal inadequate. Position B: defense counsel Sheila Sison urged acquittal, disputed the forensic analyst's calculations as inflated and argued that weaknesses in the defense cannot substitute for clear proof by the prosecution. These are the parties' stated arguments, not the newsrooms' own judgments.",
+          "sourceIds": [
+            "ph-a",
+            "ph-b"
+          ]
+        },
+        {
+          "text": "The Senate reached a conviction and imposed removal and disqualification. The reports establish the institutional judgment and competing evidentiary arguments, but do not independently audit the financial records or establish criminal guilt. The defense's objection does not negate the Senate judgment, and the judgment does not prove every individual claim by prosecutors.",
+          "sourceIds": [
+            "ph-r",
+            "ph-a",
+            "ph-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether and how the verdict or disqualification will be challenged.",
+        "Who will succeed Duterte as vice president and how the 2028 political field will change.",
+        "Whether separate legal proceedings will arise from the financial allegations."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Prosecutors allege Duterte amassed roughly 817 million pesos in unexplained wealth.",
+          "reason": "The figure is disputed by defense counsel; underlying financial data and calculations were not independently audited for this edition.",
+          "sourceIds": [
+            "ph-r",
+            "ph-a",
+            "ph-b"
+          ]
+        },
+        {
+          "text": "Defense counsel alleges the forensic analysis inflated the figures and the prosecution relied on insufficient evidence.",
+          "reason": "An adversarial argument, not an independently verified recalculation.",
+          "sourceIds": [
+            "ph-b"
+          ]
+        }
+      ],
+      "xDiscourse": {
+        "summary": "In posts reproduced in contemporaneous TV5 News and IBTimes UK coverage, rather than observed directly on X, TV5 News foregrounds the formal voting threshold for conviction while GMA News emphasizes the recorded vote and outcome. These local-media announcements converge on the procedural verdict and do not establish audience reaction or the merits of the case.",
+        "examples": [
+          "https://x.com/TV5NewsPH/status/2133493637921325180",
+          "https://x.com/gmanews/status/2133498515913670842"
+        ]
+      }
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-18T07:55:00.871Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Source inspection completed 2026-12-18T07:55:00.871Z. Nine actual readable article bodies and displayed original dates, news genre and originating newsrooms checked. AP via ITV and Khaosod English and Reuters via Investing.com retained as readable wire versions, not counted as additional newsrooms; direct or alternative leads lacking access or complete metadata were excluded. Dates only where clock/timezone not verified; known GMT+1/PHT converted to UTC. Reuters host displays a later same-day update; no post-cutoff development knowingly incorporated. No immutable historical snapshot or fingerprint established. Ukraine event ID reused; repository searches for Sara Duterte and TikTok returned no matches, so two specific event IDs assigned. X observation completed 2026-12-18T07:55:00.871Z. Native X public search combining Ukraine/Brussels, TikTok/DSA and Duterte/impeachment failed with an access error; no repeat of the blocked search. Wider Ukraine queries included Zelenskyy, Brussels, EU accession, Trump peace talks, NATO, and X/Twitter across Dec 16–18. Direct original URLs https://x.com/ZelenskyyUa/status/2133511628196905200 and https://x.com/SecGenNATO/status/2133568803573264881 inaccessible. La Dépêche https://www.ladepeche.fr/2026/12/17/direct-guerre-en-ukraine-face-aux-critiques-de-volodymyr-zelensky-washington-dement-toute-pression-territoriale-et-affirme-vouloir-aider-a-trouver-un-13707817.php published Dec 17 08:26, updated 22:30 local France, entry 11:44 reproduces Zelenskyy post decoded 2026-12-17T10:36:25.548Z (11:36 Paris). Excluded its Dec 16 post https://x.com/ZelenskyyUa/status/2133271974373638256 decoded 2026-12-16T18:44:07.624Z. Observador https://observador.pt/2026/12/17/rutte-sauda-cessar-fogos-de-natal-e-ano-novo-na-ucrania-apos-encontro-com-zelensky-na-nato/ dated Dec 17 17:15 with no later update displayed, reproduces Rutte post decoded 2026-12-17T14:23:37.220Z (15:23 Paris). Additional Zelenskyy NATO post https://x.com/ZelenskyyUa/status/2133564075661464016 decoded 14:04:49.998Z, direct access failed, not selected due to overlap. NewsMobile reproduction inaccessible; Reddit lead inaccessible; Guardian lead lacked exact status. TikTok: wider searches for TikTok, DSA, EU fine, DigitalEU, Virkkunen, addictive design and X/Twitter across Dec 16–18; TheCable and Techmeme lead inaccessible, https://x.com/DigitalEU/status/2133522395776360582 inaccessible directly and decoded 2026-12-17T11:19:12.739Z (12:19 Paris), but linked article lacked sufficient exact post content and verified clock; Archynewsy page had social links but only updated date and unresolved chronology, excluded; Bluesky result not X, Dec 18 Gatekeepers lead after cutoff. No eligible substantive discourse observation for TikTok. Philippines: wider searches for Sara Duterte, Senate impeachment, verdict, Sotto, defense, TV5 and GMA with X/Twitter on Dec 16–18; TV5 https://news.tv5.com.ph/national/read/breaking-senate-ousts-vp-sara-duterte dated Dec 17 17:25 updated 18:32 (display clock Philippines, even UTC within cutoff) reproduces exact https://x.com/TV5NewsPH/status/2133493637921325180, decoded 2026-12-17T09:24:56.332Z (10:24 Paris); direct status inaccessible. IBTimes UK https://www.ibtimes.co.uk/sara-duterte-impeachment-conviction-2028-presidential-run-1839332 published Dec 17 13:36 GMT reproduces https://x.com/gmanews/status/2133498515913670842, decoded 2026-12-17T09:44:19.336Z (10:44 Paris); direct status inaccessible. Gulf News lead lacked observable substantive reproduction. Retained two local-media posts only for narrow procedural framing; no video independently viewed. No historic trend/volume measurement found for any story, xAttention omitted independently. No X content used for news facts; present retrieval of dated reproductions is not an immutable capture, and undetected edits remain possible. Schema checker and manual semantic checks before publication; native URL unavailable in connector environment, full validator and build to be verified by repository CI."
+  }
+}
