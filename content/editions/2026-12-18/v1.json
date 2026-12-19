@@ -1,0 +1,613 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-18",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-18T22:59:59Z",
+  "recordedAt": "2026-12-19T07:50:25.982Z",
+  "kind": "daily",
+  "selectionSummary": "Selected three distinct developments for cross-border consequences, breadth of independent coverage and lasting significance: a major Japanese security-policy revision, international talks on disrupted maritime commerce, and renewed fighting amid proposed Ukraine holiday ceasefires. Ranking is editorial, not objective.",
+  "snapshot": {
+    "summary": "Security policy and international cooperation face competing interpretations of defensive necessity, responsibility for disrupted commerce and the military significance of disputed infrastructure.",
+    "connections": [
+      "All three stories involve contested security rationales with consequences beyond national borders.",
+      "Government assertions require separate assessment from documented decisions, meetings and disruptions."
+    ],
+    "uncertainties": [
+      "Implementation of Japan's defense strategy and regional responses.",
+      "Whether maritime diplomacy can produce a durable reduction in shipping disruptions.",
+      "Whether the Ukraine holiday pauses will take effect and become a broader ceasefire."
+    ]
+  },
+  "stories": [
+    {
+      "id": "japan-defense-strategy-2026-12-18",
+      "eventId": "as-japan-defense-strategy-2026",
+      "title": "Japan approves expanded defense strategy as China objects",
+      "summary": "Japan's cabinet approved revised security and defense documents that prepare industry and civilian society for prolonged conflict. The five-year defense program envisages 66.3 trillion yen. Beijing protested the expansion as a departure from Japan's defense-oriented policy.",
+      "whyItMatters": "The strategy changes security planning in a major Asian economy and US ally, with consequences for regional deterrence, industrial capacity and relations with China.",
+      "region": "East Asia",
+      "tags": [
+        "Japan",
+        "China",
+        "Taiwan",
+        "defense",
+        "security",
+        "industry"
+      ],
+      "selectionRationale": "A structural policy change affecting regional security and a major industrial economy, with multiple independent international accounts.",
+      "evidenceNote": "The announced spending program is not money already spent. Nuclear propulsion is under consideration, not a decision to acquire nuclear weapons. Official defensive and offensive characterizations are not independently established intentions.",
+      "articles": [
+        {
+          "id": "jp-r",
+          "role": "reference",
+          "headline": "Japan’s biggest postwar military buildup reaches factories and homes",
+          "url": "https://www.investing.com/news/world-news/japans-biggest-postwar-military-buildup-reaches-factories-and-homes-5094404",
+          "publishedAt": "2026-12-18",
+          "publishedPrecision": "date",
+          "genre": "Original Reuters reporting by Tim Kelly and John Geddie",
+          "outlet": {
+            "name": "Reuters (via Investing.com)",
+            "domain": "investing.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Policy and industrial consequences",
+            "rationale": "Examines the approved plan, its spending and industrial implications, and regional objections."
+          },
+          "summary": "The new plan extends preparedness beyond the military to manufacturers and civilian infrastructure, and reports China's objections and domestic concerns.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-19T07:50:25.982Z",
+            "method": "research-tool",
+            "note": "Readable Reuters syndication; published Dec 18 02:40 AM, updated 10:12 AM; timezone not explicit."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-19T07:50:25.982Z",
+            "contentHash": null,
+            "evidenceNote": "Article text and displayed original date inspected during this run; current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "jp-a",
+          "role": "contrast_a",
+          "headline": "Japan adopts security strategy calling for record spending and more military buildup",
+          "url": "https://abcnews.com/amp/International/wireStory/japan-adopts-security-strategy-calling-record-spending-military-139035195",
+          "publishedAt": "2026-12-18T13:22:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original Associated Press reporting by Mari Yamaguchi",
+          "outlet": {
+            "name": "Associated Press (via ABC News)",
+            "domain": "abcnews.com",
+            "country": "United States",
+            "ownership": "Associated Press",
+            "ownershipGroup": "ap",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Tokyo's defense and resilience rationale",
+            "rationale": "Explains Japan's stated security assessment and the planned response, including domestic objections."
+          },
+          "summary": "Japan's strategy cites Chinese military activity, North Korean nuclear development and Russian cooperation with its neighbors as reasons to strengthen defense and preparedness.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-19T07:50:25.982Z",
+            "method": "research-tool",
+            "note": "Readable AP wire, Dec 18 8:22 AM ET."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-19T07:50:25.982Z",
+            "contentHash": null,
+            "evidenceNote": "Article text and displayed original date inspected during this run; current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "jp-b",
+          "role": "contrast_b",
+          "headline": "China says Japan’s security strategy overhaul violates defense-oriented policy",
+          "url": "https://www.aa.com.tr/en/asia-pacific/china-says-japan-s-security-strategy-overhaul-violates-defense-oriented-policy/4164134",
+          "publishedAt": "2026-12-18",
+          "publishedPrecision": "date",
+          "genre": "Original reporting by Waleed Tariq",
+          "outlet": {
+            "name": "Anadolu",
+            "domain": "aa.com.tr",
+            "country": "Türkiye",
+            "ownership": "Anadolu Agency",
+            "ownershipGroup": "anadolu",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Beijing's objection to military expansion",
+            "rationale": "Foregrounds the Chinese Foreign Ministry's criticism of Japan's strategic and legal justification, not the reporter's own legal judgment."
+          },
+          "summary": "China objects to the spending expansion and planned capabilities, rejecting Japan's threat assessment and alleging a breach of its defense-only commitments.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-19T07:50:25.982Z",
+            "method": "research-tool",
+            "note": "Readable; Dec 18 publication and update shown, no verified time."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-19T07:50:25.982Z",
+            "contentHash": null,
+            "evidenceNote": "Article text and displayed original date inspected during this run; current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Japan approved revisions to its security and defense policy documents on December 18.",
+          "sourceIds": [
+            "jp-r",
+            "jp-a",
+            "jp-b"
+          ]
+        },
+        {
+          "text": "The announced five-year defense program amounts to about 66.3 trillion yen.",
+          "sourceIds": [
+            "jp-r",
+            "jp-a",
+            "jp-b"
+          ]
+        },
+        {
+          "text": "Japan is considering nuclear-powered submarines; the strategy retains its non-nuclear weapons principles.",
+          "sourceIds": [
+            "jp-r",
+            "jp-a"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Is Japan's expansion a justified defensive response or an escalation inconsistent with its defense-oriented commitments? Position A: Tokyo cites Chinese military activity near Taiwan, North Korean nuclear development and Russian cooperation with regional powers as grounds for greater resilience and defense. Position B: Beijing cites increased spending and capabilities it characterizes as offensive, rejects the China-threat rationale and alleges violations of Japan's commitments. These are government positions reported by the respective newsrooms.",
+          "sourceIds": [
+            "jp-a",
+            "jp-b"
+          ]
+        },
+        {
+          "text": "The approved documents and spending program are established. Both accounts recognize the scale of the expansion, but neither establishes that all new capabilities are necessary or that the expansion violates international law. Consideration of nuclear propulsion is distinct from nuclear armament.",
+          "sourceIds": [
+            "jp-r",
+            "jp-a",
+            "jp-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "How the spending program will be financed and implemented.",
+        "Whether regional tensions or deterrence will increase.",
+        "Whether Japan will choose nuclear propulsion and how domestic objections will be addressed."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Tokyo presents the buildup as necessary to protect Japan against its deteriorating security environment.",
+          "reason": "A stated security assessment; necessity and future effects are not independently demonstrated.",
+          "sourceIds": [
+            "jp-a",
+            "jp-r"
+          ]
+        },
+        {
+          "text": "China's Foreign Ministry alleges the revision breaches Japan's defense-oriented commitments and international obligations.",
+          "reason": "Official legal and political characterization, not an independent legal finding.",
+          "sourceIds": [
+            "jp-b",
+            "jp-r"
+          ]
+        }
+      ],
+      "xDiscourse": {
+        "summary": "In posts reproduced in contemporaneous SigmaLive coverage rather than observed directly on X, the New York Times emphasizes regional threat concerns, while The Korea Times highlights preparedness for prolonged conflict and the unresolved submarine decision. These sampled media accounts offer complementary framing, not evidence of wider opinion.",
+        "examples": [
+          "https://x.com/nytimes/status/2133840871271371216",
+          "https://x.com/koreatimescokr/status/2133855811076243615"
+        ]
+      }
+    },
+    {
+      "id": "berlin-maritime-security-talks-2026-12-18",
+      "eventId": "me-iran-us-israel-war-hormuz-2026",
+      "title": "Eight nations call for safer shipping routes as Iran disputes Berlin talks' premise",
+      "summary": "Foreign ministers from eight European and regional countries met in Berlin and called for an end to attacks on commercial shipping. Germany blamed Iran for Hormuz disruption; Iranian officials argued the discussions ignored the US-Israeli war and American restrictions.",
+      "whyItMatters": "Disruption of maritime trade affects energy supplies, food security and international commerce. The diplomatic disagreement may complicate a coordinated response.",
+      "region": "Europe / Middle East",
+      "tags": [
+        "Hormuz",
+        "Iran",
+        "Germany",
+        "shipping",
+        "diplomacy",
+        "Black Sea",
+        "Red Sea"
+      ],
+      "selectionRationale": "Multilateral diplomatic response to disruptions in several internationally significant maritime corridors, with a direct dispute about responsibility and remedies.",
+      "evidenceNote": "Reporting verifies the meeting and statements, not all allegations about causes, legality or the degree of harm attributable to each party.",
+      "articles": [
+        {
+          "id": "ir-r",
+          "role": "reference",
+          "headline": "Eight nations call for end to attacks on commercial shipping after talks in Berlin",
+          "url": "https://www.reuters.com/world/asia-pacific/britains-miliband-visit-berlin-friday-iran-talks-2026-12-18/",
+          "publishedAt": "2026-12-18",
+          "publishedPrecision": "date",
+          "genre": "Original Reuters reporting by Alexander Ratz",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Meeting and joint position",
+            "rationale": "Reports the completed meeting and collective call, alongside Iran's criticism."
+          },
+          "summary": "The eight ministers called for an end to attacks affecting commercial navigation and discussed the Black Sea, Hormuz and Red Sea; Iran questioned the talks' premise.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-19T07:50:25.982Z",
+            "method": "research-tool",
+            "note": "Readable; original Dec 18 12:04 AM displayed without explicit timezone; article includes same-day meeting outcome."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-19T07:50:25.982Z",
+            "contentHash": null,
+            "evidenceNote": "Article text and displayed original date inspected during this run; current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ir-a",
+          "role": "contrast_a",
+          "headline": "Germany hosts European and regional powers to discuss maritime security",
+          "url": "https://abcnews.com/Business/wireStory/germany-hosts-european-regional-powers-discuss-maritime-security-139032252",
+          "publishedAt": "2026-12-18",
+          "publishedPrecision": "date",
+          "genre": "Original Associated Press reporting by Stephanie Liechtenstein",
+          "outlet": {
+            "name": "Associated Press (via ABC News)",
+            "domain": "abcnews.com",
+            "country": "United States",
+            "ownership": "Associated Press",
+            "ownershipGroup": "ap",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "German shipping-security rationale",
+            "rationale": "Reports the host minister's attribution of disruptions and rationale for cooperative action before the meeting."
+          },
+          "summary": "Wadephul blames Iran's restrictions, Russian attacks and Houthi activity for disruption and advocates cooperation to protect commerce and seek peaceful solutions.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-19T07:50:25.982Z",
+            "method": "research-tool",
+            "note": "Readable AP wire; Dec 18 6:16 AM displayed without verified timezone."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-19T07:50:25.982Z",
+            "contentHash": null,
+            "evidenceNote": "Article text and displayed original date inspected during this run; current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ir-b",
+          "role": "contrast_b",
+          "headline": "Iran’s envoy on R4+E4 Berlin talks: No lasting peace without condemning US-Israeli aggression",
+          "url": "https://www.presstv.co.uk/Detail/2026/12/18/783486/irans-envoy-on-r4-e4-berlin-talks-no-lasting-peace-without-condemning-aggression",
+          "publishedAt": "2026-12-18T14:30:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Iranian state broadcaster reporting",
+          "outlet": {
+            "name": "Press TV",
+            "domain": "presstv.co.uk",
+            "country": "Iran",
+            "ownership": "Islamic Republic of Iran Broadcasting",
+            "ownershipGroup": "ir-state",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Iranian challenge to blame and diplomatic conditions",
+            "rationale": "Foregrounds Iranian officials' argument that US and Israeli actions must be addressed for diplomacy to succeed."
+          },
+          "summary": "Ambassador Majid Nili and Foreign Minister Abbas Araghchi reject the meeting's framing, arguing that American restrictions and the war against Iran are central obstacles to a lasting resolution.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-19T07:50:25.982Z",
+            "method": "research-tool",
+            "note": "Readable; original Dec 18 14:30 GMT displayed."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-19T07:50:25.982Z",
+            "contentHash": null,
+            "evidenceNote": "Article text and displayed original date inspected during this run; current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Germany convened talks involving eight European and regional governments on December 18.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a",
+            "ir-b"
+          ]
+        },
+        {
+          "text": "The talks concerned security of maritime commerce, including the Strait of Hormuz.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a",
+            "ir-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Should diplomacy primarily address Iranian restrictions on navigation or the US-Israeli war and American restrictions cited by Tehran? Position A: Germany's Wadephul attributes energy shortages and higher prices to Iranian restrictions and seeks cooperative protection of maritime trade. Position B: Iran's Nili and Araghchi say the meeting disregards American actions and that condemning the war and ending coercion are prerequisites for lasting peace. Their statements, not the newsrooms' own judgments, are the contrasting positions.",
+          "sourceIds": [
+            "ir-a",
+            "ir-b"
+          ]
+        },
+        {
+          "text": "The meeting and joint call are documented; Iran and the participants express interest in a resolution but differ over responsibility and necessary conditions. The reporting does not allocate the relative economic damage caused by the parties or establish the legal validity of all accusations. A joint statement is not an implemented agreement.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a",
+            "ir-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether talks lead to practical measures restoring safe navigation.",
+        "Whether Iran and the participating countries can reconcile their diplomatic priorities.",
+        "How shipping disruptions, energy costs and associated risks will evolve."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Wadephul attributes energy shortages and higher fuel prices to Iran's blockade.",
+          "reason": "Reported official attribution; the relative contribution of all causes was not independently quantified.",
+          "sourceIds": [
+            "ir-a"
+          ]
+        },
+        {
+          "text": "Iranian officials allege unlawful US-Israeli aggression and American restrictions as the fundamental causes of the crisis.",
+          "reason": "Official accusations; the selected reports do not independently adjudicate legality or causal responsibility.",
+          "sourceIds": [
+            "ir-b",
+            "ir-r"
+          ]
+        }
+      ],
+      "xDiscourse": {
+        "summary": "In a post reproduced in contemporaneous Press TV coverage rather than observed directly on X, Iranian Foreign Minister Abbas Araghchi challenges Germany's account of responsibility and questions whether such a framing can yield constructive talks. This is one official's public position, not evidence of broader sentiment.",
+        "examples": [
+          "https://x.com/araghchi/status/2133908636187435496"
+        ]
+      }
+    },
+    {
+      "id": "ukraine-kerch-bridge-holiday-truce-2026-12-18",
+      "eventId": "eu-russia-ukraine-war-2022",
+      "title": "Renewed Crimean Bridge attack precedes planned holiday ceasefires",
+      "summary": "A renewed attack on the bridge between Russia and occupied Crimea temporarily interrupted rail services, which later resumed. Ukraine and Russia had announced holiday pauses in fighting, but the effect of this incident on those plans remained unclear.",
+      "whyItMatters": "The incident concerns contested infrastructure, wartime logistics and the credibility of US-mediated de-escalation efforts, with implications for European security.",
+      "region": "Eastern Europe",
+      "tags": [
+        "Ukraine",
+        "Russia",
+        "Crimea",
+        "Kerch Bridge",
+        "ceasefire",
+        "diplomacy"
+      ],
+      "selectionRationale": "An international conflict development shortly before announced ceasefires, with a verifiable dispute about the military significance of contested infrastructure.",
+      "evidenceNote": "The reports differ on the bridge's present military use, not merely the time when rail service resumed. No independent audit of current cargo movements or full structural damage was available.",
+      "articles": [
+        {
+          "id": "uk-r",
+          "role": "reference",
+          "headline": "Ukraine attacks Crimean Bridge a week before US-negotiated holiday ceasefire",
+          "url": "https://www.reuters.com/world/europe/ukraine-attacks-crimean-bridge-moscow-installed-official-says-2026-12-18/",
+          "publishedAt": "2026-12-18",
+          "publishedPrecision": "date",
+          "genre": "Original Reuters wire reporting",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Disruption and ceasefire context",
+            "rationale": "Documents the attack, temporary suspension and planned holiday pauses while distinguishing unknown consequences."
+          },
+          "summary": "Authorities reported a suspension and subsequent restoration of rail service. The consequences for the proposed ceasefires were not known.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-19T07:50:25.982Z",
+            "method": "research-tool",
+            "note": "Readable; Dec 18 7:13 AM displayed without explicit timezone."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-19T07:50:25.982Z",
+            "contentHash": null,
+            "evidenceNote": "Article text and displayed original date inspected during this run; current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-a",
+          "role": "contrast_a",
+          "headline": "Crimean Bridge attacked again, traffic suspended, Russian-installed governor confirms",
+          "url": "https://hromadske.ua/en/amp/war/276170-crimean-bridge-attacked-again-traffic-suspended-russian-installed-governor-confirms",
+          "publishedAt": "2026-12-18",
+          "publishedPrecision": "date",
+          "genre": "Original reporting by Artem Getsko",
+          "outlet": {
+            "name": "Hromadske",
+            "domain": "hromadske.ua",
+            "country": "Ukraine",
+            "ownership": "Hromadske media organization",
+            "ownershipGroup": "hromadske",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Current military logistics significance",
+            "rationale": "The newsroom describes the bridge as a key supply link for Russian forces and notes prior damage, but does not independently verify the latest damage."
+          },
+          "summary": "Reports the suspension and characterizes the bridge as important for Russian military supply in occupied Ukraine. The extent of new damage remains unconfirmed.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-19T07:50:25.982Z",
+            "method": "research-tool",
+            "note": "Readable AMP article text; Dec 18 09:56 displayed, timezone unspecified; embedded media unavailable and not relied upon."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-19T07:50:25.982Z",
+            "contentHash": null,
+            "evidenceNote": "Article text and displayed original date inspected during this run; current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-b",
+          "role": "contrast_b",
+          "headline": "Ukraine strikes Crimea’s Kerch Bridge again as Zelensky urges an extended ceasefire",
+          "url": "https://www.arabnews.com/world/ukraine-strikes-crimeas-kerch-bridge-again-as-zelensky-urges-an-extended-ceasefire-3016980",
+          "publishedAt": "2026-12-18",
+          "publishedPrecision": "date",
+          "genre": "Original Associated Press wire reporting",
+          "outlet": {
+            "name": "Associated Press (via Arab News)",
+            "domain": "arabnews.com",
+            "country": "United States",
+            "ownership": "Associated Press",
+            "ownershipGroup": "ap",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Russian denial of current military supply use",
+            "rationale": "Reports competing Ukrainian and Russian claims concerning the bridge's use, including Russian officials' explicit denial and inspection account."
+          },
+          "summary": "Russian officials deny current military supply use and report no critical damage. The article also presents Ukraine's contrary account and Zelenskyy's request for a longer ceasefire.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-19T07:50:25.982Z",
+            "method": "research-tool",
+            "note": "Readable AP syndication; Dec 18 18:25, updated 21:35, timezone unspecified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-19T07:50:25.982Z",
+            "contentHash": null,
+            "evidenceNote": "Article text and displayed original date inspected during this run; current retrieval, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "An attack on the bridge on December 18 led authorities to suspend traffic temporarily.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Rail traffic subsequently resumed, according to Russian authorities or the operator.",
+          "sourceIds": [
+            "uk-r",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "The bridge had previously been attacked in November.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Is the bridge still an important military supply route for Russia, or has it ceased serving that role? Position A: Hromadske characterizes it as a key current military supply link, citing its connection to occupied Crimea and previous attacks; AP also reports Ukraine's claim of logistical significance. Position B: Russian officials quoted by AP say it is no longer used for military supplies, point to a strengthened alternative land corridor and say fuel has not crossed it since 2022. The Russian denial is an attributed position, not AP's own finding.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "The temporary disruption and restoration are corroborated. The bridge's geographic connection and historical military significance do not establish its current cargo composition; the official Russian denial is not independently verified either. Earlier reporting that rail traffic was suspended and later reporting of restoration reflect chronology, not disagreement.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Extent of new damage and future repair requirements.",
+        "Current military and civilian cargo use of the bridge.",
+        "Whether planned holiday ceasefires will take effect or be extended."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "The bridge is still a key Russian military supply link.",
+          "reason": "Hromadske's characterization and Ukraine's position; current cargo records not independently examined.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Russian officials say the bridge is no longer used for military supplies and has not carried fuel since 2022.",
+          "reason": "Attributed denial without independent cargo records.",
+          "sourceIds": [
+            "uk-b"
+          ]
+        },
+        {
+          "text": "A Russian deputy prime minister says there is no critical structural damage.",
+          "reason": "Official inspection assessment; not independently verified by the selected reporting.",
+          "sourceIds": [
+            "uk-b"
+          ]
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A SPRAVDI post reproduced in contemporaneous The War Zone reporting, rather than observed directly on X, depicts the disruption as pressure on Russian military logistics. This is one Ukrainian government communications account's framing, not independent evidence of cargo use or wider opinion.",
+        "examples": [
+          "https://x.com/StratcomCentre/status/2133869344991977808"
+        ]
+      }
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-19T07:50:25.982Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Research completed 2026-12-19T07:50:25.982Z; nine article bodies and original publication dates inspected without payment or login prompt. AP and Reuters syndication credited to originating newsrooms, not hosts; direct Reuters Japan page lacked visible publication date so readable dated Investing.com version selected. Date-only precision where display clock timezone not established; known ET and GMT converted to UTC. Hromadske AMP embeds not available but text inspected. Same-day updates noted; no later facts knowingly incorporated. No immutable historical capture or fingerprint verified. Existing Ukraine and Hormuz event IDs reused; new Japan strategy event ID assigned after repository keyword searches returned no matches. X observation completed 2026-12-19T07:50:25.982Z; public X search for Kerch OR Hormuz OR Takaichi with since/until Dec 18–19 returned access error; direct status pages below also inaccessible. Japan wider queries for Takaichi, national security strategy, defense buildup, China, X/Twitter across Dec 18 and adjacent dates: SigmaLive https://www.sigmalive.com/news/international/1342371/iaponia-anatheori-tin-amintiki-stratighiki-en-meso-entonis-krisis published Dec 18 12:31 displayed, no later update shown, reproduces NYT https://x.com/nytimes/status/2133840871271371216 decoded 2026-12-18T08:24:43.214Z and Korea Times https://x.com/koreatimescokr/status/2133855811076243615 decoded 2026-12-18T09:24:05.141Z; both Paris day and before displayed publication even if Cyprus local time. Direct pages inaccessible; Clash Report https://x.com/clashreport/status/2133099787306119615 decoded Dec 16 07:19:55.028Z excluded out of window; SeemsNews lead inaccessible; additional commentary not selected. Hormuz wider searches Araghchi, Wadephul, Berlin, Hormuz, Twitter/X: Press TV selected article published 14:30 GMT and Dawn https://www.dawn.com/news/2052156 dated Dec 18 with update 18:34 reproduce https://x.com/araghchi/status/2133908636187435496 decoded 2026-12-18T12:53:59.629Z; direct status inaccessible, IranWire lead inaccessible. Ukraine wider queries Kerch bridge, StratcomCentre, Zelenskyy, ceasefire, X: The War Zone https://www.twz.com/news-features/ukraine-makes-another-run-at-dropping-russias-kerch-bridge-rail-span dated Dec 18 12:29 PM EST reproduces https://x.com/StratcomCentre/status/2133869344991977808 decoded 2026-12-18T10:17:51.878Z; direct access failed, no video independently inspected. No suitable historical volume measure found for any story, xAttention omitted independently. These dated reproductions are current retrievals, not immutable historical captures; undetected later edits possible. No X content used to establish news facts. Schema and semantic checks before committing; full validation and build to be verified via repository CI."
+  }
+}
