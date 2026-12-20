@@ -1,0 +1,607 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-19",
+  "cutoff": "2026-12-19T22:59:59Z",
+  "recordedAt": "2026-12-20T07:14:10.279Z",
+  "kind": "daily",
+  "selectionSummary": "Selected three distinct developments by cross-border consequences, breadth of independent coverage and lasting political or economic significance. Other candidates included Ukraine developments, Israeli policy, Hormuz and Black Sea shipping; the selection is editorial rather than an objective ranking.",
+  "snapshot": {
+    "summary": "The three events concern disputed security rationales and the boundaries of coercion: maritime enforcement and retaliation, bilateral military pressure and restrictions on public protest.",
+    "connections": [
+      "Official justifications and attributed opposition require independent evidentiary scrutiny.",
+      "Decisions affecting shipping, diplomacy and public assembly can have consequences beyond the immediate actors."
+    ],
+    "uncertainties": [
+      "Whether military threats and contingency planning become actual operations.",
+      "Whether competing security and rights claims can be reconciled through diplomatic or political processes."
+    ]
+  },
+  "stories": [
+    {
+      "id": "yemen-ras-isa-saudi-ports-2026-12-19",
+      "eventId": "me-saudi-houthi-escalation-2026",
+      "title": "Saudi-led action at Yemeni port prompts Houthi threats against Saudi shipping",
+      "summary": "The Saudi-led coalition announced action against resources at Yemen's Ras Isa port and three vessels it accused of unauthorized supply activity. Houthi representatives responded with threats against Saudi Red Sea ports, heightening concerns over commercial shipping.",
+      "whyItMatters": "Escalation threatens civilian safety, maritime commerce and energy shipments near a key international sea corridor.",
+      "region": "Middle East",
+      "tags": [
+        "Yemen",
+        "Saudi Arabia",
+        "Houthis",
+        "Red Sea",
+        "shipping",
+        "energy"
+      ],
+      "selectionRationale": "A new escalation involving commercial shipping and international energy security, reported by independent newsrooms.",
+      "evidenceNote": "The official descriptions of the operation, cargo and legal justification are not independent findings; the announced threat does not establish subsequent action or a lawful basis for targeting civilian shipping.",
+      "articles": [
+        {
+          "id": "ye-r",
+          "role": "reference",
+          "headline": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+          "url": "https://www.al-monitor.com/originals/2026/12/yemens-houthis-threaten-saudi-ports-after-ras-isa-operation",
+          "publishedAt": "2026-12-19",
+          "publishedPrecision": "date",
+          "genre": "Reuters wire reporting by Yasmine Ghania and Ahmed Tolba",
+          "outlet": {
+            "name": "Reuters (via Al-Monitor)",
+            "domain": "al-monitor.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Chronology and competing statements",
+            "rationale": "Reports the coalition's allegations, the Houthi response and regional shipping significance without verifying the cargo allegations."
+          },
+          "summary": "Reuters describes the sequence of coalition action and Houthi threats, noting that the coalition gave no further vessel details.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-20T07:14:10.279Z",
+            "method": "research-tool",
+            "note": "Full article explicitly marked free by Al-Monitor; original Reuters date displayed, clock unavailable."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-20T07:14:10.279Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and original publication metadata inspected during this run; timestamp records completion of the retrieval/review session, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ye-a",
+          "role": "contrast_a",
+          "headline": "Coalition targets vital Houthi resources at Ras Isa Port, takes action against three vessels",
+          "url": "https://saudigazette.com.sa/article/667092/saudi-arabia/coalition-targets-vital-houthi-resources-at-ras-isa-port-takes-action-against-three-vessels",
+          "publishedAt": "2026-12-19",
+          "publishedPrecision": "date",
+          "genre": "Saudi Gazette newsroom report",
+          "outlet": {
+            "name": "Saudi Gazette",
+            "domain": "saudigazette.com.sa",
+            "country": "Saudi Arabia",
+            "ownership": "Okaz Organization for Press and Publication",
+            "ownershipGroup": "saudi-gazette",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Inspection enforcement and coalition legal rationale",
+            "rationale": "Foregrounds the coalition spokesperson's allegations of inspection violations and assertion of legal compliance."
+          },
+          "summary": "The coalition describes its operation as action against unauthorized supplies and claims it complies with applicable international law.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-20T07:14:10.279Z",
+            "method": "research-tool",
+            "note": "Complete report readable; original and update displayed Dec 19 9:28 PM, timezone not explicit."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-20T07:14:10.279Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and original publication metadata inspected during this run; timestamp records completion of the retrieval/review session, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ye-b",
+          "role": "contrast_b",
+          "headline": "Houthis threaten to target Jeddah, all Saudi ports along Red Sea coast",
+          "url": "https://www.anews.com.tr/world/2026/12/19/houthis-threaten-to-target-jeddah-all-saudi-ports-along-red-sea-coast",
+          "publishedAt": "2026-12-19",
+          "publishedPrecision": "date",
+          "genre": "Anadolu Agency wire reporting",
+          "outlet": {
+            "name": "Anadolu (via A News)",
+            "domain": "anews.com.tr",
+            "country": "Türkiye",
+            "ownership": "Anadolu Agency",
+            "ownershipGroup": "anadolu",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Houthi retaliation rationale",
+            "rationale": "Reports the Houthi spokesperson's explicit characterization of the threat as a response to the coalition operation, also providing coalition context."
+          },
+          "summary": "The Houthi spokesperson presents the threat against Saudi ports as retaliation for the coalition's action; the report situates this in renewed fighting.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-20T07:14:10.279Z",
+            "method": "research-tool",
+            "note": "Readable full Anadolu syndication; Dec 19 11:28 PM displayed by Turkish host, timezone not explicit."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-20T07:14:10.279Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and original publication metadata inspected during this run; timestamp records completion of the retrieval/review session, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "The coalition announced action involving three vessels and accused them of smuggling supplies to a Houthi-controlled port.",
+          "sourceIds": [
+            "ye-r",
+            "ye-a",
+            "ye-b"
+          ]
+        },
+        {
+          "text": "Houthi representatives threatened Saudi Red Sea ports after the coalition announcement.",
+          "sourceIds": [
+            "ye-r",
+            "ye-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Is the coalition action justified as enforcement of maritime inspection requirements, or is it an attack warranting Houthi retaliation? Position A: the coalition spokesperson, quoted by Saudi Gazette, cites alleged unauthorized entry and evasion of UN inspection, asserting legal compliance. Position B: the Houthi spokesperson, quoted by Anadolu, characterizes the Saudi action as grounds for retaliation. These are attributed positions, not necessarily newsroom judgments.",
+          "sourceIds": [
+            "ye-a",
+            "ye-b"
+          ]
+        },
+        {
+          "text": "The accounts converge on the sequence of announcements. The selected reports do not independently establish the vessels' cargo, inspection history, legal status or the legality of the operation. The Houthi statement establishes a threat, not its execution or a lawful justification for attacking civilian infrastructure.",
+          "sourceIds": [
+            "ye-r",
+            "ye-a",
+            "ye-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether independent evidence supports the alleged inspection violations and cargo claims.",
+        "Extent of damage and consequences for civilian supplies.",
+        "Whether further escalation will disrupt commercial maritime traffic or negotiations."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "The coalition says the vessels bypassed UN inspection and supplied military resources.",
+          "reason": "No independent cargo or inspection records were examined.",
+          "sourceIds": [
+            "ye-r",
+            "ye-a"
+          ]
+        },
+        {
+          "text": "The coalition asserts its operation complied with international law.",
+          "reason": "The selected reports do not independently adjudicate legality.",
+          "sourceIds": [
+            "ye-a"
+          ]
+        },
+        {
+          "text": "The Houthi spokesperson presents retaliatory action as warranted by the coalition's conduct.",
+          "reason": "Attributed justification, not an independent legal conclusion or evidence of execution.",
+          "sourceIds": [
+            "ye-b"
+          ]
+        }
+      ],
+      "xDiscourse": {
+        "summary": "Two posts reproduced in contemporaneous Dawn coverage, rather than observed directly on X, show the coalition spokesperson emphasizing alleged unauthorized supplies and legal compliance. The two posts converge on one official account's justification, not independent evidence of the allegations or broader sentiment.",
+        "examples": [
+          "https://x.com/CJFCSpox/status/2134350972163915918",
+          "https://x.com/CJFCSpox/status/2134351671539192161"
+        ]
+      }
+    },
+    {
+      "id": "cuba-us-military-pressure-2026-12-19",
+      "eventId": "am-cuba-us-military-pressure-2026",
+      "title": "Cuba rejects US military pressure as Washington reviews options",
+      "summary": "Cuban President Miguel Díaz-Canel rejected the existence of security grounds for a US intervention and advocated talks respecting Cuban sovereignty. The remarks followed reporting on Pentagon contingency planning and Cuba's announced defensive preparations amid an economic and energy crisis.",
+      "whyItMatters": "A confrontation could destabilize the Caribbean, worsen hardship in Cuba and reshape regional relations with Washington.",
+      "region": "Caribbean",
+      "tags": [
+        "Cuba",
+        "United States",
+        "diplomacy",
+        "sanctions",
+        "security",
+        "energy"
+      ],
+      "selectionRationale": "An escalation in bilateral relations with regional consequences; same-day Cuban response and independently reported American statements.",
+      "evidenceNote": "Pentagon planning is attributed to US officials; no operation authorization or imminent action was established. Trump's security warning was conditional, not evidence that the asserted threat exists.",
+      "articles": [
+        {
+          "id": "cu-r",
+          "role": "reference",
+          "headline": "Pentagon ramps up military planning for potential operation targeting Cuba: US officials",
+          "url": "https://abcnews.com/amp/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930",
+          "publishedAt": "2026-12-19T03:20:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original reporting by Luis Martinez and Shannon K. Kingston",
+          "outlet": {
+            "name": "ABC News",
+            "domain": "abcnews.com",
+            "country": "United States",
+            "ownership": "The Walt Disney Company",
+            "ownershipGroup": "abc-news",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Contingency planning and diplomacy",
+            "rationale": "Reports independent confirmation from US officials of a meeting first reported by CNN, distinguishing planning from imminent action."
+          },
+          "summary": "Officials describe a planning review, with one stressing that it does not signal imminent action. A diplomatic resolution remains possible according to another reported official statement.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-20T07:14:10.279Z",
+            "method": "research-tool",
+            "note": "Readable AMP article; original Dec 18 10:20 PM ET converts to Dec 19 03:20 UTC."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-20T07:14:10.279Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and original publication metadata inspected during this run; timestamp records completion of the retrieval/review session, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "cu-a",
+          "role": "contrast_a",
+          "headline": "Cuba bolsters defenses as US military surveillance intensifies",
+          "url": "https://www.investing.com/news/world-news/cuba-bolsters-defenses-as-us-military-surveillance-intensifies-5093829",
+          "publishedAt": "2026-12-17",
+          "publishedPrecision": "date",
+          "genre": "Original Reuters reporting by Ayose Naranjo",
+          "outlet": {
+            "name": "Reuters (via Investing.com)",
+            "domain": "investing.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Conditional US security rationale",
+            "rationale": "Reports Trump's warning over possible weapons or drone development, alongside Havana's defence account and the unproven nature of earlier drone reports."
+          },
+          "summary": "Trump warns that suspected weapons or drone development would not be ignored. The article notes that an earlier allegation was unproven and the Cuban military statement does not confirm drone acquisition or production.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-20T07:14:10.279Z",
+            "method": "research-tool",
+            "note": "Full dated syndication readable; original Dec 17 5:32 PM, update 5:36 PM, timezone unspecified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-20T07:14:10.279Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and original publication metadata inspected during this run; timestamp records completion of the retrieval/review session, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "cu-b",
+          "role": "contrast_b",
+          "headline": "El presidente de Cuba dice que EE.UU. no tiene «fundamento militar o de seguridad» para una invasión",
+          "url": "https://efe.com/mundo/2026-12-19/cuba-invasion-eeuu-fundamento-militar-seguridad/",
+          "publishedAt": "2026-12-19",
+          "publishedPrecision": "date",
+          "genre": "Original Spanish-language EFE Havana dispatch",
+          "outlet": {
+            "name": "Agencia EFE",
+            "domain": "efe.com",
+            "country": "Spain",
+            "ownership": "Spanish public news agency (SEPI)",
+            "ownershipGroup": "efe",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Cuban rejection of security justification",
+            "rationale": "Foregrounds Díaz-Canel's denial of a Cuban threat and insistence on diplomatic engagement without giving up sovereignty."
+          },
+          "summary": "Díaz-Canel rejects a security justification for military intervention and says Havana remains open to dialogue that respects its political independence.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-20T07:14:10.279Z",
+            "method": "research-tool",
+            "note": "Full article readable; original date Dec 19, no clock displayed."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-20T07:14:10.279Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and original publication metadata inspected during this run; timestamp records completion of the retrieval/review session, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Washington has maintained pressure on Cuba while the possibility of military intervention remains publicly discussed.",
+          "sourceIds": [
+            "cu-r",
+            "cu-b"
+          ]
+        },
+        {
+          "text": "Cuban officials publicly described intensified defensive preparations.",
+          "sourceIds": [
+            "cu-a",
+            "cu-b"
+          ]
+        },
+        {
+          "text": "Cuban officials publicly expressed willingness to resolve bilateral differences through dialogue.",
+          "sourceIds": [
+            "cu-r",
+            "cu-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Is there a security rationale for possible American military pressure, or is intervention unwarranted and dialogue the appropriate response? Position A: Trump, as reported by Reuters, warns of a possible response to indications of weapons or drone development and previously cited unproven reports of Iranian drones. Position B: Díaz-Canel, as reported by EFE, denies Cuba constitutes a threat or supplies any security grounds for intervention and calls for talks without surrendering sovereignty. The positions are attributed to the respective leaders, not the newsrooms.",
+          "sourceIds": [
+            "cu-a",
+            "cu-b"
+          ]
+        },
+        {
+          "text": "The reports converge on heightened pressure and Cuban defence preparations; they do not establish the alleged drone threat. ABC's officials distinguish contingency planning from imminent action and leave open diplomacy. A conditional security warning does not prove military necessity, and Cuba's official denial is not an independent audit of capabilities.",
+          "sourceIds": [
+            "cu-r",
+            "cu-a",
+            "cu-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether any American military operation will be authorized.",
+        "Whether reported security concerns are independently substantiated.",
+        "Whether bilateral dialogue will resume and how the economic crisis will evolve."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "US officials say Pentagon leaders reviewed potential military options.",
+          "reason": "Attributed reporting independently confirmed by ABC's sources, not a public authorization or released planning record.",
+          "sourceIds": [
+            "cu-r"
+          ]
+        },
+        {
+          "text": "Trump previously cited possible Iranian drones in Cuba.",
+          "reason": "Reuters explicitly describes the reports as unproven.",
+          "sourceIds": [
+            "cu-a"
+          ]
+        },
+        {
+          "text": "Díaz-Canel says Cuba poses no threat and alleges US policy is driven by a Florida interest group.",
+          "reason": "Official denial and motive attribution not independently established.",
+          "sourceIds": [
+            "cu-b"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "france-cost-of-living-protests-2026-12-19",
+      "eventId": "eu-france-social-protests-2026",
+      "title": "French cost-of-living protests test restrictions on public demonstrations",
+      "summary": "France deployed a large police presence as cost-of-living demonstrations proceeded despite restrictions on marches in central urban areas. The Interior Ministry reported 73,000 participants nationally; a later same-day report attributed 662 arrests to Interior Minister Laurent Nuñez.",
+      "whyItMatters": "Social unrest and disputes over protest rights in a major EU economy may influence domestic fiscal and social policy, political stability and European economic confidence.",
+      "region": "Western Europe",
+      "tags": [
+        "France",
+        "cost of living",
+        "protests",
+        "policing",
+        "civil liberties",
+        "European Union"
+      ],
+      "selectionRationale": "A nationwide movement in a major European economy with a direct dispute over the proportionality of restrictions and independently reported outcomes.",
+      "evidenceNote": "Attendance and arrest totals are attributed to authorities. AP's earlier arrest figure and the later ministerial tally reflect different reporting times, not opposing editorial interpretations.",
+      "articles": [
+        {
+          "id": "fr-r",
+          "role": "reference",
+          "headline": "REPLAY. Manifestations du 19 décembre : 662 personnes interpellées en France, selon Laurent Nuñez qui estime que le dispositif de sécurité a \"parfaitement fonctionné\"",
+          "url": "https://www.ladepeche.fr/2026/12/19/direct-manifestations-du-19-decembre-70-rassemblements-annonces-en-france-70-000-policiers-mobilises-pour-prevenir-les-debordements-13711656.php",
+          "publishedAt": "2026-12-19",
+          "publishedPrecision": "date",
+          "genre": "Original dated La Dépêche du Midi live reporting",
+          "outlet": {
+            "name": "La Dépêche du Midi",
+            "domain": "ladepeche.fr",
+            "country": "France",
+            "ownership": "Groupe La Dépêche du Midi",
+            "ownershipGroup": "ladepeche",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Chronology and attributed official figures",
+            "rationale": "Records developments during the day and identifies the timing of official updates."
+          },
+          "summary": "The liveblog reports nationwide turnout and policing and gives the later ministerial arrest tally, with timestamped updates.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-20T07:14:10.279Z",
+            "method": "research-tool",
+            "note": "Full liveblog readable; original Dec 19 07:41, final update 21:30 displayed."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-20T07:14:10.279Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and original publication metadata inspected during this run; timestamp records completion of the retrieval/review session, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "fr-a",
+          "role": "contrast_a",
+          "headline": "« On sera intraitable » : le dispositif policier prévu pour les mobilisations du 19 décembre",
+          "url": "https://www.publicsenat.fr/actualites/societe/on-sera-intraitable-le-dispositif-policier-prevu-pour-les-mobilisations-du-19-decembre",
+          "publishedAt": "2026-12-17",
+          "publishedPrecision": "date",
+          "genre": "Original reporting by Chiara Carbonnet",
+          "outlet": {
+            "name": "Public Sénat",
+            "domain": "publicsenat.fr",
+            "country": "France",
+            "ownership": "French parliamentary public television",
+            "ownershipGroup": "public-senat",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Public-order justification for restrictions",
+            "rationale": "Reports the minister's stated rationale, including prior unrest and incitement to looting, as well as retailers' concerns."
+          },
+          "summary": "Nuñez presents central-city restrictions as necessary to avoid a recurrence of violence and protect people and businesses.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-20T07:14:10.279Z",
+            "method": "research-tool",
+            "note": "Full article readable; Dec 17 18:03 displayed without explicit timezone."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-20T07:14:10.279Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and original publication metadata inspected during this run; timestamp records completion of the retrieval/review session, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "fr-b",
+          "role": "contrast_b",
+          "headline": "Small crowds in France defy bans on cost of living protests as 70,000 police are deployed",
+          "url": "https://www.itv.com/news/2026-12-19/french-authorities-deploy-70000-police-to-curb-cost-of-living-protests",
+          "publishedAt": "2026-12-19",
+          "publishedPrecision": "date",
+          "genre": "Associated Press wire reporting",
+          "outlet": {
+            "name": "Associated Press (via ITV News)",
+            "domain": "itv.com",
+            "country": "United States",
+            "ownership": "Associated Press",
+            "ownershipGroup": "ap",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Protest rights and opposition to restrictions",
+            "rationale": "Reports activists' objections to restrictions on marching and the unions' purchasing-power demands, while also reporting official security arguments."
+          },
+          "summary": "Student activist Coppélia Moreau questions the democratic legitimacy of a confined protest area; unions and other groups reject a static gathering alternative.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-20T07:14:10.279Z",
+            "method": "research-tool",
+            "note": "Full AP syndication readable; Dec 19 12:38 PM displayed, subsequent figures included without an explicit update clock; only facts corroborated by dated pre-cutoff reporting used."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-20T07:14:10.279Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and original publication metadata inspected during this run; timestamp records completion of the retrieval/review session, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Authorities deployed about 70,000 police and gendarmes nationally for the demonstrations.",
+          "sourceIds": [
+            "fr-r",
+            "fr-a",
+            "fr-b"
+          ]
+        },
+        {
+          "text": "Authorities restricted marches in central urban areas, citing security risks.",
+          "sourceIds": [
+            "fr-r",
+            "fr-a",
+            "fr-b"
+          ]
+        },
+        {
+          "text": "The Interior Ministry reported 73,000 participants nationally, including 5,500 in Paris.",
+          "sourceIds": [
+            "fr-r",
+            "fr-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Were restrictions on central-city marches necessary to prevent renewed violence or disproportionate restrictions on democratic protest? Position A: Nuñez, reported by Public Sénat, cites October unrest and online incitement as grounds for protecting people and businesses through restrictions. Position B: student activist Moreau, reported by AP, questions the democratic legitimacy of confining demonstrators; unions and other groups rejected the static alternative and sought action on living costs. These are attributed positions, not newsroom endorsements.",
+          "sourceIds": [
+            "fr-a",
+            "fr-b"
+          ]
+        },
+        {
+          "text": "The reports corroborate restrictions and deployment, and document both peaceful gatherings and reports of disorder. Neither the prior unrest nor same-day incidents establish the proportionality of all restrictions; the activist's criticism does not establish their illegality. AP's earlier arrest tally and the later ministerial update are chronological, not conflicting interpretations.",
+          "sourceIds": [
+            "fr-r",
+            "fr-a",
+            "fr-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Final attendance and arrest totals, and subsequent legal outcomes.",
+        "Whether particular restrictions withstand legal scrutiny.",
+        "Whether the government will make further concessions on wages, purchasing power or education."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Nuñez characterized the security operation as having worked very well.",
+          "reason": "Official assessment, not an independent evaluation of effectiveness or proportionality.",
+          "sourceIds": [
+            "fr-r"
+          ]
+        },
+        {
+          "text": "The minister attributed some online incitement to radical groups.",
+          "reason": "Reported official allegation, without independent attribution of every message or responsibility for unrest.",
+          "sourceIds": [
+            "fr-a",
+            "fr-b"
+          ]
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A post by Prime Minister Sébastien Lecornu reproduced in contemporaneous La Dépêche coverage, rather than observed directly on X, emphasizes protection of citizens and law enforcement against wrongdoing. This is one official's public framing, not evidence that every restriction was proportionate or of wider opinion.",
+        "examples": [
+          "https://x.com/SebLecornu/status/2134359610769260675"
+        ]
+      }
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-20T07:14:10.279Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Research and source review completed 2026-12-20T07:14:10.279Z; nine article bodies and original publication dates inspected without payment or login. Date-only precision where clocks/timezones were not verified; ABC ET converted to UTC. Reuters Yemen direct page lacked sufficient visible dating and Yahoo lead inaccessible; explicitly free Al-Monitor Reuters copy used. Reuters Cuba dated Investing.com version and AP via ITV retained originating-newsroom attribution. La Dépêche entries through 21:30 used; AP earlier arrest figure treated as chronological; later update time unclear, so only dated corroborated facts used. No immutable cutoff capture or fingerprint verified. All 58 preceding edition files individually inspected at prior head; reused Yemen and France event IDs; Cuba's earlier UN embargo vote event is distinct from this military-pressure escalation, so assigned new event ID. X research observation completed 2026-12-20T07:14:10.279Z; combined native X search for Ras Isa OR Cuba OR vie chère since Dec 19 until Dec 20 returned access error, as did direct candidate status pages. Yemen wider queries Ras Isa, Saudi coalition, Houthis, Saree, X/Twitter across Dec 19 and adjacent dates: Dawn https://www.dawn.com/live/iran-israel-war/v dated entries Dec 19 23:31 and 23:35 Pakistan time reproduce coalition posts https://x.com/CJFCSpox/status/2134350972163915918 decoded 2026-12-19T18:11:40.744Z and https://x.com/CJFCSpox/status/2134351671539192161 decoded 2026-12-19T18:14:27.488Z. Both precede entries and belong to Paris day. France wider searches 19 décembre, manifestations, Nuñez, Lecornu, CGT, X/Twitter: La Dépêche selected liveblog at 19:54 with final update 21:30 reproduces https://x.com/SebLecornu/status/2134359610769260675 decoded 2026-12-19T18:46:00.348Z. Excluded https://x.com/EchiquierSocial/status/2134213293560484165 despite eligible timestamp 09:04:35.607Z because https://www.lechiquiersocial.com/event/mobilisation-du-19-decembre/ lacked verifiable pre-cutoff publication/update time. Older Dec 1, 17 and 18 posts excluded; Initiative Communiste reproduction dated Dec 20 excluded; TellingPointy and Europe1 inaccessible. Cuba wider searches Díaz-Canel, Cuba, Pentagon, Trump, intervención, X/Twitter: SDPnoticias reproduction dated Dec 19 17:56 Mexico time after Paris cutoff; La Razón late Mexico-time lead excluded for unresolved/beyond-cutoff timing; Telemundo Dec 19 4:48 PM ET page visibly updated 8:09 PM ET after cutoff with opaque iframe and no verified time of inclusion of original posts; NoticiasUSA inaccessible; Telegram not X; earlier Dec 13–14 posts outside window. No usable Cuba post retained. Historical volume not established for any story, xAttention omitted independently. Reproductions are current retrievals, not immutable historical captures, and undetected edits possible. No X content used to establish news facts. Schema checked, semantic checks performed, full validation and build to be verified via CI."
+  },
+  "timezone": "Europe/Paris"
+}
