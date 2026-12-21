@@ -1,0 +1,582 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-20",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-20T22:59:59Z",
+  "recordedAt": "2026-12-21T07:59:35.084Z",
+  "kind": "daily",
+  "selectionSummary": "Selected three distinct developments for cross-border consequences, breadth of independent coverage and lasting political or economic significance: Saudi-Houthi escalation, Black Sea shipping security and Bangladesh unrest. Other candidates included Gaza humanitarian access, Cuba and the Crimean Bridge attacks (the latter part of the same Russia-Ukraine conflict). The ranking is editorial, not objective.",
+  "snapshot": {
+    "summary": "Disputed responsibility for security crises: energy infrastructure in the Gulf, commercial navigation in the Black Sea and political violence in Bangladesh.",
+    "connections": [
+      "Official justifications and accusations are distinct from independent findings.",
+      "The two maritime conflicts threaten international trade; Bangladesh's domestic unrest has regional diplomatic implications."
+    ],
+    "uncertainties": [
+      "Independent investigation of the reported attacks and fatalities remains incomplete.",
+      "The consequences of military, diplomatic and security responses remain unresolved."
+    ]
+  },
+  "stories": [
+    {
+      "id": "saudi-houthi-jeddah-2026-12-20",
+      "eventId": "me-saudi-houthi-escalation-2026",
+      "title": "Saudi-Houthi hostilities escalate with reported strike on Jeddah gas facility",
+      "summary": "Saudi-led coalition officials reported an attack on a gas company in Jeddah on Sunday and promised a response. The Houthis claimed the attack and additional operations, describing them as retaliation for the coalition's action at Yemen's Ras Isa port the previous day.",
+      "whyItMatters": "Escalating attacks on energy infrastructure and shipping threaten civilian safety, international fuel supplies and Red Sea commerce.",
+      "region": "Middle East",
+      "tags": [
+        "Yemen",
+        "Saudi Arabia",
+        "Houthis",
+        "Red Sea",
+        "energy",
+        "shipping"
+      ],
+      "selectionRationale": "Renewed cross-border military escalation affecting major energy and trade routes, with multiple independent newsrooms reporting the opposing justifications.",
+      "evidenceNote": "Both parties report the Jeddah incident; agreement on statements does not independently establish all damage, civilian status, or legal justification. Additional Houthi claims remain unconfirmed.",
+      "articles": [
+        {
+          "id": "ye-r",
+          "role": "reference",
+          "headline": "Yemen's Houthis hit Saudi gas company with drone",
+          "url": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-houthi-drone-struck-gas-company-jeddah-2026-12-20/",
+          "publishedAt": "2026-12-20",
+          "genre": "Original Reuters reporting by Eman Abouhassira, Nayera Abdallah and Yasmine Ghania",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Chronology and attributed claims",
+            "rationale": "Reports both parties' statements, identifies unconfirmed additional allegations and gives regional context."
+          },
+          "summary": "Saudi and Houthi statements agree on the reported Jeddah attack; additional Houthi claims had not been confirmed by Saudi officials.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-21T07:59:35.084Z",
+            "method": "research-tool",
+            "note": "Complete article readable; original Dec 20 7:00 AM displayed without explicit timezone; date precision retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-21T07:59:35.084Z",
+            "contentHash": null,
+            "evidenceNote": "Article text and dating inspected during this research session; timestamps record session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ye-a",
+          "role": "contrast_a",
+          "headline": "Saudi-Houthi tensions escalate as coalition reports drone strike on Jeddah gas facility",
+          "url": "https://anewz.tv/region/middle-east/28360/houthi-drone-strikes-saudi-gas-company-in-jeddah/news",
+          "publishedAt": "2026-12-20",
+          "genre": "Original newsroom reporting by Maha El-Rayes",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "AnewZ",
+            "domain": "anewz.tv",
+            "country": "Azerbaijan",
+            "ownership": "AnewZ newsroom; ultimate ownership not independently established",
+            "ownershipGroup": "anewz",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Coalition's civilian-protection and inspection rationale",
+            "rationale": "Reports the coalition's condemnation and claimed legal basis for the prior operation, along with Houthi retaliation claims."
+          },
+          "summary": "The coalition characterizes Houthi attacks as directed at civilian infrastructure and maintains that its own Ras Isa operation complied with maritime and humanitarian law.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-21T07:59:35.084Z",
+            "method": "research-tool",
+            "note": "Full article readable; original Dec 20 11:53 displayed, timezone unspecified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-21T07:59:35.084Z",
+            "contentHash": null,
+            "evidenceNote": "Article text and dating inspected during this research session; timestamps record session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ye-b",
+          "role": "contrast_b",
+          "headline": "Houthi group claims 3 attacks on Saudi ports, energy facilities",
+          "url": "https://www.aa.com.tr/en/middle-east/houthi-group-claims-3-attacks-on-saudi-ports-energy-facilities/4165413",
+          "publishedAt": "2026-12-20",
+          "genre": "Original reporting by Omer Asur Cuhadar and Rania Abushamala",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Anadolu",
+            "domain": "aa.com.tr",
+            "country": "Türkiye",
+            "ownership": "Anadolu Agency",
+            "ownershipGroup": "anadolu",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Houthi retaliation rationale",
+            "rationale": "Reports the Houthi spokesperson's explanation that the operations responded to the previous Saudi strikes."
+          },
+          "summary": "Saree claims multiple attacks and presents them as retaliation for the Ras Isa operation; the account does not independently establish the damage.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-21T07:59:35.084Z",
+            "method": "research-tool",
+            "note": "Full article readable, publication and update Dec 20, no clock shown."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-21T07:59:35.084Z",
+            "contentHash": null,
+            "evidenceNote": "Article text and dating inspected during this research session; timestamps record session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Both the Saudi-led coalition and the Houthis reported an attack on a gas company in Jeddah on Sunday.",
+          "sourceIds": [
+            "ye-r",
+            "ye-a",
+            "ye-b"
+          ]
+        },
+        {
+          "text": "The coalition announced action at Ras Isa on Saturday and alleged unauthorized supplies to the Houthis.",
+          "sourceIds": [
+            "ye-r",
+            "ye-a",
+            "ye-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Is the Jeddah attack part of an unjustified campaign against civilian infrastructure warranting a Saudi response, or retaliation justified by the earlier Ras Isa operation? Position A: the coalition, reported by AnewZ, characterizes Houthi attacks as attacks on civilian sites and claims its own operation complied with international law. Position B: Saree, reported by Anadolu, explicitly attributes the attacks to retaliation for the coalition's Ras Isa strikes. These are the parties' positions, not newsroom endorsements.",
+          "sourceIds": [
+            "ye-a",
+            "ye-b"
+          ]
+        },
+        {
+          "text": "The accounts converge on the sequence of announcements and the reported Jeddah attack. Neither the smuggling allegations nor the claimed retaliation establish lawful targeting or justify attacks on civilians. Reuters distinguishes the additional unconfirmed Houthi claims from the incident reported by both sides.",
+          "sourceIds": [
+            "ye-r",
+            "ye-a",
+            "ye-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Extent of damage and any harm to civilians.",
+        "Independent verification of additional claimed attacks and the earlier cargo allegations.",
+        "Whether the parties will intensify or de-escalate hostilities."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "The coalition alleges systematic Houthi attacks against civilians and maintains its own operations comply with international law.",
+          "sourceIds": [
+            "ye-a",
+            "ye-r"
+          ],
+          "reason": "Official characterization and legal assertion; not an independent legal assessment."
+        },
+        {
+          "text": "The Houthis claim further successful attacks.",
+          "sourceIds": [
+            "ye-b",
+            "ye-r"
+          ],
+          "reason": "Additional alleged incidents and damage were not independently verified."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A coalition spokesperson post reproduced in contemporaneous Dawn coverage, rather than observed directly on X, emphasizes alleged attacks on civilian infrastructure and a promised response. It represents the coalition's public framing, not independent evidence of damage or broader opinion.",
+        "examples": [
+          "https://x.com/CJFCSpox/status/2134541452021776594"
+        ]
+      }
+    },
+    {
+      "id": "black-sea-shipping-condemnations-2026-12-20",
+      "eventId": "eu-russia-ukraine-war-2022",
+      "title": "International condemnation follows attacks on Black Sea commercial shipping",
+      "summary": "Reporting on Sunday documented Canadian and European condemnation of attacks on commercial vessels near Romania. Romania blamed Russia, citing flight-path analysis and evidence from earlier incidents. Moscow's competing account blamed Ukraine for escalating maritime hostilities.",
+      "whyItMatters": "The attacks threaten sailors, grain exports and security on NATO's eastern flank. Diplomatic disagreement over responsibility complicates attempts to secure maritime ceasefires.",
+      "region": "Eastern Europe",
+      "tags": [
+        "Russia",
+        "Ukraine",
+        "Romania",
+        "Black Sea",
+        "NATO",
+        "shipping",
+        "diplomacy"
+      ],
+      "selectionRationale": "International reaction to maritime violence near an allied state's waters carries consequences for European security and trade, supported by multiple originating newsrooms.",
+      "evidenceNote": "Romania's cited evidence is reported, not independently examined. Russia's earlier allegations address the broader maritime escalation, not a verified counter-attribution of the three individual incidents. Coverage on Dec 20 includes statements from the preceding day.",
+      "articles": [
+        {
+          "id": "bs-r",
+          "role": "reference",
+          "headline": "Canada, EU condemn Russia for drone strikes on 3 ships in Romanian waters",
+          "url": "https://globalnews.ca/news/12200408/romania-russia-drone-attacks-reaction/",
+          "publishedAt": "2026-12-19",
+          "genre": "AP wire reporting by Stephen McGrath and Vadim Ghirda, Dec 20 host version",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Associated Press (via Global News)",
+            "domain": "globalnews.ca",
+            "country": "United States",
+            "ownership": "Associated Press",
+            "ownershipGroup": "ap",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Chronology and international reaction",
+            "rationale": "Documents Romanian attribution, the Canadian and EU responses and rescue efforts, while noting Russian denials."
+          },
+          "summary": "Canada and EU leaders condemn the incidents; Romania cites flight-path evidence and prior wreckage analyses. Moscow denies involvement.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-21T07:59:35.084Z",
+            "method": "research-tool",
+            "note": "Complete AP copy readable. Same original AP dispatch by the same reporters dated Dec 19 on ABC News; Global News version posted Dec 20 15:12, timezone not displayed."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-21T07:59:35.084Z",
+            "contentHash": null,
+            "evidenceNote": "Article text and dating inspected during this research session; timestamps record session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "bs-a",
+          "role": "contrast_a",
+          "headline": "December 20, 2026 UPDATE",
+          "url": "https://www.rri.ro/en/news-and-current-affairs/newsflash/december-20-2026-update-id1096514.html",
+          "publishedAt": "2026-12-20",
+          "genre": "Radio Romania International newsroom news roundup; Attacks item",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Radio Romania International",
+            "domain": "rri.ro",
+            "country": "Romania",
+            "ownership": "Romanian Radio Broadcasting Company, public broadcaster",
+            "ownershipGroup": "radio-romania",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "European attribution and security response",
+            "rationale": "Reports EU officials' condemnation and the interpretation that Russian attacks undermine peace prospects."
+          },
+          "summary": "EU leaders characterize the attacks as a threat to navigation and European security; Kallas questions Russia's willingness to end the war. The item reports planned maritime response funding.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-21T07:59:35.084Z",
+            "method": "research-tool",
+            "note": "Full dated roundup readable; 19:32 displayed without timezone; only relevant Attacks item used."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-21T07:59:35.084Z",
+            "contentHash": null,
+            "evidenceNote": "Article text and dating inspected during this research session; timestamps record session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "bs-b",
+          "role": "contrast_b",
+          "headline": "Russia accuses Ukraine of Black Sea escalation",
+          "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/19/russia-accuses-ukraine-black-sea-escalation",
+          "publishedAt": "2026-12-18",
+          "genre": "Original Reuters wire reporting, English text in syndication",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Reuters (via Internazionale)",
+            "domain": "internazionale.it",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Moscow's attribution of escalation",
+            "rationale": "Reports Moscow's accusations about the export corridor and Kyiv's contrary position."
+          },
+          "summary": "The Russian Foreign Ministry attributes escalation to Ukraine and alleges military cargo moves through the grain corridor. Kyiv maintains its strikes target military logistics rather than civilian shipping.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-21T07:59:35.084Z",
+            "method": "research-tool",
+            "note": "Full English wire text readable; original dateline Dec 18; host date Dec 19; no clock verified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-21T07:59:35.084Z",
+            "contentHash": null,
+            "evidenceNote": "Article text and dating inspected during this research session; timestamps record session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Commercial vessels were attacked near Romania on Friday, prompting security concerns.",
+          "sourceIds": [
+            "bs-r",
+            "bs-a",
+            "bs-b"
+          ]
+        },
+        {
+          "text": "European officials condemned the attacks and identified threats to navigation and European security.",
+          "sourceIds": [
+            "bs-r",
+            "bs-a"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Who bears responsibility for escalating risks to civilian Black Sea navigation? Position A: European officials, reported by Radio Romania International, blame Russian attacks and describe them as threats to maritime and European security; Kallas questions Moscow's willingness to end the war. Position B: Russia's Foreign Ministry, reported by Reuters, blames Kyiv and alleges that Ukraine's grain corridor is used to carry military cargo. The positions are attributed to the respective officials.",
+          "sourceIds": [
+            "bs-a",
+            "bs-b"
+          ]
+        },
+        {
+          "text": "The evidence establishes commercial shipping incidents and competing official accounts. AP reports Romania's cited flight paths and earlier debris analysis, but the selected articles do not independently examine that evidence or substantiate Russia's cargo allegations. Kyiv's reported denial of targeting civilian shipping does not by itself establish every vessel's use. Russia's full-scale invasion remains the established context; its broader counter-accusation is not evidence that Ukraine conducted these three attacks.",
+          "sourceIds": [
+            "bs-r",
+            "bs-a",
+            "bs-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Independent forensic attribution of individual incidents and verification of cargo allegations.",
+        "Whether the proposed holiday ceasefires will protect maritime traffic.",
+        "Future navigation risks and diplomatic responses."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Dan attributes the attacks to Russia; Kallas regards them as evidence Moscow does not want to end the war.",
+          "sourceIds": [
+            "bs-r",
+            "bs-a"
+          ],
+          "reason": "Reported official attribution and inference about intent; underlying data and intentions not independently examined."
+        },
+        {
+          "text": "Russia alleges military shipments use Ukraine's grain corridor and assigns responsibility for escalation to Kyiv.",
+          "sourceIds": [
+            "bs-b"
+          ],
+          "reason": "Allegations not independently demonstrated by the selected reporting."
+        }
+      ]
+    },
+    {
+      "id": "bangladesh-post-clash-security-2026-12-20",
+      "eventId": "as-bangladesh-hasina-return-unrest-2026",
+      "title": "Bangladesh reinforces security as Hasina and government dispute responsibility for fatal clashes",
+      "summary": "Bangladesh reinforced security deployments on Sunday after deadly clashes involving supporters of former prime minister Sheikh Hasina. The home minister reported eight deaths based on police information and said responsibility for the shootings remained unresolved. Hasina blamed the government and called for an independent inquiry.",
+      "whyItMatters": "Political instability in Bangladesh may affect civil rights, economic confidence and relations with India, where Hasina remains in exile.",
+      "region": "South Asia",
+      "tags": [
+        "Bangladesh",
+        "India",
+        "Sheikh Hasina",
+        "Awami League",
+        "protests",
+        "security",
+        "accountability"
+      ],
+      "selectionRationale": "A serious domestic political crisis with regional diplomatic implications, covered by independent domestic, international and Indian newsrooms.",
+      "evidenceNote": "Casualty estimates differ by source and method; the police tally is attributed rather than asserted as final. Hasina's higher figures and claims of a deliberate massacre remain unverified.",
+      "articles": [
+        {
+          "id": "bd-r",
+          "role": "reference",
+          "headline": "Bangladesh deploys security personnel after protest deaths",
+          "url": "https://www.straitstimes.com/asia/south-asia/bangladesh-deploys-security-personnel-after-protest-deaths",
+          "publishedAt": "2026-12-20",
+          "genre": "AFP dispatch hosted by The Straits Times",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Agence France-Presse (via The Straits Times)",
+            "domain": "straitstimes.com",
+            "country": "France",
+            "ownership": "Agence France-Presse",
+            "ownershipGroup": "afp",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Security deployments and political background",
+            "rationale": "Documents the police tally, mobilization and the wider dispute over Hasina's possible return."
+          },
+          "summary": "Security forces were deployed following deadly unrest involving Hasina supporters; the report attributes the death tally to police and injuries to hospitals.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-21T07:59:35.084Z",
+            "method": "research-tool",
+            "note": "Full AFP wire text readable without login or payment; host published Dec 20 16:00 and updated 18:12; subscription promotion separate from article."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-21T07:59:35.084Z",
+            "contentHash": null,
+            "evidenceNote": "Article text and dating inspected during this research session; timestamps record session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "bd-a",
+          "role": "contrast_a",
+          "headline": "Govt to get tough on violence in Gopalganj: Salahuddin",
+          "url": "https://unb.com.bd/category/Bangladesh/govt-to-get-tough-on-violence-in-gopalganj-salahuddin/203190",
+          "publishedAt": "2026-12-20",
+          "genre": "Original United News of Bangladesh reporting",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "United News of Bangladesh",
+            "domain": "unb.com.bd",
+            "country": "Bangladesh",
+            "ownership": "United News of Bangladesh private news agency",
+            "ownershipGroup": "unb",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Public-order justification and unresolved forensic responsibility",
+            "rationale": "Reports the minister's case for a tougher response, alleged armed attacks and caveat about pending post-mortem reports."
+          },
+          "summary": "The home minister describes the violence as instigated by the banned Awami League, but says it is not yet possible to determine who fired the fatal shots.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-21T07:59:35.084Z",
+            "method": "research-tool",
+            "note": "Full text readable; original Dec 20 14:03, update 15:48, no timezone displayed."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-21T07:59:35.084Z",
+            "contentHash": null,
+            "evidenceNote": "Article text and dating inspected during this research session; timestamps record session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "bd-b",
+          "role": "contrast_b",
+          "headline": "'Planned massacre': Hasina slams B'desh govt over Gopalganj protest killings",
+          "url": "https://english.zeenews.com/world/article-sheikh-hasina-bangladesh-violence-tarique-rahman-government-12-killed-200-injured-un-probe-3165337",
+          "publishedAt": "2026-12-20T13:42:00Z",
+          "genre": "Zee News report edited by Subhrajit Roy",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "Zee News",
+            "domain": "zeenews.com",
+            "country": "India",
+            "ownership": "Zee Media Corporation",
+            "ownershipGroup": "zee-media",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Hasina's allegation of deliberate state repression",
+            "rationale": "Reports Hasina's allegation of intentional killings and demand for independent international investigation."
+          },
+          "summary": "Hasina claims the government deliberately targeted protesters and asks international organizations to examine the violence; her casualty figures are allegations.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-21T07:59:35.084Z",
+            "method": "research-tool",
+            "note": "Full text readable; published 19:12 IST, updated 19:59 IST; UTC converted; no other originating newsroom credited in body."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-21T07:59:35.084Z",
+            "contentHash": null,
+            "evidenceNote": "Article text and dating inspected during this research session; timestamps record session completion, not a historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Fatal clashes occurred on Saturday in Gopalganj and Madaripur involving supporters of the ousted leader and security personnel.",
+          "sourceIds": [
+            "bd-r",
+            "bd-a",
+            "bd-b"
+          ]
+        },
+        {
+          "text": "Police information gave a toll of eight deaths by Sunday.",
+          "sourceIds": [
+            "bd-r",
+            "bd-a"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Were the fatal clashes primarily the result of organized anti-government violence requiring a security response, or deliberate government repression of protesters? Position A: Home Minister Salahuddin Ahmed, reported by UNB, alleges Awami League instigation and armed attacks and defends tougher security measures, while awaiting autopsy findings. Position B: Hasina, reported by Zee News, alleges a deliberate massacre by the government and demands independent investigation. The arguments belong to the quoted political actors.",
+          "sourceIds": [
+            "bd-a",
+            "bd-b"
+          ]
+        },
+        {
+          "text": "AFP and UNB corroborate the police tally, and reporting documents both unrest and the opposing accusations. The minister acknowledges the origin of the fatal shots remains undetermined. Hasina's higher tally is not independent proof of responsibility or intent, and the difference in reported totals does not itself constitute editorial divergence.",
+          "sourceIds": [
+            "bd-r",
+            "bd-a",
+            "bd-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Who fired the fatal shots and whether any orders were unlawful.",
+        "Final casualty figures and results of forensic or independent investigations.",
+        "Whether Hasina will return and how the government and India will respond."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "The minister alleges Awami League-directed violence and suggests some victims may have been shot by other participants.",
+          "sourceIds": [
+            "bd-a"
+          ],
+          "reason": "Official account; the minister explicitly says forensic results are pending."
+        },
+        {
+          "text": "Hasina alleges a planned massacre and gives a higher death toll.",
+          "sourceIds": [
+            "bd-b"
+          ],
+          "reason": "Opposition leader's claims, not independently established."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A post by journalist Sidhant Sibal reproduced in contemporaneous Zee News reporting, rather than observed directly on X, foregrounds Hasina's condemnation of the clashes and reports casualties without assigning responsibility in the reproduced text. This is a narrow observation of one journalist's framing, not a measure of public opinion.",
+        "examples": [
+          "https://x.com/sidhant/status/2134635291226816816"
+        ]
+      }
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-21T07:59:35.084Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Source review completed 2026-12-21T07:59:35.084Z; nine article pages inspected without a payment or login prompt; original metadata and originating newsroom credited, date-only precision where clock or timezone unclear. Global News Dec 20 AP version traced to same original AP report dated Dec 19 at https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914; Reuters Black Sea contrast original Dec 18 dateline on Dec 19 Internazionale host. BTA and Yahoo leads inaccessible; replaced with RRI and Internazionale respectively. Straits Times AFP text readable; subscription promotion separate from article. Zee IST converted to UTC. No immutable cutoff capture or fingerprint verified; undetected edits possible. Existing Yemen and Ukraine IDs reused; Bangladesh/Hasina archive search returned no matches, so new event ID assigned. X observation completed 2026-12-21T07:59:35.084Z: native X search for Jeddah OR Gopalganj OR Romania since Dec 20 until Dec 21 returned access error. Yemen wider queries Jeddah, Khazeen, coalition, Houthis, X, Dawn on Dec 20 and adjacent dates: https://www.dawn.com/news/2052552 published Dec 20 and updated 13:47 Pakistan time reproduces https://x.com/CJFCSpox/status/2134541452021776594, decoded 2026-12-20T06:48:34.681Z; direct status access error. AnewZ also reproduces post and older Dec 18/19 statements; earlier dates excluded. No video inspected. Bangladesh wider queries Hasina, Gopalganj, Salahuddin, Awami League, Sidhant, X: selected Zee article published 19:12 IST, updated 19:59 IST reproduces https://x.com/sidhant/status/2134635291226816816, decoded 2026-12-20T13:01:27.691Z; direct status access error. Text only, linked material not inspected. Romania wider queries Romania, Black Sea ships, Canada, Anita Anand, Ed Miliband, X: Eastern Herald https://easternherald.com/2026/12/20/zakharova-miliband-black-sea-ceasefire-demand-london/ reproduces https://twitter.com/Ed_Miliband/status/2134403332802285732 but decoded 2026-12-19T21:39:44.493Z is previous Paris day, and direct access failed. Sky Dec 19 reporting corroborates earlier timing; Eastern Herald date label not used as post timestamp. Global News quotes Anand but lacks exact status link; Militarnyi search lead mentioned a video post but opened article did not expose identifiable post link or text. No eligible Romania discourse example. Historical trend/volume unavailable for all three; xAttention omitted independently. No X content establishes news facts. Current reproductions not immutable historical captures. Schema and semantic checks performed before branch update; full validator and build via CI."
+  }
+}
