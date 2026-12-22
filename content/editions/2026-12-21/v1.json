@@ -1,0 +1,591 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-21",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-21T22:59:59Z",
+  "recordedAt": "2026-12-22T07:32:52.095Z",
+  "kind": "daily",
+  "selectionSummary": "Editorial selection based consistently on cross-border consequences, independent reporting breadth and lasting significance. Semiconductor trade restrictions, Gaza ceasefire implementation and the eastern Congo conflict were selected; maritime disruption in Hormuz and the Red Sea and developments in Ukraine were also considered. The selection is not an objective ranking.",
+  "snapshot": {
+    "summary": "Three disputes over security conditions: technology exports, implementation of a ceasefire, and territorial control in a regional conflict.",
+    "connections": [
+      "Governments and armed actors invoke security to justify incompatible policies.",
+      "Documented decisions and attributed claims must be distinguished from evidence of compliance, effectiveness or control."
+    ],
+    "uncertainties": [
+      "US presidential signature and implementation of export restrictions.",
+      "Sequencing and implementation of Gaza's agreed measures.",
+      "Independent confirmation of control in Sange and the trajectory of civilian displacement."
+    ]
+  },
+  "stories": [
+    {
+      "id": "us-chip-export-controls-2026-12-21",
+      "eventId": "gl-nvidia-leadership-export-controls-2026",
+      "title": "US Congress advances tighter AI chip export controls as China objects",
+      "summary": "The US House approved legislation strengthening controls on advanced chip exports on Monday after Senate passage. The package would increase congressional oversight and require safeguards against diversion. Beijing objected to the restrictions. Presidential signature was still pending at cutoff.",
+      "whyItMatters": "Advanced semiconductors underpin AI infrastructure, industrial competition and military capabilities. US restrictions affect China, allied equipment makers and global technology supply chains.",
+      "region": "North America / East Asia",
+      "tags": [
+        "United States",
+        "China",
+        "semiconductors",
+        "AI",
+        "Nvidia",
+        "export controls"
+      ],
+      "selectionRationale": "International technology and security consequences, multiple independent newsrooms and potentially durable trade restrictions.",
+      "evidenceNote": "House passage is reported by AP and corroborated by additional contemporaneous Reuters reporting and the House floor record; the selected Senate-focused reports precede the House decision. No inference of proven illicit diversion follows from proposed safeguards.",
+      "articles": [
+        {
+          "id": "chip-r",
+          "role": "reference",
+          "headline": "House passes bill to tighten AI export controls in aftermath of Nvidia hearings",
+          "url": "https://www.audacy.com/newsradiowrva/news/business/chips-china-nvidia-export-controls-c9e2cf6aa5d50855eb8328f43faa74f7",
+          "publishedAt": "2026-12-21T21:36:00Z",
+          "genre": "Original AP wire news reporting by Kevin Freking, syndicated",
+          "publishedPrecision": "datetime",
+          "outlet": {
+            "name": "Associated Press (via Audacy)",
+            "domain": "audacy.com",
+            "country": "United States",
+            "ownership": "Associated Press",
+            "ownershipGroup": "ap",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Legislative reference",
+            "rationale": "Documents House approval and describes proposed enforcement provisions."
+          },
+          "summary": "The House voted 331–0 after Senate passage. The package addresses congressional review, chip location verification and coordination with allies.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-22T07:32:52.095Z",
+            "method": "research-tool",
+            "note": "Full wire article readable; host displays Dec 21 4:36 PM ET, converted to UTC; originating AP article also inspected."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-22T07:32:52.095Z",
+            "contentHash": null,
+            "evidenceNote": "Article inspected during this research session; timestamp records session completion, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "chip-a",
+          "role": "contrast_a",
+          "headline": "US Senate passes export-control legislation amid Nvidia concerns",
+          "url": "https://www.investing.com/news/stock-market-news/us-senate-passes-exportcontrol-legislation-amid-nvidia-concerns-5097233",
+          "publishedAt": "2026-12-20",
+          "genre": "Original Reuters wire reporting by David Shepardson, syndicated",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Reuters (via Investing.com)",
+            "domain": "investing.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "National-security rationale",
+            "rationale": "Reports the senators' argument that stronger oversight protects advanced technology; also includes competing concerns."
+          },
+          "summary": "Senators Pete Ricketts and Chuck Schumer support tighter controls and enforcement, citing risks associated with advanced chips reaching China.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-22T07:32:52.095Z",
+            "method": "research-tool",
+            "note": "Full wire text readable; Dec 20 original, updated Dec 21; clock timezone not established."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-22T07:32:52.095Z",
+            "contentHash": null,
+            "evidenceNote": "Article inspected during this research session; timestamp records session completion, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "chip-b",
+          "role": "contrast_b",
+          "headline": "China threatens ‘measures’ as US Senate passes chip export bill",
+          "url": "https://m.aa.com.tr/en/asia-pacific/china-threatens-measures-as-us-senate-passes-chip-export-bill/4166050",
+          "publishedAt": "2026-12-21",
+          "genre": "Original news reporting by Waleed Tariq",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Anadolu",
+            "domain": "aa.com.tr",
+            "country": "Türkiye",
+            "ownership": "Anadolu Agency, state news agency",
+            "ownershipGroup": "anadolu",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Chinese trade-policy objection",
+            "rationale": "Foregrounds the Chinese foreign ministry's objection to the security rationale."
+          },
+          "summary": "Spokesperson Guo Jiakun argues the restrictions politicize trade and says Beijing will protect its interests.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-22T07:32:52.095Z",
+            "method": "research-tool",
+            "note": "Article text readable without payment or login; date visible, clock not relied upon."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-22T07:32:52.095Z",
+            "contentHash": null,
+            "evidenceNote": "Article inspected during this research session; timestamp records session completion, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "The Senate approved legislation tightening advanced semiconductor export controls on December 20.",
+          "sourceIds": [
+            "chip-r",
+            "chip-a",
+            "chip-b"
+          ]
+        },
+        {
+          "text": "The package addresses mechanisms to prevent diversion of advanced chips and strengthen export restrictions.",
+          "sourceIds": [
+            "chip-r",
+            "chip-a",
+            "chip-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Are stronger US chip export controls necessary to protect national security, or an excessive politicization of technology trade? Position A: Senators Ricketts and Schumer, reported by Reuters, cite national security and technology leadership and concerns about advanced chips reaching China. Position B: Guo Jiakun, reported by Anadolu, argues that Washington overextends its national-security rationale and undermines market-based cooperation. These are attributed policy positions, not the newsrooms' endorsements.",
+          "sourceIds": [
+            "chip-a",
+            "chip-b"
+          ]
+        },
+        {
+          "text": "The reports converge on the legislative effort; AP documents subsequent House approval. They do not prove illicit diversion, demonstrate that the controls will achieve the asserted security benefits, or establish that all restrictions are unjustified. Chinese countermeasures remain prospective.",
+          "sourceIds": [
+            "chip-r",
+            "chip-a",
+            "chip-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Presidential signature and implementation of the package.",
+        "Effectiveness of monitoring and allied cooperation.",
+        "Nature and extent of any Chinese response."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "The US senators argue tighter controls are needed to prevent security risks arising from advanced chip access.",
+          "sourceIds": [
+            "chip-a"
+          ],
+          "reason": "Policy rationale and predicted effectiveness, not independently established outcomes."
+        },
+        {
+          "text": "Guo says the US abuses export controls and will face protective measures from China.",
+          "sourceIds": [
+            "chip-b"
+          ],
+          "reason": "Attributed diplomatic characterization and prospective response."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "In posts reproduced in contemporaneous ZeroHedge coverage, rather than observed directly on X, ZeroHedge initially misreported a procedural development and then corrected it; Daniel Eth later emphasized the unanimity of the House vote. This small sample illustrates procedural framing and correction, not independent evidence of the vote or platform-wide opinion.",
+        "examples": [
+          "https://x.com/zerohedge/status/2135058735479603569",
+          "https://x.com/zerohedge/status/2135060812452520361",
+          "https://x.com/daniel_271828/status/2135127207102357722"
+        ]
+      }
+    },
+    {
+      "id": "gaza-demilitarization-roadmap-2026-12-21",
+      "eventId": "me-gaza-stabilization-force-2026",
+      "title": "Gaza ceasefire talks expose dispute over disarmament and withdrawal sequencing",
+      "summary": "Israeli Prime Minister Gadi Eisenkot met Board of Peace representatives Tony Blair and Nickolay Mladenov on Monday and spoke with Egypt's president. The board emphasized verified demilitarization; Hamas sources told Asharq Al-Awsat that the entire agreed roadmap, including humanitarian provisions and withdrawal, must be implemented rather than disarmament alone.",
+      "whyItMatters": "Sequencing of arms arrangements, Israeli withdrawal, reconstruction and humanitarian access affects Palestinian civilians, Israeli security and the prospects for regional stability.",
+      "region": "Middle East",
+      "tags": [
+        "Gaza",
+        "Israel",
+        "Hamas",
+        "Egypt",
+        "ceasefire",
+        "reconstruction",
+        "disarmament"
+      ],
+      "selectionRationale": "Major humanitarian and diplomatic consequences, independent international and regional coverage, and lasting implications for implementation of the ceasefire.",
+      "evidenceNote": "Statements of commitment do not establish compliance. The complete agreed documents were not independently audited; unnamed Hamas sources' accounts are attributed.",
+      "articles": [
+        {
+          "id": "gaza-r",
+          "role": "reference",
+          "headline": "Board of Peace says Gaza demilitarisation has chance to succeed after Eisenkot meeting",
+          "url": "https://www.investing.com/news/commodities-news/board-of-peace-says-gaza-demilitarisation-has-chance-to-succeed-after-eisenkot-meeting-5098631",
+          "publishedAt": "2026-12-21",
+          "genre": "Original Reuters wire reporting by Eman Abouhassira, syndicated",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Reuters (via Investing.com)",
+            "domain": "investing.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Diplomatic reference",
+            "rationale": "Documents the meeting, the board's conditions and diplomatic context."
+          },
+          "summary": "The board said withdrawal and reconstruction depended on verified demilitarization and outlined continuing diplomacy.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-22T07:32:52.095Z",
+            "method": "research-tool",
+            "note": "Full wire text readable; original Dec 21, updated same day; timezone of host clock not confirmed."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-22T07:32:52.095Z",
+            "contentHash": null,
+            "evidenceNote": "Article inspected during this research session; timestamp records session completion, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "gaza-a",
+          "role": "contrast_a",
+          "headline": "Eisenkot speaks with Egypt’s Sissi, stresses joint interest in disarming Hamas",
+          "url": "https://www.timesofisrael.com/eisenkot-speaks-with-egypts-sissi-stresses-joint-interest-in-disarming-hamas/",
+          "publishedAt": "2026-12-21",
+          "genre": "Original reported news by Times of Israel staff with agency contributions",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "The Times of Israel",
+            "domain": "timesofisrael.com",
+            "country": "Israel",
+            "ownership": "Privately owned Times of Israel publisher",
+            "ownershipGroup": "times-of-israel",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Prioritizing demilitarization",
+            "rationale": "Foregrounds Israeli and board officials' arguments for urgent disarmament and removal of Hamas governance."
+          },
+          "summary": "Israeli officials stress disarmament; the defence minister describes a limited time for diplomacy before Israel acts on its own.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-22T07:32:52.095Z",
+            "method": "research-tool",
+            "note": "Full text readable; Dec 21 displayed, timezone not independently verified; original newsroom reporting distinguished from agency contributions."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-22T07:32:52.095Z",
+            "contentHash": null,
+            "evidenceNote": "Article inspected during this research session; timestamp records session completion, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "gaza-b",
+          "role": "contrast_b",
+          "headline": "Hamas Insists on Full Implementation of Gaza Roadmap Without Selective Measures",
+          "url": "https://english.aawsat.com/arab-world/5355321-hamas-insists-full-implementation-gaza-roadmap-without-selective-measures",
+          "publishedAt": "2026-12-21",
+          "genre": "Original interview-based reporting from Gaza",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Asharq Al-Awsat",
+            "domain": "aawsat.com",
+            "country": "United Kingdom",
+            "ownership": "Saudi Research and Media Group, London-based publication",
+            "ownershipGroup": "srmg",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Full roadmap and linked implementation",
+            "rationale": "Reports unnamed Hamas sources' argument against selective disarmament without the other measures."
+          },
+          "summary": "Sources insist on humanitarian provisions and gradual Israeli withdrawal alongside practical arms arrangements under a single authority.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-22T07:32:52.095Z",
+            "method": "research-tool",
+            "note": "Full text readable; Dec 21 displayed, time zone uncertain; unnamed sources explicitly attributed."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-22T07:32:52.095Z",
+            "contentHash": null,
+            "evidenceNote": "Article inspected during this research session; timestamp records session completion, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Eisenkot met representatives of the Board of Peace amid renewed discussions on the Gaza roadmap.",
+          "sourceIds": [
+            "gaza-r",
+            "gaza-a"
+          ]
+        },
+        {
+          "text": "Disarmament is a central unresolved issue in implementation of the agreements.",
+          "sourceIds": [
+            "gaza-r",
+            "gaza-a",
+            "gaza-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Should verified demilitarization be a precondition for withdrawal and reconstruction, or should the roadmap's humanitarian, withdrawal and arms provisions be implemented as interdependent steps? Position A: Israeli officials and board representatives, reported by The Times of Israel and Reuters, prioritize disarmament and time-limited diplomacy. Position B: Unnamed Hamas sources interviewed by Asharq Al-Awsat reject selective implementation, citing humanitarian obligations, gradual withdrawal and arrangements for arms under a single authority.",
+          "sourceIds": [
+            "gaza-a",
+            "gaza-b",
+            "gaza-r"
+          ]
+        },
+        {
+          "text": "The parties profess commitment to the roadmap but disagree about sequencing and conditions. Their statements document the dispute, not actual compliance or willingness to fulfill the entire agreement. The selected articles do not independently establish a final agreed schedule.",
+          "sourceIds": [
+            "gaza-r",
+            "gaza-a",
+            "gaza-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether arms arrangements and verification will be agreed.",
+        "Sequencing of withdrawal, reconstruction and humanitarian measures.",
+        "Whether continuing violence will undermine implementation."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Israeli officials argue urgent disarmament is necessary and threaten further unilateral action if diplomacy fails.",
+          "sourceIds": [
+            "gaza-a"
+          ],
+          "reason": "Attributed security assessment and future action, not an established outcome."
+        },
+        {
+          "text": "Hamas sources say they are prepared to discuss arrangements for arms within full roadmap implementation.",
+          "sourceIds": [
+            "gaza-b"
+          ],
+          "reason": "Unnamed sources' account; no independent confirmation of implementation."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "In a post reproduced in contemporaneous JNS coverage, rather than observed directly on X, Nickolay Mladenov frames verified demilitarization and civilian governance as serving shared Palestinian and Israeli security interests and calls for concrete commitments. This is one official's framing, not evidence of compliance or wider public opinion.",
+        "examples": [
+          "https://x.com/nmladenov/status/2134981755270480101"
+        ]
+      }
+    },
+    {
+      "id": "drc-sange-control-dispute-2026-12-21",
+      "eventId": "af-dr-congo-frn-south-kivu-2026",
+      "title": "Eastern Congo: disputed control of Sange after fighting in South Kivu",
+      "summary": "After fighting on December 20 between Congolese forces and FRN rebels, Radio Okapi reported relative calm in Sange on Monday, with shops closed and residents having fled. Local-source accounts described rebel presence and an army retreat; the provincial government disputed claims that the town had fallen.",
+      "whyItMatters": "The conflict contributes to displacement and regional instability near Burundi and Rwanda, and complicates diplomatic efforts to end fighting in eastern Congo.",
+      "region": "Central Africa",
+      "tags": [
+        "DR Congo",
+        "South Kivu",
+        "Sange",
+        "FRN",
+        "Rwanda",
+        "Burundi",
+        "displacement"
+      ],
+      "selectionRationale": "Cross-border security and humanitarian consequences, independent Congolese and international reporting, and significance for regional diplomacy.",
+      "evidenceNote": "Reporting about territorial control is time-sensitive. Local witnesses and provincial officials give divergent accounts of the same alleged takeover; subsequent changes cannot be ruled out. Rwanda contests allegations of support for rebels.",
+      "articles": [
+        {
+          "id": "drc-r",
+          "role": "reference",
+          "headline": "Accalmie à Sange après de violents combats FARDC-FRN",
+          "url": "https://www.radiookapi.net/2026/12/21/actualite/securite/accalmie-sange-apres-de-violents-combats-fardc-frn",
+          "publishedAt": "2026-12-21",
+          "genre": "Original French-language newsroom reporting",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "Radio Okapi",
+            "domain": "radiookapi.net",
+            "country": "DR Congo",
+            "ownership": "UN mission MONUSCO-managed radio",
+            "ownershipGroup": "radio-okapi",
+            "ownershipSource": "https://www.radiookapi.net/page/propos"
+          },
+          "lens": {
+            "label": "Civilian conditions and conflicting accounts",
+            "rationale": "Reports relative calm, civilian flight and competing accounts of the military situation."
+          },
+          "summary": "The town was quiet after fighting; residents had fled and businesses were closed. The report distinguishes witness accounts from military statements.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-22T07:32:52.095Z",
+            "method": "research-tool",
+            "note": "Full article readable; Dec 21 displayed; clock timezone not independently confirmed."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-22T07:32:52.095Z",
+            "contentHash": null,
+            "evidenceNote": "Article inspected during this research session; timestamp records session completion, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "drc-a",
+          "role": "contrast_a",
+          "headline": "Sud-Kivu : ce que l’on sait de la situation à Sange",
+          "url": "https://actualite.cd/2026/12/20/sud-kivu-ce-que-lon-sait-de-la-situation-sange",
+          "publishedAt": "2026-12-20",
+          "genre": "Original French-language local-source reporting",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "ACTUALITE.CD",
+            "domain": "actualite.cd",
+            "country": "DR Congo",
+            "ownership": "Next Corp",
+            "ownershipGroup": "next-corp",
+            "ownershipSource": "https://actualite.cd/2023/08/04/4-aout-2016-4-aout-2023-actualitecd-totalise-7-ans"
+          },
+          "lens": {
+            "label": "Local-source evidence of rebel control",
+            "rationale": "Reports local sources challenging the official account, while including the army's denial."
+          },
+          "summary": "Multiple local accounts described rebel presence and an army withdrawal, conflicting with official assurances.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-22T07:32:52.095Z",
+            "method": "research-tool",
+            "note": "Full text readable; Dec 20 displayed, clock timezone not independently established."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-22T07:32:52.095Z",
+            "contentHash": null,
+            "evidenceNote": "Article inspected during this research session; timestamp records session completion, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "drc-b",
+          "role": "contrast_b",
+          "headline": "Sud-Kivu: « la cité de Sange demeure sous le contrôle des FARDC » ( Gouvernement provincial)",
+          "url": "https://www.mediacongo.net/article-actualite-170865_sud_kivu_la_cite_de_sange_demeure_sous_le_controle_des_fardc_gouvernement_provincial.html",
+          "publishedAt": "2026-12-21",
+          "genre": "Original French-language report on provincial statement",
+          "publishedPrecision": "date",
+          "outlet": {
+            "name": "MediaCongo",
+            "domain": "mediacongo.net",
+            "country": "DR Congo",
+            "ownership": "Private Congolese news portal; ultimate ownership not independently established",
+            "ownershipGroup": "mediacongo",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Provincial government's denial",
+            "rationale": "Reports provincial spokesperson Didier Kabi's denial that rebels captured Sange."
+          },
+          "summary": "The provincial government says the army retains control and urges residents not to believe claims to the contrary.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-22T07:32:52.095Z",
+            "method": "research-tool",
+            "note": "Full article readable; Dec 21 displayed; MediaCongo credited as originating newsroom."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-22T07:32:52.095Z",
+            "contentHash": null,
+            "evidenceNote": "Article inspected during this research session; timestamp records session completion, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Fighting took place around Sange on December 20.",
+          "sourceIds": [
+            "drc-r",
+            "drc-a"
+          ]
+        },
+        {
+          "text": "Residents fled amid the fighting.",
+          "sourceIds": [
+            "drc-r",
+            "drc-a"
+          ]
+        },
+        {
+          "text": "Congolese officials disputed claims that the town had fallen.",
+          "sourceIds": [
+            "drc-r",
+            "drc-a",
+            "drc-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Did FRN rebels capture Sange on December 20, or did government forces retain control? Position A: ACTUALITE.CD reports multiple local-source accounts of rebel presence and government-force withdrawal. Position B: Provincial spokesperson Didier Kabi, reported by MediaCongo, denies the claimed takeover and maintains the army controls Sange. The latter is an attributed official statement rather than independent observation.",
+          "sourceIds": [
+            "drc-a",
+            "drc-b"
+          ]
+        },
+        {
+          "text": "Radio Okapi reports calm and displacement on Monday, as well as witness accounts and military statements. Local-source reporting provides evidence beyond the official denial, but the selected sources do not establish complete or lasting territorial control. The disagreement concerns the reported takeover; changing conditions over time are not themselves an editorial difference.",
+          "sourceIds": [
+            "drc-r",
+            "drc-a",
+            "drc-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Who controlled the entire town at cutoff and whether control changed subsequently.",
+        "Extent of displacement and humanitarian access.",
+        "Prospects for regional de-escalation."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Local sources say the rebels entered Sange after government forces withdrew.",
+          "sourceIds": [
+            "drc-a",
+            "drc-r"
+          ],
+          "reason": "Multiple local accounts, but full territorial control not independently established."
+        },
+        {
+          "text": "Kabi says Sange remains under government-force control.",
+          "sourceIds": [
+            "drc-b"
+          ],
+          "reason": "Official denial not independently verified."
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-22T07:32:52.095Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Research session completed 2026-12-22T07:32:52.095Z; nine article pages opened and read without compulsory payment/login; originating newsrooms credited, date-only precision where clock/timezone not verified. AP via Audacy selected because original AP clock not visible; the ABC copy was published after cutoff, Reuters brief too sparse for reference, MarketScreener copy had login interface. Investing.com syndications read as Reuters, not independent additional outlets. AP House vote additionally checked against contemporary House floor record and Reuters brief. Original French reporting inspected for Congo. Ownership sources included where checked; MediaCongo ultimate ownership not established. Existing Nvidia and Gaza event IDs reused; prior v1 editions checked for Congo-related event and new ID assigned. No historical capture or fingerprint verified; current text may have been edited. X observation completed 2026-12-22T07:32:52.095Z: public native X search for chip export OR Nvidia OR Sange OR Eisenkot since:2026-12-21 until:2026-12-22 returned access error. Wider chip queries included Nvidia, chip export, Senate, House, Ricketts, Jim Banks, X, tweet, Dec 20–22. ZeroHedge https://www.zerohedge.com/markets/china-will-surely-retaliate-congress-one-vote-away-handing-trump-chip-bill-could-blow-truce dated Dec 21, explicit 4:50pm ET update (21:50Z), reproduces https://x.com/zerohedge/status/2135058735479603569 decoded 2026-12-21T17:04:04.668Z, https://x.com/zerohedge/status/2135060812452520361 decoded 2026-12-21T17:12:19.857Z and https://x.com/daniel_271828/status/2135127207102357722 decoded 2026-12-21T21:36:09.575Z; direct status access errors. Same-account initial error and correction not treated as rival positions or news evidence. Host displayed time lacks timezone; explicit ET update establishes pre-cutoff chronology, not an immutable capture. ValueWalk https://www.valuewalk.com/senate-passes-ai-chip-export-controls-house-vote/ reproduces https://x.com/SenatorBanks/status/2134649555484627216 decoded 2026-12-20T13:58:08.555Z, outside Paris window; direct access error. AP Schumer quote lacks exact status link; National lead lacked observable reproduced post text; Dec 22 Survivalnomics reproduction excluded. Gaza wider queries Eisenkot, Mladenov, Board of Peace, Gaza disarmament, X and tweet, adjacent dates: JNS https://www.jns.org/news/israel-news/after-eisenkot-meeting-board-of-peaces-mladenov-stresses-need-for-gaza-demilitarization dated Dec 21 (08:48 sidebar listing, timezone unstated) reproduces https://x.com/nmladenov/status/2134981755270480101 decoded 2026-12-21T11:58:11.156Z; direct access error. Times of Israel link https://x.com/BoardOfPeace/status/2135022421598150979 decoded 2026-12-21T14:39:46.764Z, direct access error; image statement not independently inspected, excluded. Congo wider queries Sange, Uvira, FRN, FARDC, Didier Kabi, X, Twitter, French equivalents, adjacent dates: AP-derived https://www.wol.com/2026/12/21/rebels-seize-town-of-sange-in-eastern-congo-in-latest-advance-a-local-official-and-residents-say/ quotes Kabi's X statement but no exact status URL or verified original timestamp; excluded. https://www.kivumedia.com/en/south-kivu-control-of-sange-disputed-provincial-government-denies-frn-has-taken-the-town/ inaccessible. Other regional coverage lacked exact attributable status links and timestamps; Al Jazeera Dec 22 lead after cutoff. No usable Congo discourse established. Historical trend/volume unavailable for each story; xAttention omitted independently. No inference of low attention. Reproductions currently retrieved, not immutable historical captures; subsequent edits possible. X is not used to establish news facts."
+  }
+}
