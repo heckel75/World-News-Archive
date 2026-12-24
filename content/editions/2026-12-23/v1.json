@@ -1,0 +1,611 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-23",
+  "cutoff": "2026-12-23T22:59:59Z",
+  "recordedAt": "2026-12-24T07:30:36.773Z",
+  "kind": "daily",
+  "timezone": "Europe/Paris",
+  "selectionSummary": "Selected by cross-border consequences, breadth of independent contemporaneous coverage and enduring humanitarian, security or economic significance. Ukraine, Pakistan-Afghanistan and US-China trade each concern a distinct consequential development on December 23. Iran/Hormuz and Israeli diplomacy were also considered. The selection is editorial rather than an objective ranking.",
+  "snapshot": {
+    "summary": "Security rationales encounter independent evidence and competing assessments in two military conflicts and a major trade dispute.",
+    "connections": [
+      "Ukraine and Afghanistan highlight the distinction between military justifications and documented civilian harm.",
+      "The US-China extension illustrates how cooperation on trade can coexist with disagreement over technology security."
+    ],
+    "uncertainties": [
+      "Holiday ceasefire observance and civilian recovery.",
+      "Full casualty and targeting assessment in Paktika and prospects for de-escalation.",
+      "Implementation of the announced trade extension and unresolved chip legislation."
+    ]
+  },
+  "stories": [
+    {
+      "id": "ukraine-pre-christmas-strikes-2026-12-23",
+      "eventId": "eu-russia-ukraine-war-2022",
+      "title": "Russian strikes hit Ukraine before scheduled Christmas ceasefire",
+      "summary": "Russian strikes caused deaths, damage to homes and disruption of essential services in Ukraine on the eve of a US-mediated holiday ceasefire. Kyiv accused Moscow of deliberately inflicting civilian suffering; Russia described the attacks as targeting infrastructure supporting Ukrainian military operations.",
+      "whyItMatters": "Civilian protection, energy security and the credibility of temporary ceasefires are central to European security and prospects for a lasting settlement.",
+      "region": "Europe",
+      "tags": [
+        "Ukraine",
+        "Russia",
+        "Kyiv",
+        "ceasefire",
+        "civilian protection",
+        "energy"
+      ],
+      "selectionRationale": "Major ongoing international war, direct humanitarian consequences and implications for internationally mediated diplomacy, with independently originated reporting of opposed accounts.",
+      "evidenceNote": "Independent reporters documented civilian damage. The alleged military use of particular bridges and the intent behind attacks were not independently established. The Kyiv Independent is a developing article with an update near cutoff; only contemporaneously corroborated observations and morning statements are used.",
+      "articles": [
+        {
+          "id": "uk-r",
+          "role": "reference",
+          "headline": "An hourslong Russian barrage on the eve of a Christmas ceasefire kills 17 in Ukraine",
+          "url": "https://www.wral.com/news/ap/16ed4-russian-missile-barrages-kill-civilians-in-ukrainian-cities-on-eve-of-christmas-ceasefire/",
+          "publishedAt": "2026-12-23",
+          "publishedPrecision": "date",
+          "genre": "AP wire report by Yana Bzot and Vasilisa Stepanenko",
+          "outlet": {
+            "name": "Associated Press via WRAL",
+            "domain": "wral.com",
+            "country": "United States",
+            "ownership": "Associated Press nonprofit news cooperative",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Civilian impacts and ceasefire context",
+            "rationale": "Field reporting and attributed accounts from both sides distinguish observed destruction from military assertions."
+          },
+          "summary": "AP describes damaged homes and bridge disruption, reports official casualty figures and records the planned holiday pauses and Moscow's rationale.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-24T07:30:36.773Z",
+            "method": "research-tool",
+            "note": "Full body readable; Dec 23 posting and update shown; original date retained without unverified time precision."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-24T07:30:36.773Z",
+            "contentHash": null,
+            "evidenceNote": "Article inspected during this research session; timestamp records session completion, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-a",
+          "role": "contrast_a",
+          "headline": "'Utterly senseless evil' — Russia pounds Kyiv in waves of attacks, killing 7, injuring 30 ahead of Christmas truce",
+          "url": "https://kyivindependent.com/fires-blackouts-reported-across-kyiv-as-russia-strikes-ahead-of-christmas-truce/",
+          "publishedAt": "2026-12-22",
+          "publishedPrecision": "date",
+          "genre": "Developing original news report by Olena Goncharova, Tania Myronyshena and Volodymyr Ivanyshyn",
+          "outlet": {
+            "name": "The Kyiv Independent",
+            "domain": "kyivindependent.com",
+            "country": "Ukraine",
+            "ownership": "Independent Ukrainian newsroom; ultimate ownership not separately verified",
+            "ownershipGroup": "kyiv-independent",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Civilian harm and Kyiv's attribution of intent",
+            "rationale": "Foregrounds Ukrainian officials' accusations and reporters' observations of damaged infrastructure and interrupted services."
+          },
+          "summary": "The report documents civilian impacts and quotes Zelenskyy interpreting the attacks as deliberately destructive to civilian life.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-24T07:30:36.773Z",
+            "method": "research-tool",
+            "note": "Full body readable; originally Dec 22 at 11:20 PM, updated Dec 23 at 11:57 PM; displayed timezone not explicit. Later or chronologically uncertain additions excluded."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-24T07:30:36.773Z",
+            "contentHash": null,
+            "evidenceNote": "Article inspected during this research session; timestamp records session completion, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-b",
+          "role": "contrast_b",
+          "headline": "Russian forces strike two bridges in Kiev used for supplies to Ukrainian army",
+          "url": "https://tass.com/defense/2240223",
+          "publishedAt": "2026-12-23",
+          "publishedPrecision": "date",
+          "genre": "TASS state news agency report on Defense Ministry statement",
+          "outlet": {
+            "name": "TASS",
+            "domain": "tass.com",
+            "country": "Russia",
+            "ownership": "Russian state news agency",
+            "ownershipGroup": "tass",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Russian military-supply justification",
+            "rationale": "Relays the Russian Defense Ministry's claim that transport and energy infrastructure supported Ukrainian forces; does not independently substantiate military use."
+          },
+          "summary": "Moscow says the strikes hit infrastructure serving military supply and related operations, including two Kyiv bridges.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-24T07:30:36.773Z",
+            "method": "research-tool",
+            "note": "Full report readable; Moscow Dec 23 dateline; original time not verified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-24T07:30:36.773Z",
+            "contentHash": null,
+            "evidenceNote": "Article inspected during this research session; timestamp records session completion, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Russia conducted strikes affecting Kyiv on December 23.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "A major Kyiv bridge was struck and traffic was disrupted, according to local reporting.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a"
+          ]
+        },
+        {
+          "text": "Residential damage and electricity outages were reported.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a"
+          ]
+        },
+        {
+          "text": "The strikes occurred ahead of the scheduled US-mediated Christmas pause.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Were the strikes aimed at military-support infrastructure, or deliberately intended to harm civilian life and essential services? Position A: Zelenskyy and Ukrainian officials describe deliberate civilian harm; the Kyiv Independent supplies observations of damage and outages, but those observations do not by themselves establish intent. Position B: Russia's Defense Ministry, relayed by TASS, claims the bridges and related infrastructure were serving military logistics; no independent cargo or military-use evidence is supplied.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "What the evidence establishes: AP and Kyiv Independent field reporting establish civilian damage and disruption; Russia acknowledges striking infrastructure. Civilian use and possible military use can coexist. Neither a claimed military purpose nor observed civilian harm alone establishes the legality or intent of every strike. Russia's full-scale invasion remains the established context.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether the Christmas pause would be observed throughout its planned duration.",
+        "The extent of damage and restoration of essential services.",
+        "Military use of specific infrastructure and the intent and legality of individual attacks."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Russian Defense Ministry says struck infrastructure was supporting Ukrainian military operations.",
+          "sourceIds": [
+            "uk-b"
+          ],
+          "reason": "The selected reports do not independently verify military use of the particular targets."
+        },
+        {
+          "text": "Ukrainian leaders describe deliberate deprivation of civilian necessities.",
+          "sourceIds": [
+            "uk-a",
+            "uk-r"
+          ],
+          "reason": "Civilian damage is documented, but specific targeting intent remains an attributed assessment."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A Zelenskyy post reproduced in contemporaneous Indian Economic Observer coverage frames the strikes as deliberately destructive to civilian life and calls for international action. This describes one official account's framing, not verified reporting or wider public opinion.",
+        "examples": [
+          "https://x.com/ZelenskyyUa/status/2135651256580411511"
+        ]
+      }
+    },
+    {
+      "id": "pakistan-afghanistan-paktika-airstrikes-2026-12-23",
+      "eventId": "as-pakistan-reko-diq-mining-security-2026",
+      "title": "Pakistan and Afghanistan dispute civilian harm from Paktika airstrikes",
+      "summary": "Pakistan conducted airstrikes in eastern Afghanistan, asserting it targeted militants. Afghan officials reported civilian deaths, while the UN mission in Afghanistan independently reported civilian casualties, undermining Islamabad's categorical denial.",
+      "whyItMatters": "Escalation between neighboring states threatens regional security, civilian safety, cross-border trade and efforts to contain militant violence.",
+      "region": "Asia",
+      "tags": [
+        "Pakistan",
+        "Afghanistan",
+        "Paktika",
+        "UNAMA",
+        "civilian protection",
+        "border security"
+      ],
+      "selectionRationale": "Cross-border military escalation with humanitarian and regional-security implications, independently reported and subject to a materially disputed civilian-harm claim.",
+      "evidenceNote": "UNAMA's reported assessment is independent evidence of civilian harm, not proof of the complete casualty count or of every victim's status. Earlier archive event ID reused for the continuing cross-border escalation.",
+      "articles": [
+        {
+          "id": "pa-r",
+          "role": "reference",
+          "headline": "Pakistan carries out airstrikes in eastern Afghanistan, causing multiple casualties",
+          "url": "https://www.wral.com/news/ap/dd9fc-afghan-officials-say-new-pakistani-airstrikes-have-killed-12-people-mostly-women-and-children/",
+          "publishedAt": "2026-12-23",
+          "publishedPrecision": "date",
+          "genre": "AP wire report by Abdul Qahar Afghan and Munir Ahmed",
+          "outlet": {
+            "name": "Associated Press via WRAL",
+            "domain": "wral.com",
+            "country": "United States",
+            "ownership": "Associated Press nonprofit news cooperative",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Competing accounts and UN civilian-casualty findings",
+            "rationale": "Reports both governments' claims and independent UN mission assessment."
+          },
+          "summary": "AP describes the strikes and competing casualty accounts, including UNAMA's findings of civilian deaths and injuries.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-24T07:30:36.773Z",
+            "method": "research-tool",
+            "note": "Full body readable; Dec 23 host posting and update; original dateline date retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-24T07:30:36.773Z",
+            "contentHash": null,
+            "evidenceNote": "Article inspected during this research session; timestamp records session completion, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "pa-a",
+          "role": "contrast_a",
+          "headline": "Pakistan's precision strikes in Afghanistan kill 19 terrorists, including wanted commanders: Tarar",
+          "url": "https://tribune.com.pk/story/2647034/pakistan-strikes-terrorist-camps-hideouts-in-afghanistans-paktika-tarar?amp=1",
+          "publishedAt": "2026-12-23",
+          "publishedPrecision": "date",
+          "genre": "Express Tribune Web Desk news report",
+          "outlet": {
+            "name": "The Express Tribune",
+            "domain": "tribune.com.pk",
+            "country": "Pakistan",
+            "ownership": "Express Tribune newsroom; ultimate ownership not separately verified",
+            "ownershipGroup": "express-tribune",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Pakistan's counterterrorism rationale",
+            "rationale": "Foregrounds Information Minister Attaullah Tarar's assertion of intelligence-led strikes on militant facilities."
+          },
+          "summary": "The minister claims the strikes killed militants and denies civilian casualties; the article reproduces official statements.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-24T07:30:36.773Z",
+            "method": "research-tool",
+            "note": "Full body readable without compulsory payment; Dec 23 publication date."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-24T07:30:36.773Z",
+            "contentHash": null,
+            "evidenceNote": "Article inspected during this research session; timestamp records session completion, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "pa-b",
+          "role": "contrast_b",
+          "headline": "Pakistani airstrike in Paktika leaves 12 civilians martyred, 20 injured",
+          "url": "https://pajhwok.com/2026/12/23/pakistani-airstrike-in-paktika-leaves-12-civilians-martyred-20-injured/",
+          "publishedAt": "2026-12-23",
+          "publishedPrecision": "date",
+          "genre": "Pajhwok news report by Ahmad Sohaib Hasrat",
+          "outlet": {
+            "name": "Pajhwok Afghan News",
+            "domain": "pajhwok.com",
+            "country": "Afghanistan",
+            "ownership": "Independent Afghan news agency; ultimate ownership not separately verified",
+            "ownershipGroup": "pajhwok",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Afghan civilian-casualty account",
+            "rationale": "Foregrounds Afghan officials' allegations of strikes on civilian homes and reports a local source's casualty account; emotive headline wording is the outlet's."
+          },
+          "summary": "Afghan officials report civilian deaths and injuries; a local source provides further casualty detail.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-24T07:30:36.773Z",
+            "method": "research-tool",
+            "note": "Full body readable; Dec 23 publication date."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-24T07:30:36.773Z",
+            "contentHash": null,
+            "evidenceNote": "Article inspected during this research session; timestamp records session completion, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Pakistan conducted strikes in Afghanistan's Paktika province.",
+          "sourceIds": [
+            "pa-r",
+            "pa-a",
+            "pa-b"
+          ]
+        },
+        {
+          "text": "Pakistan's government publicly characterized the operation as targeting militants.",
+          "sourceIds": [
+            "pa-r",
+            "pa-a"
+          ]
+        },
+        {
+          "text": "Afghan officials reported 12 civilian deaths; this is corroboration that the claim was made, not independent confirmation of the total.",
+          "sourceIds": [
+            "pa-r",
+            "pa-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Did the operation strike only militant targets without civilian casualties, as Islamabad contends, or did it hit civilian homes and kill civilians? Position A: Pakistan's information minister cites intelligence and precision targeting; the Express Tribune reports his denial of civilian harm. Position B: Afghan officials reported civilian deaths, and Pajhwok cites a local source describing victims. Both are attributed accounts, not newsroom verification of every claim.",
+          "sourceIds": [
+            "pa-a",
+            "pa-b"
+          ]
+        },
+        {
+          "text": "What the evidence establishes: AP reports that UNAMA found at least eight civilian deaths and 19 injuries. That independent assessment gives stronger support to the occurrence of civilian harm than to Pakistan's blanket denial. It does not settle the complete casualty count, whether militants were also present, or the legality of the operation.",
+          "sourceIds": [
+            "pa-r",
+            "pa-a",
+            "pa-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Final casualty figures and identities.",
+        "Whether militant facilities or commanders were struck as claimed.",
+        "Further retaliation and consequences for diplomacy and border security."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Pakistan's information minister claims 19 militants were killed and civilian casualties did not occur.",
+          "sourceIds": [
+            "pa-a",
+            "pa-r"
+          ],
+          "reason": "Militant identities and total not independently verified; UNAMA's assessment contradicts the blanket civilian-casualty denial."
+        },
+        {
+          "text": "Afghan officials report 12 civilian deaths and 20 injuries.",
+          "sourceIds": [
+            "pa-b",
+            "pa-r"
+          ],
+          "reason": "The UN mission corroborates civilian harm but not the complete official total."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A Tarar post reproduced in contemporaneous Express Tribune reporting presents the operation as counterterrorism and protection of Pakistani citizens. This is the minister's public justification, not independent evidence of targeting or wider opinion.",
+        "examples": [
+          "https://x.com/TararAttaullah/status/2135631084167794775"
+        ]
+      }
+    },
+    {
+      "id": "us-china-trade-truce-chip-controls-2026-12-23",
+      "eventId": "gl-nvidia-leadership-export-controls-2026",
+      "title": "US announces extension of China trade truce amid chip-control dispute",
+      "summary": "The Trump administration announced that the US-China trade truce would be extended six months to July 10, 2027, even as legislation tightening advanced-chip export controls awaited presidential action. Congressional advocates argue for security safeguards, while Beijing objects to the restrictions.",
+      "whyItMatters": "The bilateral trade relationship, critical minerals supply and advanced semiconductor access affect global manufacturing, AI development, prices and economic security.",
+      "region": "Global",
+      "tags": [
+        "United States",
+        "China",
+        "trade",
+        "tariffs",
+        "semiconductors",
+        "AI",
+        "export controls",
+        "critical minerals"
+      ],
+      "selectionRationale": "Global supply-chain and strategic consequences involving the world's two largest economies, with a specific new announcement and an independently documented policy dispute.",
+      "evidenceNote": "The extension is reported as a US administration announcement; Chinese confirmation published the next day is excluded. The two contrasting reports cover the same legislation at different procedural stages, not contradictory vote accounts.",
+      "articles": [
+        {
+          "id": "ch-r",
+          "role": "reference",
+          "headline": "Trump administration says the US and China have agreed to extend their trade truce for 6 months",
+          "url": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848",
+          "publishedAt": "2026-12-23T21:23:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Associated Press wire report",
+          "outlet": {
+            "name": "Associated Press via ABC News",
+            "domain": "abcnews.com",
+            "country": "United States",
+            "ownership": "Associated Press nonprofit news cooperative",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Trade truce announcement and legislative context",
+            "rationale": "Records the US announcement and outstanding presidential decision, distinguishing trade cooperation from unresolved chip restrictions."
+          },
+          "summary": "AP reports the administration's announced July 10 extension and notes the chip-control legislation remains unsigned.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-24T07:30:36.773Z",
+            "method": "research-tool",
+            "note": "Full body readable; Dec 23 9:23 PM UTC, corroborated by original syndication timing; no later Chinese confirmation in this version."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-24T07:30:36.773Z",
+            "contentHash": null,
+            "evidenceNote": "Article inspected during this research session; timestamp records session completion, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ch-a",
+          "role": "contrast_a",
+          "headline": "House unanimously passes chip export control package after Nvidia chip-smuggling hearings",
+          "url": "https://abcnews.com/amp/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+          "publishedAt": "2026-12-21T23:18:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original ABC News report by John Parkinson and Nicholas Kerr",
+          "outlet": {
+            "name": "ABC News",
+            "domain": "abcnews.com",
+            "country": "United States",
+            "ownership": "The Walt Disney Company",
+            "ownershipGroup": "disney-abc-news",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Congressional security and enforcement rationale",
+            "rationale": "Describes the provisions and bipartisan advocates' security rationale, alongside concerns about enforcement."
+          },
+          "summary": "Congressional supporters including Tom Cotton and Elizabeth Warren argue tighter enforcement protects US security; the bill awaits presidential action.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-24T07:30:36.773Z",
+            "method": "research-tool",
+            "note": "Full body readable; Dec 21 6:18 PM ET converted to UTC. Independently authored ABC News report, not AP syndication."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-24T07:30:36.773Z",
+            "contentHash": null,
+            "evidenceNote": "Article inspected during this research session; timestamp records session completion, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ch-b",
+          "role": "contrast_b",
+          "headline": "China threatens ‘measures’ as US Senate passes chip export bill",
+          "url": "https://m.aa.com.tr/en/asia-pacific/china-threatens-measures-as-us-senate-passes-chip-export-bill/4166050",
+          "publishedAt": "2026-12-21",
+          "publishedPrecision": "date",
+          "genre": "Original Anadolu news report by Waleed Tariq",
+          "outlet": {
+            "name": "Anadolu",
+            "domain": "aa.com.tr",
+            "country": "Türkiye",
+            "ownership": "Turkish state news agency",
+            "ownershipGroup": "anadolu",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Beijing's objection to security-based trade restrictions",
+            "rationale": "Foregrounds China's Foreign Ministry's argument that the security rationale is excessive and harms economic cooperation."
+          },
+          "summary": "Guo Jiakun opposes the proposed restrictions and signals possible measures to protect Chinese interests; the report explains the bill.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-24T07:30:36.773Z",
+            "method": "research-tool",
+            "note": "Full body readable; original and updated dates Dec 21; clock not independently verified. Earlier Senate-stage reporting."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-24T07:30:36.773Z",
+            "contentHash": null,
+            "evidenceNote": "Article inspected during this research session; timestamp records session completion, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "The US Senate approved legislation aimed at tighter access to advanced chips; the House subsequently passed it.",
+          "sourceIds": [
+            "ch-a",
+            "ch-b",
+            "ch-r"
+          ]
+        },
+        {
+          "text": "The package includes safeguards intended to detect or prevent unauthorized diversion of advanced chips.",
+          "sourceIds": [
+            "ch-a",
+            "ch-b"
+          ]
+        },
+        {
+          "text": "Presidential signature remained outstanding after congressional passage.",
+          "sourceIds": [
+            "ch-a",
+            "ch-r"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Are stronger US chip export restrictions justified by national-security needs, or an excessive politicization of technology trade? Position A: Senators Tom Cotton and Elizabeth Warren, reported by ABC News, argue stronger enforcement protects US security, citing diversion concerns and proposed safeguards. Position B: Chinese Foreign Ministry spokesperson Guo Jiakun, reported by Anadolu, argues the US is overstretching security justifications and undermining market-based trade.",
+          "sourceIds": [
+            "ch-a",
+            "ch-b"
+          ]
+        },
+        {
+          "text": "What the evidence establishes: The legislation and its enforcement provisions are documented; AP reports the administration's trade-truce announcement and that the bill remains unsigned. The views concern the necessity and proportionality of restrictions, not a difference in the chronology of congressional votes. Neither the effectiveness of the bill nor future retaliation is established.",
+          "sourceIds": [
+            "ch-r",
+            "ch-a",
+            "ch-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Implementation of the announced trade-truce extension and China's public response as of cutoff.",
+        "Whether the president will sign the chip-control bill.",
+        "Potential Chinese countermeasures, supply-chain impacts and enforceability."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "US officials say the extension will avoid unnecessary economic disruption.",
+          "sourceIds": [
+            "ch-r"
+          ],
+          "reason": "Projected policy effect, not an observed outcome."
+        },
+        {
+          "text": "Congressional advocates say the restrictions will safeguard national security; Beijing says they improperly politicize trade.",
+          "sourceIds": [
+            "ch-a",
+            "ch-b"
+          ],
+          "reason": "Competing policy assessments; neither establishes the impact of the proposed law."
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-24T07:30:36.773Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Research session completed 2026-12-24T07:30:36.773Z; nine actual article pages opened and bodies read without compulsory payment or login. Originating newsrooms distinguished from syndication hosts: AP wire via ABC News is independent from ABC's separately bylined original report. Date-only precision used where original clock or timezone could not be verified. Kyiv Independent's developing article shows a near-cutoff update with uncertain timezone; only corroborated pre-cutoff observations and morning statements retained. Reuters StreetInsider's visible Thursday update excluded in favor of the earlier AP version; CNN direct/affiliate access unavailable. No historical capture or content fingerprint verified; current pages may have subsequently changed. Three existing event IDs reused. X observation completed 2026-12-24T07:30:36.773Z. Native X searches for Zelenskyy/Kyiv/Christmas ceasefire, Tarar/Fitrat/UNAMA/Paktika, and Bessent/US China trade truce/chip controls failed to load; direct example status pages also returned access errors. Wider web searches used these entities, event terms, X/Twitter references and adjacent-date results. Ukraine: Indian Economic Observer reproduction https://www.indianeconomicobserver.com/news/zelenskyy-says-russias-utterly-asinine-evil-on-display-reports-multiple-strikes-across-ukraine20261223144130/ dated Dec 23 identifies Zelenskyy and reproduces text with exact post https://x.com/ZelenskyyUa/status/2135651256580411511; Snowflake 2026-12-23T08:18:32.707Z (09:18 Paris). Direct page inaccessible; later-updated live blog not used. Pakistan: Dec 23 Express Tribune selected article reproduces Tarar's statement with exact https://x.com/TararAttaullah/status/2135631084167794775; Snowflake 2026-12-23T06:58:23.229Z (07:58 Paris). Direct page inaccessible. Other ministry-linked material not retained because a single narrow example sufficed and additional timestamps not verified. Trade: https://x.com/SecScottBessent/status/2135840599979045340 encodes 2026-12-23T20:50:55.691Z (21:50 Paris), direct access failed. ZeroHedge reproduction showed Dec 23 11:35 PM with unresolved timezone, so pre-cutoff publication not established; Dec 24 Gündem Radarı reproduction after cutoff; Politico and CNBC inaccessible; AFP reproduction lacked exact status URL. CNN affiliate inaccessible; selected AP article reports joint statement but no exact post link. No eligible trade discourse retained; this does not establish absence of discussion. No suitable historical volume signal for any story, so xAttention omitted independently. Reproductions are present-day retrievals, not preserved cutoff-time captures; subsequent edits possible. X not used to establish news facts. Local repository access failed DNS; schema and semantic checks performed in connector before committing, CI required for full validator and build."
+  }
+}
