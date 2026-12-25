@@ -1,0 +1,609 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-24",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-24T22:59:59Z",
+  "recordedAt": "2026-12-25T07:22:09.046Z",
+  "kind": "daily",
+  "selectionSummary": "Selected for cross-border consequences, independent contemporaneous reporting and durable humanitarian, security or economic significance. Ukraine's new ceasefire, the US–China export-control decision and the Iraqi faction incident meet these criteria and have genuinely divergent attributed answers. Also reviewed UN caretaker succession (appointment occurred December 23; sources converge on formal authority and practical constraints), Gulf shipping and Myanmar's holiday pause. No manufactured opposition from distinct incidents or complementary assessments. Editorial selection, not an objective ranking.",
+  "snapshot": {
+    "summary": "A holiday pause in Europe, a trade truce alongside technology restrictions and an Iraqi militia dispute illustrate the gap between announced restraint, policy justification and independently established outcomes.",
+    "connections": [
+      "Official claims of compliance or necessity require independent evidence.",
+      "International cooperation and geopolitical confrontation can coexist.",
+      "Durable consequences depend on implementation rather than announcements."
+    ],
+    "uncertainties": [
+      "Verified ceasefire compliance and possible extension.",
+      "Enactment and consequences of US chip restrictions.",
+      "Cause and consequences of the Iraqi vehicle incident."
+    ]
+  },
+  "stories": [
+    {
+      "id": "ukraine-christmas-ceasefire-violations-2026-12-24",
+      "eventId": "eu-russia-ukraine-war-2022",
+      "title": "Christmas ceasefire brings a lull in long-range attacks but both sides allege violations",
+      "summary": "The first of three US-mediated holiday pauses brought a reported reduction in fighting on December 24. Ukrainian officials reported continuing attacks near the front, while Russia's defense ministry said its forces were observing the truce and accused Ukraine of breaching it. The reports did not establish full compliance by either side.",
+      "whyItMatters": "Civilian protection, the durability of negotiated pauses and the prospects for a lasting end to Russia's war against Ukraine have direct consequences for European and international security.",
+      "region": "Europe",
+      "tags": [
+        "Ukraine",
+        "Russia",
+        "United States",
+        "ceasefire",
+        "civilian protection",
+        "diplomacy"
+      ],
+      "selectionRationale": "A new, internationally mediated ceasefire in a major interstate war, with independent contemporaneous coverage and implications for humanitarian protection and European security.",
+      "evidenceNote": "Reports of fewer long-range attacks converge, but specific frontline allegations and compliance counts are not independently verified. Russia's full-scale invasion remains the established background; the accusations are not equivalent proof.",
+      "articles": [
+        {
+          "id": "uk-r",
+          "role": "reference",
+          "headline": "Ukraine, Russia both allege Christmas ceasefire violations as truce begins",
+          "url": "https://abcnews.com/International/ukraine-russia-allege-christmas-ceasefire-violations-truce-begins/story?id=139166162",
+          "publishedAt": "2026-12-24",
+          "publishedPrecision": "date",
+          "genre": "Original news report by David Brennan",
+          "outlet": {
+            "name": "ABC News",
+            "domain": "abcnews.com",
+            "country": "United States",
+            "ownership": "The Walt Disney Company",
+            "ownershipGroup": "disney-abc-news",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Comparative account of early compliance",
+            "rationale": "Reports the reduction in long-range attacks and both governments' accusations, with local official accounts and the planned monitoring mechanism."
+          },
+          "summary": "Both sides accuse the other of frontline breaches; neither military reported long-range aerial attacks in the initial period.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-25T07:22:09.046Z",
+            "method": "research-tool",
+            "note": "Article body readable without compulsory payment; December 24 8:56 AM displayed without explicit timezone; date precision retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-25T07:22:09.046Z",
+            "contentHash": null,
+            "evidenceNote": "Article opened and body inspected during this research session; timestamp is the session recording time, not a historical snapshot."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-a",
+          "role": "contrast_a",
+          "headline": "Trump's Christmas ceasefire faces 1st-day violations as Ukraine reports Russian attacks",
+          "url": "https://kyivindependent.com/trumps-christmas-ceasefire-faces-1st-day-violations-as-ukraine-reports-russian-attacks/",
+          "publishedAt": "2026-12-24",
+          "publishedPrecision": "date",
+          "genre": "Original news report by Léopold Rannou and Tim Zadorozhnyy",
+          "outlet": {
+            "name": "The Kyiv Independent",
+            "domain": "kyivindependent.com",
+            "country": "Ukraine",
+            "ownership": "Independent Ukrainian newsroom; ultimate ownership not separately audited",
+            "ownershipGroup": "kyiv-independent",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Ukrainian allegations of continuing Russian attacks",
+            "rationale": "Foregrounds Zelenskyy's and local officials' reports of Russian frontline violations while acknowledging the lull and Moscow's counterclaim."
+          },
+          "summary": "Ukrainian officials report attacks and harm near the front despite fewer large aerial attacks; Russian allegations are also reported as unverified.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-25T07:22:09.046Z",
+            "method": "research-tool",
+            "note": "Full body readable; December 24 3:59 PM displayed, timezone not specified in page."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-25T07:22:09.046Z",
+            "contentHash": null,
+            "evidenceNote": "Article opened and body inspected during this research session; timestamp is the session recording time, not a historical snapshot."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-b",
+          "role": "contrast_b",
+          "headline": "Russian forces strictly observe Christmas ceasefire — top brass",
+          "url": "https://www.thetimesunion.com/russian-forces-strictly-observe-christmas-ceasefire-top-brass/",
+          "publishedAt": "2026-12-24",
+          "publishedPrecision": "date",
+          "genre": "TASS wire report on Russian Defense Ministry statements",
+          "outlet": {
+            "name": "TASS via The Times Union",
+            "domain": "thetimesunion.com",
+            "country": "Russia",
+            "ownership": "Russian state news agency TASS (originating newsroom)",
+            "ownershipGroup": "tass",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Russian assertion of strict compliance",
+            "rationale": "Presents the defense ministry's assertion that Russia is complying and that Ukraine is responsible for violations; reports a fall in the intensity of fighting."
+          },
+          "summary": "Moscow says Russian forces observed the ceasefire and attributes hundreds of breaches to Ukraine.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-25T07:22:09.046Z",
+            "method": "research-tool",
+            "note": "Full TASS dispatch readable on the syndication host; original Moscow December 24 dateline and explicit BY: TASS; original clock not established."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-25T07:22:09.046Z",
+            "contentHash": null,
+            "evidenceNote": "Article opened and body inspected during this research session; timestamp is the session recording time, not a historical snapshot."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "The first of three planned holiday ceasefires was in effect on December 24.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Russian and Ukrainian authorities reported reduced fighting or fewer large-scale attacks, while alleging violations by the other side.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Ukrainian officials reported attacks near frontline communities including Kramatorsk; this corroborates the reports being made, not every detail of the incidents.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Was Russia strictly observing the ceasefire, or were Russian forces continuing to violate it? Position A: Zelenskyy and Ukrainian military and local officials, reported by The Kyiv Independent, cite frontline attacks, civilian harm and service disruptions. Position B: Russia's Defense Ministry, reported by TASS, claims strict Russian compliance and cites its own alleged tally of Ukrainian breaches. Neither report independently verifies every official claim.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "What the evidence establishes: ABC News records accusations from both sides and the absence of reported long-range aerial attacks early in the truce. The parties converge on a reduction in fighting; that does not prove complete compliance, or equal evidentiary support for their allegations. Reported incident counts are not directly comparable.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether the first pause and subsequent holiday pauses will be fully observed.",
+        "Independent attribution of individual alleged breaches and civilian harm.",
+        "Whether monitoring will provide corroborated findings and whether the pause will be extended."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Russia's Defense Ministry says Russian troops are strictly observing the truce and Ukraine committed 346 breaches.",
+          "sourceIds": [
+            "uk-b",
+            "uk-r"
+          ],
+          "reason": "Official tally and assertion of compliance not independently verified."
+        },
+        {
+          "text": "Ukrainian officials attribute ongoing attacks and civilian harm to Russian forces.",
+          "sourceIds": [
+            "uk-a",
+            "uk-r"
+          ],
+          "reason": "Local and official reports support the existence of the allegations; comprehensive independent verification remains incomplete."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A Zelenskyy post reproduced in contemporaneous Euronews coverage calls for a continuous holiday ceasefire and expresses a desire not to resume fighting afterward. This is one official's diplomatic framing, not a measurement of public opinion or proof of ceasefire compliance.",
+        "examples": [
+          "https://x.com/ZelenskyyUa/status/2136008578469101879"
+        ]
+      }
+    },
+    {
+      "id": "us-china-chip-bill-signature-intent-2026-12-24",
+      "eventId": "gl-nvidia-leadership-export-controls-2026",
+      "title": "Trump says he will sign advanced-chip restrictions as Beijing warns of countermeasures",
+      "summary": "President Donald Trump said on Thursday that he intended to sign the export-control legislation passed by Congress earlier in the week, despite concerns about its consequences. Beijing confirmed a six-month trade-truce extension but opposed the semiconductor bill and warned of retaliation. Signature had not been established at the historical cutoff.",
+      "whyItMatters": "The policy affects AI development, semiconductor equipment suppliers, allied trade policy, critical minerals and relations between the world's two largest economies.",
+      "region": "Global",
+      "tags": [
+        "United States",
+        "China",
+        "semiconductors",
+        "AI",
+        "export controls",
+        "trade",
+        "Nvidia"
+      ],
+      "selectionRationale": "A new presidential statement and a Chinese government response on a policy with global supply-chain and strategic consequences.",
+      "evidenceNote": "The House-stage article is within the 72-hour window by its verified ET timestamp. The AP report carried by ABC News is a different originating newsroom from ABC's original congressional report.",
+      "articles": [
+        {
+          "id": "chip-r",
+          "role": "reference",
+          "headline": "Trump says he will sign a bill curbing China's access to advanced US computing chips",
+          "url": "https://abcnews.com/amp/Technology/wireStory/trump-sign-bill-curbing-chinas-access-advanced-us-139173770",
+          "publishedAt": "2026-12-24T21:12:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Associated Press wire report by Didi Tang",
+          "outlet": {
+            "name": "Associated Press via ABC News",
+            "domain": "abcnews.com",
+            "country": "United States",
+            "ownership": "Associated Press nonprofit news cooperative",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Presidential intent and trade context",
+            "rationale": "Reports Trump's stated decision, unresolved enactment and the coexistence of the trade truce and export dispute."
+          },
+          "summary": "Trump says he intends to sign the legislation; Beijing opposes it and warns of retaliation.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-25T07:22:09.046Z",
+            "method": "research-tool",
+            "note": "Full body readable; December 24 4:12 PM ET converted to UTC."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-25T07:22:09.046Z",
+            "contentHash": null,
+            "evidenceNote": "Article opened and body inspected during this research session; timestamp is the session recording time, not a historical snapshot."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "chip-a",
+          "role": "contrast_a",
+          "headline": "House unanimously passes chip export control package after Nvidia chip-smuggling hearings",
+          "url": "https://abcnews.com/amp/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252",
+          "publishedAt": "2026-12-21T23:18:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original news report by John Parkinson and Nicholas Kerr",
+          "outlet": {
+            "name": "ABC News",
+            "domain": "abcnews.com",
+            "country": "United States",
+            "ownership": "The Walt Disney Company",
+            "ownershipGroup": "disney-abc-news",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Congressional security and enforcement rationale",
+            "rationale": "Describes proposed safeguards and quotes congressional advocates who argue enforcement protects US security."
+          },
+          "summary": "Cotton and Warren support stronger export enforcement; the report explains chip tracking and licensing provisions.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-25T07:22:09.046Z",
+            "method": "research-tool",
+            "note": "Full body readable; December 21 6:18 PM ET converted to UTC; 71 hours 42 minutes before cutoff approximately."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-25T07:22:09.046Z",
+            "contentHash": null,
+            "evidenceNote": "Article opened and body inspected during this research session; timestamp is the session recording time, not a historical snapshot."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "chip-b",
+          "role": "contrast_b",
+          "headline": "China urges US to halt chip export controls bill implementation",
+          "url": "https://www.aa.com.tr/en/asia-pacific/china-urges-us-to-halt-chip-export-controls-bill-implementation/4169867",
+          "publishedAt": "2026-12-24",
+          "publishedPrecision": "date",
+          "genre": "Original news report by Saadet Gokce",
+          "outlet": {
+            "name": "Anadolu",
+            "domain": "aa.com.tr",
+            "country": "Türkiye",
+            "ownership": "Turkish state news agency",
+            "ownershipGroup": "anadolu",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Chinese opposition to trade and technology restrictions",
+            "rationale": "Foregrounds Guo Jiakun's argument that the bill would undermine bilateral agreements and international technology cooperation."
+          },
+          "summary": "Beijing urges Washington to stop the legislation and warns of countermeasures, while confirming the extended trade truce.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-25T07:22:09.046Z",
+            "method": "research-tool",
+            "note": "Full body readable; publication and update both December 24, no verified clock."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-25T07:22:09.046Z",
+            "contentHash": null,
+            "evidenceNote": "Article opened and body inspected during this research session; timestamp is the session recording time, not a historical snapshot."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Congress passed the export-control package before the December 24 presidential announcement.",
+          "sourceIds": [
+            "chip-r",
+            "chip-a",
+            "chip-b"
+          ]
+        },
+        {
+          "text": "The legislation includes measures to strengthen export oversight and deter chip diversion.",
+          "sourceIds": [
+            "chip-r",
+            "chip-a",
+            "chip-b"
+          ]
+        },
+        {
+          "text": "China publicly opposed the bill while the bilateral trade truce was extended.",
+          "sourceIds": [
+            "chip-r",
+            "chip-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Should Washington enact stronger advanced-chip export controls for national security, or halt the legislation as harmful politicization of technology trade? Position A: US Senators Tom Cotton and Elizabeth Warren, reported by ABC News, support strengthened enforcement, citing diversion concerns and proposed tracking and licensing safeguards. Position B: Chinese Foreign Ministry spokesperson Guo Jiakun, reported by Anadolu, urges Washington to halt the bill, arguing that it departs from bilateral understandings and threatens supply chains.",
+          "sourceIds": [
+            "chip-a",
+            "chip-b"
+          ]
+        },
+        {
+          "text": "What the evidence establishes: AP documents Trump's intent to sign despite misgivings and China's opposition. The bill's proposed mechanisms and congressional passage are documented. Its eventual enforcement, effectiveness and economic harm are not established. The disagreement is over policy necessity and consequences rather than differing dates of votes.",
+          "sourceIds": [
+            "chip-r",
+            "chip-a",
+            "chip-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether and when Trump signs the legislation.",
+        "How the controls would be implemented and enforced with allies.",
+        "Whether China would impose countermeasures and how supply chains and trade would be affected."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Congressional supporters say stronger restrictions will protect national and economic security.",
+          "sourceIds": [
+            "chip-a"
+          ],
+          "reason": "Policy forecast; enforcement and effectiveness not yet observed."
+        },
+        {
+          "text": "Guo Jiakun says the bill would damage global supply chains and China will respond with countermeasures.",
+          "sourceIds": [
+            "chip-b",
+            "chip-r"
+          ],
+          "reason": "Official warning and prediction; specific measures and consequences not established."
+        }
+      ]
+    },
+    {
+      "id": "iraq-jurf-al-sakhar-militia-incident-2026-12-24",
+      "eventId": "me-iraq-kataib-hezbollah-disarmament-2026",
+      "title": "Iraq militia vehicle incident triggers conflicting strike and fire accounts",
+      "summary": "Vehicles linked by sources to Kataib Hezbollah were involved in a deadly incident south of Baghdad. Reuters reported fatalities based on security sources. Militia officials described a strike; Iraqi security sources disputed that explanation and reported a fire near an oil pipeline. The incident came amid Baghdad's push to disarm the Iran-backed faction.",
+      "whyItMatters": "The struggle over armed factions in Iraq affects the authority of the Iraqi state, regional US–Iran tensions, security of energy infrastructure and the risk of wider conflict.",
+      "region": "Middle East",
+      "tags": [
+        "Iraq",
+        "Iran",
+        "Kataib Hezbollah",
+        "Jurf al-Sakhar",
+        "United States",
+        "disarmament",
+        "regional security"
+      ],
+      "selectionRationale": "An acute security incident in a dispute over state control of an Iran-backed faction, with implications beyond Iraq and contemporaneous independent reporting from three international news agencies.",
+      "evidenceNote": "The AP live update is dated December 24 at 11:58 PM on its Israeli host; the date is retained without inventing original wire time. The AFP and Reuters reports converge on the occurrence of a vehicle incident, not its cause. No later military statements are imported.",
+      "articles": [
+        {
+          "id": "iq-r",
+          "role": "reference",
+          "headline": "Five killed in Iraq militia incident, cause disputed",
+          "url": "https://www.streetinsider.com/Reuters/Five%2Bkilled%2Bin%2BIraq%2Bmilitia%2Bincident,%2Bcause%2Bdisputed/27514664.html",
+          "publishedAt": "2026-12-24",
+          "publishedPrecision": "date",
+          "genre": "Reuters wire report by Muayad Hameed, written by Enas Alashray",
+          "outlet": {
+            "name": "Reuters via StreetInsider",
+            "domain": "streetinsider.com",
+            "country": "United Kingdom",
+            "ownership": "Reuters, part of Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Incident and competing source accounts",
+            "rationale": "Distinguishes unnamed security sources' reported death toll and attack account from authorities' statement that there was no evidence of an airstrike."
+          },
+          "summary": "Security sources report fatalities; Iraqi authorities dispute attribution, in the context of efforts to disarm the faction.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-25T07:22:09.046Z",
+            "method": "research-tool",
+            "note": "Full body readable; original Dec 24 dateline; host timestamp Dec 24 5:23 PM EST (22:23 UTC), original wire clock uncertain."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-25T07:22:09.046Z",
+            "contentHash": null,
+            "evidenceNote": "Article opened and body inspected during this research session; timestamp is the session recording time, not a historical snapshot."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "iq-a",
+          "role": "contrast_a",
+          "headline": "A strike in Iraq hits cars belonging to Iran-backed Kataeb Hezbollah",
+          "url": "https://www.timesofisrael.com/liveblog_entry/a-strike-in-iraq-hits-cars-belonging-to-iran-backed-kataeb-hezbollah/",
+          "publishedAt": "2026-12-24",
+          "publishedPrecision": "date",
+          "genre": "Associated Press wire live update",
+          "outlet": {
+            "name": "Associated Press via The Times of Israel",
+            "domain": "timesofisrael.com",
+            "country": "United States",
+            "ownership": "Associated Press nonprofit news cooperative",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Militia officials' reported strike account",
+            "rationale": "Relays two anonymous militia officials' claim of a strike on vehicles and a suspected intended target; casualty details were not yet clear."
+          },
+          "summary": "Two militia officials tell AP that vehicles were targeted; AP does not present an independent forensic finding.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-25T07:22:09.046Z",
+            "method": "research-tool",
+            "note": "Full live-update text readable; entry by AP dated Dec 24 11:58 PM on Israeli host, preceding Paris cutoff if Israeli local time; contemporaneous Reuters dispatch corroborates that the strike account was circulating before cutoff. Original wire time not established."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-25T07:22:09.046Z",
+            "contentHash": null,
+            "evidenceNote": "Article opened and body inspected during this research session; timestamp is the session recording time, not a historical snapshot."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "iq-b",
+          "role": "contrast_b",
+          "headline": "Iraq security source denies reported strike in pro-Iran group's stronghold",
+          "url": "https://energydaily.org/reports/261224210944.pf9sc61d.html",
+          "publishedAt": "2026-12-24",
+          "publishedPrecision": "date",
+          "genre": "Agence France-Presse wire report",
+          "outlet": {
+            "name": "Agence France-Presse via Bio Fuel Daily",
+            "domain": "energydaily.org",
+            "country": "France",
+            "ownership": "Agence France-Presse statutory independent news agency",
+            "ownershipGroup": "agence-france-presse",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Iraqi security source's denial",
+            "rationale": "Foregrounds an unnamed Iraqi security source's denial of a strike and report that vehicles burned near a pipeline, alongside the competing militia sources."
+          },
+          "summary": "An Iraqi security source disputes the strike account and says the United States denied involvement; AFP notes limits of verification.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-25T07:22:09.046Z",
+            "method": "research-tool",
+            "note": "Full AFP body readable; original Baghdad Dec 24 dateline. No clock inferred from filename; Reuters pre-cutoff report corroborates the contemporaneous denial."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-25T07:22:09.046Z",
+            "contentHash": null,
+            "evidenceNote": "Article opened and body inspected during this research session; timestamp is the session recording time, not a historical snapshot."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Multiple sources reported an incident involving two or more vehicles in the Jurf al-Sakhar area south of Baghdad.",
+          "sourceIds": [
+            "iq-r",
+            "iq-a",
+            "iq-b"
+          ]
+        },
+        {
+          "text": "Sources linked the vehicles to the Iran-backed Kataib Hezbollah faction and disputed whether a strike occurred.",
+          "sourceIds": [
+            "iq-r",
+            "iq-a",
+            "iq-b"
+          ]
+        },
+        {
+          "text": "The incident occurred amid the Iraqi government's efforts to bring the faction under state authority.",
+          "sourceIds": [
+            "iq-r",
+            "iq-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Was the vehicle incident a targeted strike, or a fire without an airstrike? Position A: Two unnamed militia officials quoted by AP describe a strike targeting their faction's vehicles. Position B: An unnamed Iraqi security source quoted by AFP denies a strike and reports vehicles catching fire near an oil pipeline. The latter also reports an American denial of involvement. These are attributed accounts, not conclusions of the newsrooms' own forensic investigations.",
+          "sourceIds": [
+            "iq-a",
+            "iq-b"
+          ]
+        },
+        {
+          "text": "What the evidence establishes: Reuters reports security sources' casualty account and the authorities' statement that an airstrike was not established. AP and AFP agree that an incident was reported but do not independently establish its cause. Neither anonymous attribution nor a denial establishes the responsible actor; an earlier attack elsewhere in Iraq does not prove responsibility here.",
+          "sourceIds": [
+            "iq-r",
+            "iq-a",
+            "iq-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Cause of the fire or explosions and whether any strike occurred.",
+        "Verified casualty figures and identities.",
+        "Whether the faction has actually complied with the disarmament and withdrawal order, and whether tensions will escalate."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Militia officials tell AP that a strike targeted vehicles linked to the faction.",
+          "sourceIds": [
+            "iq-a"
+          ],
+          "reason": "Anonymous sources, without independent forensic verification."
+        },
+        {
+          "text": "An Iraqi security source says the vehicles caught fire near a pipeline and the US denied carrying out a strike.",
+          "sourceIds": [
+            "iq-b",
+            "iq-r"
+          ],
+          "reason": "Cause not independently established; the denial does not prove absence of a strike."
+        },
+        {
+          "text": "Security sources tell Reuters that at least five people were killed.",
+          "sourceIds": [
+            "iq-r"
+          ],
+          "reason": "No independent casualty confirmation in the selected articles."
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-25T07:22:09.046Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Research session recorded 2026-12-25T07:22:09.046Z. Nine actual article pages opened; complete visible article bodies readable without compulsory payment/login. Originating newsrooms distinguished from hosts; AP and ABC reporting are independent; TASS and AFP free syndications inspected; no direct TASS link verified, NBC blocked by robots, used AP/ABC/Anadolu instead. Guardian full Ukraine story visibly updated after cutoff; selected ABC original instead. Date-only precision where original clock or timezone uncertain. AP Times of Israel entry is a discrete Dec 24 live update, not later blog content; Reuters host shows 22:23 UTC publication. AFP Dec 24 dateline; contemporaneous denial also documented by Reuters. No archive capture or fingerprint verified; present-day pages may have changed. Reused Ukraine and Nvidia event IDs, assigned specific Iraq disarmament ID after repository keyword searches for Kataib Hezbollah and Jurf returned no matches and recent editions reviewed. X observation recorded 2026-12-25T07:22:09.046Z. Native X search for Zelenskyy Christmas ceasefire since Dec 24 until Dec 25 returned access error; direct status https://x.com/ZelenskyyUa/status/2136008578469101879 also inaccessible. Wider web used Zelenskyy, Christmas truce, violations, status ID and adjacent dates. Euronews reproduction https://www.euronews.com/2026/12/24/ukraine-and-allies-call-on-russia-to-extend-christmas-truce-into-january published 13:47 GMT+1, updated 17:55 Dec 24; identifies Zelenskyy, quotes/paraphrases the statement and links exact original (clicked, access error). Snowflake timestamp 2026-12-24T07:58:24.884Z (08:58 Paris). Yahoo reproduction failed to open; YouMap has uncertain record publication timing; Jurnalo inaccessible; Dec 22 post out of window; Guardian and Fox/AOL passages lacked exact links. Chip controls: native X endpoint already inaccessible; site:x.com searches for China chip export bill Trump Guo yielded irrelevant old results, broader searches for China foreign ministry, Guo Jiakun, Trump, chip bill and X/December 24 found ministry press conference and AP statement attribution but no exact status URL. No eligible chip example; prior Dec 23 Bessent lead outside window. Iraq: same native search access limitation; indexed X search for Jurf al Nasr Kataib Hezbollah returned unrelated results; wider searches for Jurf al-Sakhar, Kataib Hezbollah, Iraq strike, status links and Dec 24/25 found The New Region without exact status URL, later Dec 25 reporting, no eligible reproduction. No historical volume measurement for any story, xAttention omitted independently. No inference of low attention. Reproduction is a later retrieval, not a preserved cutoff capture; subsequent edits possible. X not used to establish facts. Local repository access failed DNS; schema and semantic checks in connector; CI required for full tests/build."
+  }
+}
