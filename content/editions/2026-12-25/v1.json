@@ -1,0 +1,613 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-25",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-25T22:59:59Z",
+  "recordedAt": "2026-12-26T07:45:52.433Z",
+  "kind": "daily",
+  "selectionSummary": "Three distinct developments selected for cross-border consequences, breadth of independent reporting and enduring humanitarian, economic or security significance: the Ukraine holiday truce, Sudan's border fighting and China's response to US threats against Cuba. Finland airspace, Middle East maritime tensions, chip restrictions and the pope's Christmas message were also considered. The selection is editorial judgment rather than an objective ranking.",
+  "snapshot": {
+    "summary": "All three stories demonstrate the difference between security assertions, observable consequences and independently established outcomes.",
+    "connections": [
+      "Ukraine and Sudan illustrate the limits of competing military accounts during an active conflict.",
+      "Sudan and Cuba show how instability within a country can escalate into disputes involving neighboring or major powers.",
+      "The stories underscore civilian vulnerability and the need for independently verifiable evidence rather than official assurances alone."
+    ],
+    "uncertainties": [
+      "Whether temporary restraint in Ukraine can lead to durable negotiations.",
+      "Whether Sudan's fighting spreads further across the border.",
+      "Whether US pressure against Cuba escalates into military action."
+    ]
+  },
+  "stories": [
+    {
+      "id": "ukraine-christmas-truce-2026-12-25",
+      "eventId": "eu-russia-ukraine-war-2022",
+      "title": "Ukraine Christmas truce reaches scheduled end amid conflicting accounts of compliance",
+      "summary": "The first US-mediated holiday pause reached its scheduled Friday evening endpoint without an agreed continuous extension. Kyiv and Moscow described fewer major long-range attacks but accused one another of ongoing frontline violations. The available reporting records competing official accounts and reports of civilian harm, not a comprehensive independent compliance assessment.",
+      "whyItMatters": "The pause tests whether diplomacy can reduce civilian suffering and sustain a more durable cessation of hostilities in a war with major European and global security consequences.",
+      "region": "Europe",
+      "tags": [
+        "Ukraine",
+        "Russia",
+        "United States",
+        "ceasefire",
+        "civilian protection",
+        "diplomacy"
+      ],
+      "selectionRationale": "International security, direct humanitarian consequences and extensive independent reporting; continuing major war with a negotiated milestone on the edition date.",
+      "evidenceNote": "The first truce was scheduled to end at 21:01 UTC (22:01 Paris). The selected reports were published before the scheduled expiry, so no post-expiry attack or later casualty update is asserted. Russia's full-scale invasion in 2022 remains the established context. Official operational counts are not independently verified or directly comparable.",
+      "articles": [
+        {
+          "id": "uk-r",
+          "role": "reference",
+          "headline": "Russian attack kills 2 as Moscow, Kyiv trade accusations of truce violations",
+          "url": "https://abcnews.com/International/wireStory/russian-attack-kills-2-moscow-kyiv-trade-accusations-139178234",
+          "publishedAt": "2026-12-25",
+          "publishedPrecision": "date",
+          "genre": "Associated Press wire report by Yana Bzot",
+          "outlet": {
+            "name": "Associated Press via ABC News",
+            "domain": "abcnews.com",
+            "country": "United States",
+            "ownership": "Associated Press nonprofit news cooperative",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Civilian impacts and competing accusations",
+            "rationale": "Reports claims of civilian casualties on both sides of the front and distinguishes the Russian ministry's unverified allegation from documented ceasefire arrangements."
+          },
+          "summary": "AP reports competing official accounts, scheduled holiday pauses and the absence of an agreed continuous truce.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-26T07:45:52.433Z",
+            "method": "research-tool",
+            "note": "Complete wire body readable on ABC; Dec 25 displayed 5:10 AM, timezone not independently verified, date precision retained."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-26T07:45:52.433Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and visible metadata inspected in this research session; recording time is the session verification time, not a preserved cutoff snapshot."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-a",
+          "role": "contrast_a",
+          "headline": "Russia launches 101 attacks on Ukrainian forces despite Christmas ceasefire, General Staff says",
+          "url": "https://kyivindependent.com/russia-launches-101-attacks-on-ukrainian-forces-despite-christmas-ceasefire-general-staff-says/",
+          "publishedAt": "2026-12-25",
+          "publishedPrecision": "date",
+          "genre": "Original news report by Yuliia Taradiuk",
+          "outlet": {
+            "name": "The Kyiv Independent",
+            "domain": "kyivindependent.com",
+            "country": "Ukraine",
+            "ownership": "Independent Ukrainian newsroom",
+            "ownershipGroup": "kyiv-independent",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Ukrainian General Staff's account of continuing Russian assaults",
+            "rationale": "Foregrounds the Ukrainian military's description of Russian violations; also reports Moscow's contrary assertion and verification limits."
+          },
+          "summary": "Ukraine's military says Russian attacks continued during the pause and supplies operational figures. The report notes the new US monitoring mechanism.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-26T07:45:52.433Z",
+            "method": "research-tool",
+            "note": "Full body readable, Dec 25 11:10 am displayed without verified timezone."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-26T07:45:52.433Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and visible metadata inspected in this research session; recording time is the session verification time, not a preserved cutoff snapshot."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-b",
+          "role": "contrast_b",
+          "headline": "Russia, Ukraine continue swapping accusations of violating Christmas ceasefire",
+          "url": "https://www.aa.com.tr/en/russia-ukraine-war/russia-ukraine-continue-swapping-accusations-of-violating-christmas-ceasefire/4170864",
+          "publishedAt": "2026-12-25",
+          "publishedPrecision": "date",
+          "genre": "Original news report by Kanyshai Butun, Burc Eruygur and Berk Kutay Gokmen",
+          "outlet": {
+            "name": "Anadolu",
+            "domain": "aa.com.tr",
+            "country": "Türkiye",
+            "ownership": "Turkish state news agency",
+            "ownershipGroup": "anadolu",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Russian compliance and response rationale",
+            "rationale": "Leads with the Russian Defense Ministry's claim that its forces adhered to the truce and responded to Ukrainian breaches; includes Kyiv's rebuttal and monitoring assessment."
+          },
+          "summary": "The ministry alleges extensive Ukrainian violations, while Peskov describes the truce as functioning. Anadolu also records Ukrainian accusations and the US monitoring assessment.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-26T07:45:52.433Z",
+            "method": "research-tool",
+            "note": "Full report readable; published and updated Dec 25; no verified clock."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-26T07:45:52.433Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and visible metadata inspected in this research session; recording time is the session verification time, not a preserved cutoff snapshot."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "The US-mediated holiday arrangement consisted of three separate 48-hour periods, with the first scheduled to end on December 25.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Both governments publicly accused the other of violating the first pause.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Kyiv acknowledged a reduction in major long-range strikes; US European Command separately reported no major long-range strikes reported during the pause.",
+          "sourceIds": [
+            "uk-r",
+            "uk-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Were Russian forces complying with the Christmas pause except for responses to Ukrainian violations, or continuing their own offensive in breach of it? Position A: Ukraine's General Staff, foregrounded by The Kyiv Independent, alleges continued Russian assaults and cites its operational count of 101 attacks. Position B: Russia's Defense Ministry, foregrounded by Anadolu, claims its forces adhered to the ceasefire while responding to Ukrainian violations and cites its own breach counts. These are attributed military accounts, not verified newsroom conclusions.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "What the evidence establishes: AP and Anadolu document competing official claims and a reduction in major strikes; AP reports local civilian casualty accounts. The selected reports do not establish responsibility for every incident, and differing counting methods and periods are not evidence of opposing interpretation by themselves. There is no basis to assign equal evidentiary weight merely because both sides make claims.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Independent attribution, scope and timing of individual ceasefire breaches.",
+        "Whether subsequent holiday pauses will hold and whether a continuous truce can be negotiated.",
+        "The scale of renewed fighting after the scheduled expiry and final civilian harm figures."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Ukraine's General Staff reported 101 Russian attacks during the relevant reporting period.",
+          "sourceIds": [
+            "uk-a"
+          ],
+          "reason": "Official operational count not independently verified."
+        },
+        {
+          "text": "Russia's Defense Ministry alleged 3,210 Ukrainian violations over 24 hours and asserted its own forces were complying or responding.",
+          "sourceIds": [
+            "uk-r",
+            "uk-b"
+          ],
+          "reason": "Independent incident-by-incident verification unavailable; Moscow's claim is disputed."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A post by US European Command reproduced in contemporaneous Arab News coverage emphasizes the reduction in reported long-range attacks and the respite for families. This reflects the monitoring command's public framing, not independent evidence of full compliance or broader public opinion.",
+        "examples": [
+          "https://x.com/US_EUCOM/status/2136459991892873316"
+        ]
+      }
+    },
+    {
+      "id": "sudan-ethiopia-gallabat-2026-12-25",
+      "eventId": "af-sudan-civil-war-2023",
+      "title": "Sudanese army and RSF claim conflicting outcomes at Ethiopian border",
+      "summary": "Sudan's army and the Rapid Support Forces fought around Gallabat in eastern Sudan on Friday, prompting reported closure of the crossing with Ethiopia. The army claimed it repelled attackers that had come from Ethiopia; the RSF-led Tasis alliance claimed it had taken the area. Reuters interviewed residents and an administrator reporting harm on the Ethiopian side. Sudan called for regional emergency consultations.",
+      "whyItMatters": "The fighting risks drawing Ethiopia further into Sudan's devastating civil war, disrupting cross-border trade and movement and worsening a major humanitarian emergency in the Horn of Africa.",
+      "region": "Africa",
+      "tags": [
+        "Sudan",
+        "Ethiopia",
+        "RSF",
+        "SAF",
+        "Gallabat",
+        "civil war",
+        "regional security"
+      ],
+      "selectionRationale": "An acute cross-border escalation in a protracted humanitarian crisis, with independent international and regional reporting and potential interstate consequences.",
+      "evidenceNote": "Reuters reports witness accounts and explicitly cannot verify either battlefield victory. Asharq independently quotes a Sudanese military source and reports the competing Tasis statement; its separately attributed Reuters witness passage is not counted as independent corroboration. Territorial control can change rapidly; the comparison is of conflicting claims about the Friday engagement, not a verified chronology of control.",
+      "articles": [
+        {
+          "id": "sd-r",
+          "role": "reference",
+          "headline": "Sudan's military and rival RSF battle near Ethiopian border",
+          "url": "https://www.streetinsider.com/Reuters/Sudans%2Bmilitary%2Bsays%2BRSF%2Bcrossed%2Bborder%2Bfrom%2BEthiopia%2Band%2Bfighting%2Bcontinues/27514719.html",
+          "publishedAt": "2026-12-25",
+          "publishedPrecision": "date",
+          "genre": "Reuters wire report by Khalid Abdelaziz with additional reporting by Eman Abouhassira",
+          "outlet": {
+            "name": "Reuters via StreetInsider",
+            "domain": "streetinsider.com",
+            "country": "United Kingdom",
+            "ownership": "Reuters, part of Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Competing battlefield accounts and local witnesses",
+            "rationale": "Reports both victory claims, local accounts of harm in Ethiopia and diplomatic responses without independently verifying the battlefield accounts."
+          },
+          "summary": "Reuters records competing victory claims and local accounts of cross-border damage, alongside Sudan's accusations and Ethiopia's earlier pledge.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-26T07:45:52.433Z",
+            "method": "research-tool",
+            "note": "Complete body readable; Dec 25 Reuters dateline; host displays 2:30 AM EST for the initial report, current text includes same-day developments; original updated wire clock not visible."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-26T07:45:52.433Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and visible metadata inspected in this research session; recording time is the session verification time, not a preserved cutoff snapshot."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "sd-a",
+          "role": "contrast_a",
+          "headline": "Sudanese army says it repelled RSF attack in eastern Sudan, forced fighters to flee into Ethiopia",
+          "url": "https://www.aa.com.tr/en/africa/sudanese-army-says-it-repelled-rsf-attack-in-eastern-sudan-forced-fighters-to-flee-into-ethiopia-/4170545",
+          "publishedAt": "2026-12-25",
+          "publishedPrecision": "date",
+          "genre": "Original news report by Adel Abdel Rahim and Lina Altawell",
+          "outlet": {
+            "name": "Anadolu",
+            "domain": "aa.com.tr",
+            "country": "Türkiye",
+            "ownership": "Turkish state news agency",
+            "ownershipGroup": "anadolu",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Sudanese army claim of repelling the assault",
+            "rationale": "Foregrounds the army's assertion of victory, citing its command statement and separate Sudanese officials' allegations about Ethiopia."
+          },
+          "summary": "The Sudanese military says its forces defeated the attackers and reports closure of the Gallabat crossing. Ethiopian and RSF responses to the latest allegations were not immediately available.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-26T07:45:52.433Z",
+            "method": "research-tool",
+            "note": "Full body readable; published and updated Dec 25; no verified clock."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-26T07:45:52.433Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and visible metadata inspected in this research session; recording time is the session verification time, not a preserved cutoff snapshot."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "sd-b",
+          "role": "contrast_b",
+          "headline": "السودان.. تضارب بشأن السيطرة على القلابات بين الجيش و\"الدعم السريع\"",
+          "url": "https://asharq.com/politics/207368/%D8%B1%D9%88%D8%A7%D9%8A%D8%A7%D8%AA-%D9%85%D8%AA%D8%B6%D8%A7%D8%B1%D8%A8%D8%A9-%D9%84%D9%84%D8%AC%D9%8A%D8%B4-%D8%A7%D9%84%D8%B3%D9%88%D8%AF%D8%A7%D9%86%D9%8A-%D9%88-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D8%B3%D8%B1%D9%8A%D8%B9-%D8%A8%D8%B4%D8%A3%D9%86-%D8%A7%D9%84%D9%82%D9%84%D8%A7%D8%A8%D8%A7%D8%AA/",
+          "publishedAt": "2026-12-25",
+          "publishedPrecision": "date",
+          "genre": "Original Arabic-language news report by Asharq News with separately attributed Reuters information",
+          "outlet": {
+            "name": "Asharq News",
+            "domain": "asharq.com",
+            "country": "Saudi Arabia",
+            "ownership": "Saudi Research and Media Group (SRMG)",
+            "ownershipGroup": "asharq-news",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "RSF-led Tasis claim of territorial control",
+            "rationale": "Gives a distinct section to the Tasis statement claiming control and advance, alongside the army's contrary account and its own military-source reporting."
+          },
+          "summary": "The Tasis alliance claims it captured Gallabat and continued advancing, while the army claims the assault was repelled. Asharq reports diplomatic requests for emergency meetings.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-26T07:45:52.433Z",
+            "method": "research-tool",
+            "note": "Complete Arabic report readable; publication and update both Dec 25 18:31, clock timezone not established. English title gloss: Sudan: conflicting claims of control of Gallabat by army and RSF."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-26T07:45:52.433Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and visible metadata inspected in this research session; recording time is the session verification time, not a preserved cutoff snapshot."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Fighting was reported near Gallabat in Sudan's Gedaref state at the Ethiopian border on December 25.",
+          "sourceIds": [
+            "sd-r",
+            "sd-a",
+            "sd-b"
+          ]
+        },
+        {
+          "text": "Sudanese military sources reported that the Gallabat crossing was closed following the fighting.",
+          "sourceIds": [
+            "sd-a",
+            "sd-b"
+          ]
+        },
+        {
+          "text": "Sudan's army accused the RSF of attacking from Ethiopia, following Ethiopia's earlier assurance against attacks from its territory.",
+          "sourceIds": [
+            "sd-r",
+            "sd-a",
+            "sd-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Did the Sudanese army defeat the RSF assault near Gallabat, or did the RSF-led coalition gain control and continue advancing? Position A: the army command, foregrounded by Anadolu, says it repelled attackers and claims substantial losses among them. Position B: the Tasis alliance, explicitly reported in Asharq's separate section, says it seized Gallabat and other areas and was continuing its advance. The stated evidence for each is the respective party's own military account, not independently verified imagery or ground control.",
+          "sourceIds": [
+            "sd-a",
+            "sd-b"
+          ]
+        },
+        {
+          "text": "What the evidence establishes: Reuters reports both claims of victory and witness accounts of damage in Ethiopia, but cannot independently establish the battlefield result. The reports converge on fighting and accusations of cross-border involvement; the crossing's closure does not establish who controls the town. A changing frontline may account for some differences, so no definitive sequence or equal evidentiary weight is inferred.",
+          "sourceIds": [
+            "sd-r",
+            "sd-a",
+            "sd-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Who controlled Gallabat at cutoff and whether territorial control changed during the day.",
+        "Whether Ethiopian authorities actively assisted the RSF, as distinct from allegations of use of Ethiopian territory.",
+        "Verified civilian harm, displacement, reopening of the crossing and diplomatic outcomes."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Sudanese army claims it defeated the attackers and inflicted heavy losses.",
+          "sourceIds": [
+            "sd-r",
+            "sd-a"
+          ],
+          "reason": "Party to the conflict; independently verified loss and control data unavailable."
+        },
+        {
+          "text": "Tasis claims control of Gallabat and an ongoing advance.",
+          "sourceIds": [
+            "sd-b"
+          ],
+          "reason": "Party to the conflict; independent verification of control unavailable."
+        },
+        {
+          "text": "Sudan's government alleges Ethiopian military or logistical assistance to the RSF.",
+          "sourceIds": [
+            "sd-r",
+            "sd-a"
+          ],
+          "reason": "Ethiopia previously denied support; latest accusation not independently substantiated."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A Sudanese army post reproduced in contemporaneous DNE Africa coverage presents the Gallabat engagement as a successful response to an attack. This is the army account's framing, not an independently established battlefield result or a measure of public opinion.",
+        "examples": [
+          "https://x.com/SPAF_SD/status/2136447190968958998"
+        ]
+      }
+    },
+    {
+      "id": "cuba-china-us-pressure-2026-12-25",
+      "eventId": "am-cuba-us-military-pressure-2026",
+      "title": "China urges US to end military threats against Cuba as Trump weighs options",
+      "summary": "Beijing on Friday called for Washington to end threats of force and economic restrictions against Cuba and expressed support for Cuban sovereignty. The statement followed Trump's Christmas Eve remarks that he would assess whether military action was needed and that Cuba should not possess capabilities threatening the United States. No authorization for a military intervention was established in the selected reports.",
+      "whyItMatters": "Escalation could aggravate Cuba's energy and humanitarian crisis, destabilize the Caribbean and add a new point of contention between Washington and Beijing.",
+      "region": "Americas",
+      "tags": [
+        "Cuba",
+        "United States",
+        "China",
+        "sanctions",
+        "sovereignty",
+        "diplomacy"
+      ],
+      "selectionRationale": "A major-power diplomatic dispute over potential intervention in a country already facing severe civilian hardship, with sustained international reporting and cross-border security implications.",
+      "evidenceNote": "The Reuters reference is Dec 24 background with Havana interviews; AFP's opened Dec 25 version includes Trump's remarks and China's same-day response. Anadolu separately reports the briefing. Neither Trump’s conditional security rationale nor Beijing's legal characterization independently establishes the facts needed for an intervention decision.",
+      "articles": [
+        {
+          "id": "cu-r",
+          "role": "reference",
+          "headline": "Cuba on edge as rumors of potential US military action rattle island",
+          "url": "https://www.investing.com/news/world-news/cuba-on-edge-as-rumors-of-potential-us-military-action-rattle-island-5103797",
+          "publishedAt": "2026-12-24",
+          "publishedPrecision": "date",
+          "genre": "Reuters wire report by Anett Rios and Mario Fuentes",
+          "outlet": {
+            "name": "Reuters via Investing.com",
+            "domain": "investing.com",
+            "country": "United Kingdom",
+            "ownership": "Reuters, part of Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Ground reporting on uncertainty and civilian consequences",
+            "rationale": "Uses Havana interviews and describes economic conditions and unconfirmed intervention reports, distinguishing them from a US decision."
+          },
+          "summary": "Reuters reports residents' apprehension, conflicting expectations and severe shortages under US pressure; no operation had been confirmed.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-26T07:45:52.433Z",
+            "method": "research-tool",
+            "note": "Full wire body readable; Dec 24 original Havana dateline, host shows publication and update on Dec 24; original clock uncertain."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-26T07:45:52.433Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and visible metadata inspected in this research session; recording time is the session verification time, not a preserved cutoff snapshot."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "cu-a",
+          "role": "contrast_a",
+          "headline": "Trump says weighing whether Cuba military action necessary: NBC",
+          "url": "https://www.afp.com/en/trump-says-weighing-whether-cuba-military-action-necessary-nbc",
+          "publishedAt": "2026-12-25",
+          "publishedPrecision": "date",
+          "genre": "AFP wire report summarizing Trump's NBC interview and subsequent remarks",
+          "outlet": {
+            "name": "Agence France-Presse",
+            "domain": "afp.com",
+            "country": "France",
+            "ownership": "Agence France-Presse statutory independent news agency",
+            "ownershipGroup": "agence-france-presse",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Trump's conditional US security rationale",
+            "rationale": "Reports Trump's stated concern over potentially offensive capabilities and his uncertainty about whether Cuba possesses them, alongside diplomatic and Cuban responses."
+          },
+          "summary": "Trump says he will assess military options in coming weeks, citing a conditional security concern and acknowledging uncertainty about Cuban weapons; the report also records Beijing's objection.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-26T07:45:52.433Z",
+            "method": "research-tool",
+            "note": "Full body readable; opened AFP version displays Dec 25 09:15; earlier search index showed Dec 24 version of evolving wire, both within window. Date precision retained for inspected version; no immutable capture."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-26T07:45:52.433Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and visible metadata inspected in this research session; recording time is the session verification time, not a preserved cutoff snapshot."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "cu-b",
+          "role": "contrast_b",
+          "headline": "China urges US to 'immediately stop threat of force' against Cuba",
+          "url": "https://www.aa.com.tr/en/asia-pacific/china-urges-us-to-immediately-stop-threat-of-force-against-cuba/4170749",
+          "publishedAt": "2026-12-25",
+          "publishedPrecision": "date",
+          "genre": "Original news report by Saadet Gokce",
+          "outlet": {
+            "name": "Anadolu",
+            "domain": "aa.com.tr",
+            "country": "Türkiye",
+            "ownership": "Turkish state news agency",
+            "ownershipGroup": "anadolu",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Beijing's sovereignty and non-intervention rationale",
+            "rationale": "Foregrounds Guo Jiakun's argument that military threats violate international norms and that sanctions and blockade should end."
+          },
+          "summary": "China calls for an end to US threats and sanctions, citing sovereign rights and risks to regional peace, following Trump's remarks about possible action.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-26T07:45:52.433Z",
+            "method": "research-tool",
+            "note": "Full body readable; publication and update both Dec 25; no verified clock."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-26T07:45:52.433Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and visible metadata inspected in this research session; recording time is the session verification time, not a preserved cutoff snapshot."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Washington was considering military options but had not publicly confirmed an intervention decision in the selected reporting.",
+          "sourceIds": [
+            "cu-r",
+            "cu-a",
+            "cu-b"
+          ]
+        },
+        {
+          "text": "China publicly urged the United States to cease military threats and sanctions against Cuba on December 25.",
+          "sourceIds": [
+            "cu-a",
+            "cu-b"
+          ]
+        },
+        {
+          "text": "US economic pressure has intensified and Cuba faces shortages and humanitarian hardship.",
+          "sourceIds": [
+            "cu-r",
+            "cu-a",
+            "cu-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Should Washington retain the option of military action on a claimed security rationale, or end threats of force and respect Cuban sovereignty? Position A: Trump, reported by AFP, says he will evaluate the necessity of military action and argues that potentially offensive Cuban capabilities cannot be tolerated; he acknowledges uncertainty about the weapons question. Position B: Chinese Foreign Ministry spokesperson Guo Jiakun, reported by Anadolu, calls for ending threats and sanctions and invokes the UN Charter, regional peace and Cuban sovereignty. The positions are those of officials, not necessarily their newsrooms.",
+          "sourceIds": [
+            "cu-a",
+            "cu-b"
+          ]
+        },
+        {
+          "text": "What the evidence establishes: Reuters documents the apprehension of interviewed residents and severe economic hardship; AFP and Anadolu establish that the leaders' positions were expressed. No selected report independently substantiates an imminent Cuban military threat or authorizes a conclusion that military action is necessary. A legal judgment on a particular future action would require its circumstances and evidence.",
+          "sourceIds": [
+            "cu-r",
+            "cu-a",
+            "cu-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether Washington will authorize military action, or pursue diplomatic engagement instead.",
+        "Whether any allegedly offensive Cuban military capability poses a substantiated threat.",
+        "How sanctions, fuel access, humanitarian conditions and China's response will evolve."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Trump suggests Cuban weapons development may pose a security concern.",
+          "sourceIds": [
+            "cu-a"
+          ],
+          "reason": "He acknowledges uncertainty; no independent evidence of an imminent threat is supplied."
+        },
+        {
+          "text": "Guo Jiakun says US threats violate the UN Charter and military action could have serious consequences.",
+          "sourceIds": [
+            "cu-b"
+          ],
+          "reason": "Attributed legal and prospective policy assessment, not an independent adjudication or established outcome."
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-26T07:45:52.433Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Research recorded 2026-12-26T07:45:52.433Z. Nine actual article pages opened and visible article bodies readable without compulsory payment/login. Independent originating newsrooms identified; syndications attributed to AP and Reuters rather than hosts. Sudan Tribune opening returned a verification challenge, Yahoo Reuters copy inaccessible; used Anadolu and Asharq plus StreetInsider Reuters. Asharq includes its own reporting and separately credits Reuters; that overlap not counted as independent corroboration. DNE Africa page has update-only metadata so not selected as a journalistic article. Ukraine AFP original lead redirected to December 26 version; excluded in favor of AP Dec 25 report. Guardian update extended beyond cutoff; no later material used. For Ukraine, selected reports predate scheduled expiry, so no post-expiry developments asserted. AFP Cuba article search result showed an earlier Dec 24 version; opened page displays Dec 25 09:15 and includes same-day response. Date precision retained for inspected article version and for clocks without verified timezone. No archived snapshots or hashes checked. Reused Ukraine and Cuba event IDs (Dec 24 and Dec 19) and Sudan civil-war ID from Dec 2; code search returned no Gallabat match and recent editions checked. X observed 2026-12-26T07:45:52.433Z, not at historical cutoff. Native X search combining Ukraine ceasefire, Cuba Trump and Gallabat with Dec 25/26 window returned access error. Ukraine wider web searches EUCOM, Christmas ceasefire, post/status, adjacent dates: Ukrinform direct page inaccessible; Arab News reproduction https://www.arabnews.com/world/christmas-ceasefire-is-holding-us-european-command-says-3017777 displayed published and updated Dec 25 20:42 (host clock; within cutoff on Saudi or UTC time), reproduces @US_EUCOM and exact original https://x.com/US_EUCOM/status/2136459991892873316; click failed; Snowflake 2026-12-25T13:52:10.231Z (14:52 Paris). Sudan wider searches Gallabat/Qallabat, RSF, SAF, Ethiopia, Amjad Farid, SPAF, dates Dec 25/26: DNE Africa reproduction https://africa.dailynewsegypt.com/gallabat-rsf-militia-claim/ shows last updated Dec 25 22:43 (within cutoff on Egyptian or UTC time; original clock not displayed, no later visible update), attributes text to the army and links exact original https://x.com/SPAF_SD/status/2136447190968958998; direct click failed; Snowflake 2026-12-25T13:01:18.253Z (14:01 Paris). Telegram search snippet included https://x.com/spaf_sd/status/2136328876989059330 but opened channel showed older unrelated March/April material and no matching link; direct X failed; excluded. Mereja Dec 26 after cutoff; curated aggregation records' original publication chronology not established, excluded. Cuba wider searches Guo, China Cuba military threats, Diaz-Canel, Trump, X/status, adjacent dates found Dawn https://www.dawn.com/news/2053705 (published Dec 25, updated 12:57pm), direct links inaccessible; PresidenciaCuba https://x.com/PresidenciaCuba/status/2136171498217885916 decoded 2026-12-24T18:45:47.979Z, Diaz-Canel https://x.com/DiazCanelB/status/2136178055517229079 decoded 2026-12-24T19:11:51.361Z, both Dec 24 Paris, excluded; other Guo press conference leads lacked exact status links. No eligible Cuba discourse. No historical volume measurement for any story, xAttention omitted independently. No inference of low attention. Reproductions are later retrievals, not immutable captures; subsequent edits possible. X is not used as news evidence. Local repository access failed DNS; manual structural and semantic checks in connector and full CI required."
+  }
+}
