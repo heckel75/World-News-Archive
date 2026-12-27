@@ -1,0 +1,609 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-26",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-26T22:59:59Z",
+  "recordedAt": "2026-12-27T07:57:18.988Z",
+  "kind": "daily",
+  "selectionSummary": "Selected renewed Ukraine strikes, Sudan–Ethiopia border tensions and Saudi–Houthi escalation using cross-border impact, breadth of independent contemporaneous reporting and enduring humanitarian, economic or security consequences. Cuba, Gaza, Iraq, Bangladesh, Congo Ebola and Pakistan media restrictions were also considered. Editorial selection, not an objective ranking.",
+  "snapshot": {
+    "summary": "The three developments illustrate the limits of temporary restraint and official security claims in internationalized conflicts.",
+    "connections": [
+      "Diplomatic arrangements and restraint are under pressure in all three conflicts.",
+      "Civilian welfare and cross-border security depend on the distinction between reported claims and verified outcomes."
+    ],
+    "uncertainties": [
+      "Whether diplomacy can prevent further escalation.",
+      "Independent verification of attributed claims and consequences."
+    ]
+  },
+  "stories": [
+    {
+      "id": "ukraine-post-christmas-truce-2026-12-26",
+      "eventId": "eu-russia-ukraine-war-2022",
+      "title": "Russia resumes strikes on Ukraine after Christmas truce ends",
+      "region": "Europe",
+      "tags": [
+        "Ukraine",
+        "Russia",
+        "ceasefire",
+        "energy",
+        "diplomacy",
+        "civilian protection"
+      ],
+      "summary": "Russia resumed attacks after the first US-mediated holiday pause expired on Friday evening. Ukrainian officials reported a death and water outages in Kyiv; AFP interviewed a resident whose apartment windows were blown out. Kyiv and European partners had sought an uninterrupted pause, but Moscow remained committed to the three separate intervals.",
+      "whyItMatters": "Renewed damage to essential services during winter and the failure to extend the pause threaten civilian welfare and European security.",
+      "selectionRationale": "A major interstate war, documented civilian consequences and a US-mediated diplomatic process with international implications.",
+      "evidenceNote": "The AFP wire redirected to a later same-day version; AP syndication was readable and dated. The earlier Kremlin briefing is within 72 hours and addresses the same policy question; it is not evidence of a new statement on Dec 26.",
+      "articles": [
+        {
+          "id": "uk-r",
+          "role": "reference",
+          "headline": "Russia hits Kyiv with missiles after Christmas truce ends",
+          "url": "https://www.kpbs.org/news/international/2026/12/26/russia-hits-kyiv-with-missiles-after-christmas-truce-ends",
+          "publishedAt": "2026-12-26",
+          "publishedPrecision": "date",
+          "genre": "AP wire report",
+          "outlet": {
+            "name": "Associated Press via KPBS",
+            "domain": "kpbs.org",
+            "country": "United States",
+            "ownership": "Independent news cooperative",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Post-truce events and attributed damage",
+            "rationale": "Records expiry, Ukrainian municipal reports and Russia's stated rationale."
+          },
+          "summary": "Kyiv authorities report a fatality and water outages after resumed Russian strikes; two further pauses are planned.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-27T07:57:18.988Z",
+            "method": "research-tool",
+            "note": "Body readable; host published Dec 26 at 1:09 AM PST; original wire clock uncertain."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-27T07:57:18.988Z",
+            "contentHash": null,
+            "evidenceNote": "Opened article body and visible metadata during this research session; no immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-a",
+          "role": "contrast_a",
+          "headline": "Zelensky warns of Russia strikes before New Year as thousands without heating in Kyiv",
+          "url": "https://www.afp.com/en/zelensky-warns-russia-strikes-new-year-thousands-without-heating-kyiv",
+          "publishedAt": "2026-12-26",
+          "publishedPrecision": "date",
+          "genre": "AFP wire report with resident interview",
+          "outlet": {
+            "name": "Agence France-Presse",
+            "domain": "afp.com",
+            "country": "France",
+            "ownership": "Statutory independent news agency",
+            "ownershipGroup": "agence-france-presse",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Extend the pause to support diplomacy",
+            "rationale": "Foregrounds Ukrainian and European requests for a longer pause and the civilian consequences of renewed attacks."
+          },
+          "summary": "Zelensky calls for de-escalation and warns of further attacks; AFP documents a resident's experience of damage.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-27T07:57:18.988Z",
+            "method": "research-tool",
+            "note": "Opened final same-day AFP version, displayed Dec 26 16:24; earlier URL redirected, clock timezone not established."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-27T07:57:18.988Z",
+            "contentHash": null,
+            "evidenceNote": "Opened article body and visible metadata during this research session; no immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-b",
+          "role": "contrast_b",
+          "headline": "Kremlin says no discussions have taken place about extending Christmas ceasefire in Ukraine",
+          "url": "https://aa.com.tr/en/russia-ukraine-war/kremlin-says-no-discussions-have-taken-place-about-extending-christmas-ceasefire-in-ukraine/4169928",
+          "publishedAt": "2026-12-24",
+          "publishedPrecision": "date",
+          "genre": "Original news report by Burc Eruygur",
+          "outlet": {
+            "name": "Anadolu",
+            "domain": "aa.com.tr",
+            "country": "Türkiye",
+            "ownership": "Turkish state news agency",
+            "ownershipGroup": "anadolu",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Implement the three existing pauses first",
+            "rationale": "Reports Peskov's insistence on carrying out the agreed temporary intervals and absence of an extension decision."
+          },
+          "summary": "Peskov acknowledges the request but says Moscow is operating on the existing three-pause agreement.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-27T07:57:18.988Z",
+            "method": "research-tool",
+            "note": "Body readable; original and update dates Dec 24; clock not established."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-27T07:57:18.988Z",
+            "contentHash": null,
+            "evidenceNote": "Opened article body and visible metadata during this research session; no immutable historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "The first holiday ceasefire ended Friday evening and Russian strikes resumed afterward.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a"
+          ]
+        },
+        {
+          "text": "Two additional holiday pauses were planned.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Ukraine and European partners called for a longer uninterrupted pause.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Ukrainian authorities reported deaths and disruption of essential services after the truce.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Should the Christmas pause be extended continuously or should the parties first implement the three separate agreed pauses? Position A: Zelensky and European leaders, reported by AFP, favor extended restraint as a route to diplomacy and relief; AFP's resident interview illustrates the benefits of the pause. Position B: Peskov, reported by Anadolu on Dec 24, prioritizes implementing the agreed intervals and says no extension decision has been made. His position rests on the existing agreement, not a demonstration that a longer pause would fail.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Evidence: AP and AFP document the resumption of attacks and the planned further pauses. Both positions support some temporary restraint, but differ over continuity. The reports do not establish intentions or future compliance; the underlying war was launched by Russia in 2022.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Restoration of water, power and heating; final civilian harm assessment.",
+        "Whether future pauses will be observed or extended.",
+        "Whether the predicted further attacks will occur."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Zelensky warns of another major attack before New Year.",
+          "sourceIds": [
+            "uk-a"
+          ],
+          "reason": "Attributed intelligence forecast; future event not established."
+        },
+        {
+          "text": "Russia says the Kyiv facility supplied the Ukrainian military.",
+          "sourceIds": [
+            "uk-r"
+          ],
+          "reason": "Independent verification of military use not provided."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A Zelenskyy post reproduced in contemporaneous Bloomberg coverage on Moneycontrol frames renewed strikes as undermining diplomacy and civilian relief, calling for more active US involvement. This is one official's position, not direct live-X observation or evidence of intent or public consensus.",
+        "examples": [
+          "https://x.com/ZelenskyyUa/status/2136805350246371579"
+        ]
+      }
+    },
+    {
+      "id": "sudan-ethiopia-border-accusations-2026-12-26",
+      "eventId": "af-sudan-civil-war-2023",
+      "title": "Sudan accuses Ethiopia of aggression; Addis Ababa denies backing RSF",
+      "region": "Africa",
+      "tags": [
+        "Sudan",
+        "Ethiopia",
+        "RSF",
+        "Gallabat",
+        "civil war",
+        "diplomacy"
+      ],
+      "summary": "After fighting near Gallabat on Friday, Sudan's foreign minister on Saturday accused Ethiopia of acting through the RSF. Ethiopia rejected responsibility and urged a ceasefire. Reuters reported accounts from Sudan's army and local residents of an attack from Ethiopian territory; Al Jazeera reported a border closure and interviewed a refugee camp resident.",
+      "whyItMatters": "The dispute risks drawing neighboring states into Sudan's civil war and disrupting trade, humanitarian access and regional security.",
+      "selectionRationale": "Cross-border accusations amid a major displacement crisis, independently reported by international and regional newsrooms.",
+      "evidenceNote": "Cross-border activity and state sponsorship are separate questions. Local testimony supports taking the cross-border allegation seriously, but does not demonstrate Ethiopian state direction. No direct interstate combat established.",
+      "articles": [
+        {
+          "id": "sd-r",
+          "role": "reference",
+          "headline": "Ethiopia calls Sudan border conflict alarming, denies supporting RSF",
+          "url": "https://new.streetinsider.com/Reuters/Ethiopia%2Bcalls%2BSudan%2Bborder%2Bconflict%2Balarming,%2Bdenies%2Bsupporting%2BRSF/27514817.html",
+          "publishedAt": "2026-12-26",
+          "publishedPrecision": "date",
+          "genre": "Reuters wire by Dawit Endeshaw, writing by Kopano Gumbi",
+          "outlet": {
+            "name": "Reuters via StreetInsider",
+            "domain": "streetinsider.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Competing state accounts and diplomacy",
+            "rationale": "Reports army and residents' allegations, Ethiopia's denial and Macron's diplomatic appeal."
+          },
+          "summary": "Ethiopia rejects Sudan's allegations after border clashes and urges negotiations; Macron calls for external support to the combatants to end.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-27T07:57:18.988Z",
+            "method": "research-tool",
+            "note": "Body readable; original Addis Ababa dateline Dec 26; host 2:58 AM EST."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-27T07:57:18.988Z",
+            "contentHash": null,
+            "evidenceNote": "Opened article body and visible metadata during this research session; no immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "sd-a",
+          "role": "contrast_a",
+          "headline": "Sudan says Ethiopia’s ‘aggression’ through RSF is a ‘declaration of war’",
+          "url": "https://www.aljazeera.com/news/2026/12/26/sudan-says-ethiopian-aggression-through-rsf-is-a-declaration-of",
+          "publishedAt": "2026-12-26",
+          "publishedPrecision": "date",
+          "genre": "Al Jazeera Staff report with own correspondent and local source",
+          "outlet": {
+            "name": "Al Jazeera",
+            "domain": "aljazeera.com",
+            "country": "Qatar",
+            "ownership": "Al Jazeera Media Network, publicly funded",
+            "ownershipGroup": "al-jazeera",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Khartoum's accusation of state involvement",
+            "rationale": "Leads with the Sudanese foreign minister's accusation and includes accounts from Sudanese sources, along with Ethiopia's denial."
+          },
+          "summary": "Khartoum accuses Addis Ababa of using the RSF; the report also describes displacement and border closure.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-27T07:57:18.988Z",
+            "method": "research-tool",
+            "note": "Body and Dec 26 byline/date readable; clock not shown."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-27T07:57:18.988Z",
+            "contentHash": null,
+            "evidenceNote": "Opened article body and visible metadata during this research session; no immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "sd-b",
+          "role": "contrast_b",
+          "headline": "Ethiopia rejects allegations of involvement in attacks by Sudan's RSF",
+          "url": "https://f.aa.com.tr/en/africa/ethiopia-rejects-allegations-of-involvement-in-attacks-by-sudans-rsf/4171899",
+          "publishedAt": "2026-12-26",
+          "publishedPrecision": "date",
+          "genre": "Original news report by Mohamed Dhaysane",
+          "outlet": {
+            "name": "Anadolu",
+            "domain": "aa.com.tr",
+            "country": "Türkiye",
+            "ownership": "Turkish state news agency",
+            "ownershipGroup": "anadolu",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Ethiopia's denial and mediation offer",
+            "rationale": "Foregrounds the Ethiopian ministry's denial, border security commitment and offer of mediation."
+          },
+          "summary": "Addis Ababa disclaims responsibility for RSF actions and calls for negotiations, while Khartoum alleges involvement.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-27T07:57:18.988Z",
+            "method": "research-tool",
+            "note": "Body readable; original and update date Dec 26; clock not shown."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-27T07:57:18.988Z",
+            "contentHash": null,
+            "evidenceNote": "Opened article body and visible metadata during this research session; no immutable historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "The Sudanese army and RSF fought near the Ethiopian border on December 25.",
+          "sourceIds": [
+            "sd-r",
+            "sd-a",
+            "sd-b"
+          ]
+        },
+        {
+          "text": "Ethiopia denied state involvement and called for a ceasefire on December 26.",
+          "sourceIds": [
+            "sd-r",
+            "sd-a",
+            "sd-b"
+          ]
+        },
+        {
+          "text": "Sudan accused Ethiopia of enabling RSF operations.",
+          "sourceIds": [
+            "sd-r",
+            "sd-a",
+            "sd-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Is Ethiopia a state participant in the RSF offensive, or is it uninvolved? Position A: Sudan's foreign minister alleges Ethiopian aggression through the RSF, citing the army's account of an assault from across the border; Al Jazeera reports the accusation and additional Sudanese sources. Position B: Ethiopia's foreign ministry denies state responsibility, cites its commitment to border security and offers mediation, as reported by Anadolu. Its assurance is not independent proof of non-involvement.",
+          "sourceIds": [
+            "sd-a",
+            "sd-b"
+          ]
+        },
+        {
+          "text": "Evidence: Reuters reports local residents as well as army accounts alleging a cross-border attack. That is more than a bare official accusation but does not establish state direction or assistance. The reports converge on fighting and diplomatic tension; direct interstate war is not established.",
+          "sourceIds": [
+            "sd-r",
+            "sd-a",
+            "sd-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether and to what extent Ethiopia provided assistance or directed attacks.",
+        "Actual control near Gallabat and civilian displacement.",
+        "Whether diplomatic intervention will prevent regional escalation."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Sudan alleges Ethiopian state involvement in the RSF offensive.",
+          "sourceIds": [
+            "sd-r",
+            "sd-a"
+          ],
+          "reason": "Cross-border accounts do not demonstrate state direction."
+        },
+        {
+          "text": "Ethiopia denies responsibility for RSF actions.",
+          "sourceIds": [
+            "sd-r",
+            "sd-b"
+          ],
+          "reason": "Official denial not an independent audit of conduct."
+        }
+      ]
+    },
+    {
+      "id": "saudi-yemen-riyadh-maritime-escalation-2026-12-26",
+      "eventId": "me-saudi-houthi-escalation-2026",
+      "title": "Fatal Riyadh missile debris and new maritime action deepen Saudi–Houthi escalation",
+      "region": "Middle East",
+      "tags": [
+        "Saudi Arabia",
+        "Yemen",
+        "Houthis",
+        "Red Sea",
+        "shipping",
+        "civilian protection"
+      ],
+      "summary": "Saudi authorities reported that falling debris from an intercepted Houthi missile killed two women and injured others in Riyadh. The Houthis claimed attacks on Saudi infrastructure and threatened escalation unless Saudi operations and port restrictions end. The coalition separately announced action against four vessels it accused of supplying the Houthis.",
+      "whyItMatters": "Escalation threatens civilians, humanitarian access and international maritime commerce in a strategically important energy-producing region.",
+      "selectionRationale": "Cross-border escalation affecting civilian safety, energy security and Red Sea navigation, with multiple independent newsrooms.",
+      "evidenceNote": "Casualty figures are attributed to Saudi Civil Defense. Claims of ship cargo and damage from the Houthi attacks are not independently established.",
+      "articles": [
+        {
+          "id": "ye-r",
+          "role": "reference",
+          "headline": "Debris from intercepted missile kills 2 women in Saudi capital as Houthis are blamed",
+          "url": "https://www.2news.com/news/national/debris-from-intercepted-missile-kills-2-women-in-saudi-capital-as-houthis-are-blamed/article_ad2e9562-0aa4-598b-860a-85c96fae3026.html",
+          "publishedAt": "2026-12-26",
+          "publishedPrecision": "date",
+          "genre": "AP wire by Toqa Ezzidin",
+          "outlet": {
+            "name": "Associated Press via 2 News",
+            "domain": "2news.com",
+            "country": "United States",
+            "ownership": "Independent news cooperative",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Civilian harm and conflict context",
+            "rationale": "Reports civilian harm, both parties' announcements and economic context."
+          },
+          "summary": "Saudi authorities attribute fatal debris to an interception; AP also records Houthi retaliation claims and coalition maritime action.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-27T07:57:18.988Z",
+            "method": "research-tool",
+            "note": "Body and original Dec 26 dispatch date readable; clock not established."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-27T07:57:18.988Z",
+            "contentHash": null,
+            "evidenceNote": "Opened article body and visible metadata during this research session; no immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ye-a",
+          "role": "contrast_a",
+          "headline": "Coalition takes action against 4 vessels smuggling supplies to Houthis at Ras Isa Port",
+          "url": "https://saudigazette.com.sa/article/667239/saudi-arabia/coalition-takes-action-against-4-vessels-smuggling-supplies-to-houthis-at-ras-isa-port",
+          "publishedAt": "2026-12-26",
+          "publishedPrecision": "date",
+          "genre": "Saudi Gazette newsroom report on coalition statement",
+          "outlet": {
+            "name": "Saudi Gazette",
+            "domain": "saudigazette.com.sa",
+            "country": "Saudi Arabia",
+            "ownership": "Okaz Organization for Press and Publication; ultimate ownership not independently checked",
+            "ownershipGroup": "saudi-gazette",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Continue maritime enforcement",
+            "rationale": "Foregrounds the coalition's claim that port restrictions enforce inspections and protect civilians and navigation."
+          },
+          "summary": "The coalition alleges four vessels entered without authorization and says it will continue enforcement under international law.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-27T07:57:18.988Z",
+            "method": "research-tool",
+            "note": "Body readable; article publication and update Dec 26 at 19:19, clock timezone not independently verified."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-27T07:57:18.988Z",
+            "contentHash": null,
+            "evidenceNote": "Opened article body and visible metadata during this research session; no immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ye-b",
+          "role": "contrast_b",
+          "headline": "Houthis claim attacks on 2 power stations, radar system in Saudi Arabia",
+          "url": "https://www.aa.com.tr/en/middle-east/houthis-claim-attacks-on-2-power-stations-radar-system-in-saudi-arabia/4171973",
+          "publishedAt": "2026-12-26",
+          "publishedPrecision": "date",
+          "genre": "Original news report by Mohammed Al Ragawi and Rania Abushamala",
+          "outlet": {
+            "name": "Anadolu",
+            "domain": "aa.com.tr",
+            "country": "Türkiye",
+            "ownership": "Turkish state news agency",
+            "ownershipGroup": "anadolu",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "End Saudi attacks and port restrictions",
+            "rationale": "Reports the Houthi spokesperson's demand to lift the blockade and stop military operations."
+          },
+          "summary": "The Houthis claim attacks and threaten escalation unless Saudi operations and port restrictions cease; the report also gives Saudi casualty figures.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-27T07:57:18.988Z",
+            "method": "research-tool",
+            "note": "Body readable; publication and update Dec 26; original clock uncertain."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-27T07:57:18.988Z",
+            "contentHash": null,
+            "evidenceNote": "Opened article body and visible metadata during this research session; no immutable historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Saudi Civil Defense reported fatal debris and injuries in Riyadh after interception.",
+          "sourceIds": [
+            "ye-r",
+            "ye-b"
+          ]
+        },
+        {
+          "text": "The Houthis said attacks would escalate unless Saudi operations and port restrictions ended.",
+          "sourceIds": [
+            "ye-r",
+            "ye-b"
+          ]
+        },
+        {
+          "text": "The coalition announced action against four vessels alleged to be supplying the Houthis.",
+          "sourceIds": [
+            "ye-r",
+            "ye-a"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Should Saudi-led maritime restrictions and enforcement continue, or should they be lifted as part of de-escalation? Position A: coalition spokesperson Al-Maliki, reported by Saudi Gazette, defends enforcement on alleged unauthorized entry and risks to civilians and maritime navigation. Position B: Houthi spokesperson Saree, reported by Anadolu, demands an end to the blockade and Saudi attacks, framing the group's attacks as retaliation. Both rely on the parties' own statements; these are not necessarily newsroom positions.",
+          "sourceIds": [
+            "ye-a",
+            "ye-b"
+          ]
+        },
+        {
+          "text": "Evidence: AP reports the maritime action, claimed Houthi attacks and Saudi official account of civilian harm. It does not independently establish the vessels' cargo or legality of restrictions, nor the claimed damage to infrastructure. Civilian harm does not establish a lawful basis for retaliation against civilians.",
+          "sourceIds": [
+            "ye-r",
+            "ye-a",
+            "ye-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Actual damage from claimed Houthi attacks and final casualty figures.",
+        "Cargo and inspection history of the vessels; legality and humanitarian consequences of maritime restrictions.",
+        "Prospects for de-escalation."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Coalition alleges vessels supplied the Houthis and violated inspection procedures.",
+          "sourceIds": [
+            "ye-r",
+            "ye-a"
+          ],
+          "reason": "No independent cargo or inspection evidence supplied."
+        },
+        {
+          "text": "Houthis allege successful attacks on Saudi infrastructure.",
+          "sourceIds": [
+            "ye-r",
+            "ye-b"
+          ],
+          "reason": "No independent confirmation of specific claimed damage."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A coalition spokesperson's post reproduced in contemporaneous Dawn coverage frames the Riyadh incident as a successful interception of a Houthi missile. This is one official account's framing, not direct live-X observation or independent evidence of damage or public sentiment.",
+        "examples": [
+          "https://x.com/CJFCSpox/status/2136785864533393730"
+        ]
+      }
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-27T07:57:18.988Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Research recorded 2026-12-27T07:57:18.988Z. Nine article bodies inspected with visible original dates and originating newsrooms; date-only precision where original clocks unclear. AP local10 Riyadh lead returned no body; replaced with readable 2 News AP copy. AFP Ukraine lead redirected to same-day updated wire; selected actual opened headline and URL. No archive captures or fingerprints verified. Existing persistent IDs reused from Dec 25 and earlier Saudi-Yemen editions. X observation recorded 2026-12-27T07:57:18.988Z, not cutoff capture. Native X live search Kyiv/Gallabat/Riyadh since Dec 26 until Dec 27 returned access error. Ukraine wider searches Zelenskyy/Sybiha, Kyiv, Christmas ceasefire, X/status, Dec 26: Ukrinform inaccessible; LBC had relative update time, not used; Moneycontrol Bloomberg reproduction https://www.moneycontrol.com/world/russia-resumes-attacks-on-ukraine-after-two-day-christmas-ceasefire-strikes-10-regions-article-14111716.html first published Dec 26 20:26 IST, exact post https://x.com/ZelenskyyUa/status/2136805350246371579 direct click inaccessible, Snowflake 2026-12-26T12:44:30.079Z (13:44 Paris). Sudan wider searches Gallabat/Qallabat, RSF, Macron, Abiy, Nebiyu Tedla, X/status: Al Jazeera and Anadolu report posts without exact status links; TV5Monde original and AMP reproduction inaccessible; Sudan Times US/Ethiopia statement reproduction dated Dec 27 excluded after cutoff; no verified eligible Sudan examples. Saudi wider searches Riyadh, Houthi, CJFCSpox, missile debris: Dawn https://www.dawn.com/news/2053924/saudi-led-coalition-says-cruise-missile-launched-toward-riyadh-intercepted published and updated Dec 26 17:03, exact post https://x.com/CJFCSpox/status/2136785864533393730 direct click inaccessible, Snowflake 2026-12-26T11:27:04.323Z (12:27 Paris). No historical volume signal, xAttention omitted independently. Reproductions are later retrievals, not immutable captures; subsequent edits possible. X not used as news evidence. Manual schema and semantic review before commit; full CI required."
+  }
+}
