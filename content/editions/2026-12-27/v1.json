@@ -1,0 +1,619 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-27",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-27T22:59:59Z",
+  "recordedAt": "2026-12-28T07:15:48.556Z",
+  "kind": "daily",
+  "selectionSummary": "Selected US–Cuba confrontation, Israel–Hezbollah escalation and US–China semiconductor export controls using a consistent test of cross-border security or economic consequences, breadth of independent contemporaneous reporting and durable significance. Ukraine, Sudan–Ethiopia and Iraq/Kuwait tensions were also considered. Editorial selection, not an objective ranking.",
+  "snapshot": {
+    "summary": "Diplomatic restraint, national security claims and the limits of unilateral action connect the day's three developments.",
+    "connections": [
+      "In Cuba and Lebanon, security rationales conflict with calls to avoid military escalation and respect sovereignty.",
+      "In the chip dispute, proposed national security safeguards are contested on economic and strategic grounds."
+    ],
+    "uncertainties": [
+      "Whether mediation or ceasefire diplomacy can prevent further escalation.",
+      "Whether the proposed US export restrictions take effect and how governments implement or respond to them."
+    ]
+  },
+  "stories": [
+    {
+      "id": "cuba-us-caricom-mediation-2026-12-27",
+      "eventId": "am-cuba-us-military-pressure-2026",
+      "title": "Caribbean bloc offers mediation as Trump raises prospect of action against Cuba",
+      "region": "Americas",
+      "tags": [
+        "Cuba",
+        "United States",
+        "CARICOM",
+        "diplomacy",
+        "sovereignty",
+        "regional security"
+      ],
+      "summary": "CARICOM offered to facilitate talks with Washington and Havana to avert military confrontation; Guyana and Trinidad and Tobago did not endorse its statement. Trump said in a Fox interview that Cuba's military capabilities concerned him and suggested an opportunity for political change. Mexico and US lawmakers urged restraint.",
+      "whyItMatters": "An intervention could deepen Cuba's humanitarian crisis, destabilize the Caribbean and strain regional relations. Mediation requires both governments' agreement.",
+      "selectionRationale": "Risk of interstate conflict, regional diplomatic response and broad independent coverage with lasting humanitarian consequences.",
+      "evidenceNote": "Fox's own interview is independent of AFP's diplomatic wire and El País's original reporting; ancillary agency material is not counted as separate corroboration. The article timestamps reflect original visible dates or explicit timezone. No decision to use force established.",
+      "articles": [
+        {
+          "id": "cu-r",
+          "role": "reference",
+          "headline": "Caribbean bloc offers to mediate between Cuba and the US: statement",
+          "url": "https://www.arabnews.com/world/caribbean-bloc-offers-to-mediate-between-cuba-and-the-us-statement-3017956",
+          "publishedAt": "2026-12-27",
+          "publishedPrecision": "date",
+          "genre": "AFP wire report",
+          "outlet": {
+            "name": "Agence France-Presse via Arab News",
+            "domain": "arabnews.com",
+            "country": "France",
+            "ownership": "Statutory independent news agency",
+            "ownershipGroup": "agence-france-presse",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Regional mediation and its limits",
+            "rationale": "Reports CARICOM's offer and identifies two governments that did not endorse it."
+          },
+          "summary": "CARICOM offers to facilitate talks with both governments' consent amid fears of US military intervention.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-28T07:15:48.556Z",
+            "method": "research-tool",
+            "note": "Full brief wire visible; original Georgetown dateline Dec 27; host displays 19:15 without explicit timezone."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-28T07:15:48.556Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research session; no immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "cu-a",
+          "role": "contrast_a",
+          "headline": "Trump says US has 'chance to free Cuba' as he warns Iran is 'treading on very dangerous territory'",
+          "url": "https://www.foxnews.com/politics/trump-says-us-has-chance-free-cuba-he-warns-iran-treading-very-dangerous-territory",
+          "publishedAt": "2026-12-27T21:37:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original interview-based news report by Bonny Chu and Trey Yingst",
+          "outlet": {
+            "name": "Fox News",
+            "domain": "foxnews.com",
+            "country": "United States",
+            "ownership": "Fox Corporation",
+            "ownershipGroup": "fox-corporation",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Trump's security and regime-change rationale",
+            "rationale": "Direct interview foregrounds Trump's asserted Cuban military threat and opportunity for political change; it does not independently verify the threat."
+          },
+          "summary": "Trump raises the possibility of action, alleging military capabilities in Cuba, but does not specify whether or when action would occur.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-28T07:15:48.556Z",
+            "method": "research-tool",
+            "note": "Article body and published Dec 27 4:37pm EST visible without login; original interview."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-28T07:15:48.556Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research session; no immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "cu-b",
+          "role": "contrast_b",
+          "headline": "Crecen las voces de rechazo a una intervención militar de Estados Unidos en Cuba",
+          "url": "https://elpais.com/us/2026-12-27/naciones-caribenas-ofrecen-mediar-entre-estados-unidos-y-cuba-en-medio-de-la-creciente-tension.html",
+          "publishedAt": "2026-12-27T18:18:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original Spanish-language news report by Patricia Vélez Santiago",
+          "outlet": {
+            "name": "El País",
+            "domain": "elpais.com",
+            "country": "Spain",
+            "ownership": "PRISA",
+            "ownershipGroup": "prisa",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Diplomacy and objections to military intervention",
+            "rationale": "Foregrounds Mexico's rejection of force, Caribbean mediation and lawmakers' demand for evidence and congressional authorization."
+          },
+          "summary": "Reports diplomatic objections and US legislators' skepticism about an imminent threat from Cuba.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-28T07:15:48.556Z",
+            "method": "research-tool",
+            "note": "Body readable without subscription or login; published Dec 27 19:18 CET; login prompt for comments only."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-28T07:15:48.556Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research session; no immutable historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "CARICOM offered to mediate with the consent of both governments.",
+          "sourceIds": [
+            "cu-r",
+            "cu-b"
+          ]
+        },
+        {
+          "text": "Guyana and Trinidad and Tobago did not endorse the regional statement.",
+          "sourceIds": [
+            "cu-r",
+            "cu-b"
+          ]
+        },
+        {
+          "text": "Possible US military action was under public discussion; no final order was established in the selected accounts.",
+          "sourceIds": [
+            "cu-r",
+            "cu-a",
+            "cu-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Is possible US military intervention justified by a security threat from Cuba, or should Washington refrain from force and prioritize diplomacy? Position A: Trump, interviewed by Fox, presents Cuban military capabilities as a security concern and links US pressure to an opportunity for political change; he offers assertions rather than independently verified evidence of imminence. Position B: Mexico's government rejects force and Senator Bill Cassidy questions whether any imminent threat has been demonstrated, arguing that absent such a threat congressional approval is necessary; El País reports these positions and CARICOM's offer.",
+          "sourceIds": [
+            "cu-a",
+            "cu-b"
+          ]
+        },
+        {
+          "text": "Evidence: AFP and El País corroborate the mediation offer and its limits. Fox establishes what Trump said, not the existence or imminence of the alleged threat. The reporting does not establish a military decision or independently resolve the legal conditions for intervention.",
+          "sourceIds": [
+            "cu-r",
+            "cu-a",
+            "cu-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether Washington and Havana accept mediation or take further steps toward confrontation.",
+        "Nature and immediacy of the alleged Cuban military threat.",
+        "Humanitarian consequences and any US congressional authorization."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Trump alleges Cuba is expanding military capabilities that concern the US.",
+          "sourceIds": [
+            "cu-a"
+          ],
+          "reason": "No independent evidence of an imminent attack in the selected articles."
+        },
+        {
+          "text": "Cassidy argues that a significant threat has not been demonstrated.",
+          "sourceIds": [
+            "cu-b"
+          ],
+          "reason": "This is a legislator's assessment of evidence and legal requirements, not proof that no threat exists."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "Posts reproduced in contemporaneous Guardian coverage, rather than directly accessed on X, show Hakeem Jeffries opposing military action and Carlos Gimenez arguing that Cuba poses a security threat. These are contrasting positions from two named lawmakers, not independent evidence of a threat or a measure of public opinion.",
+        "examples": [
+          "https://x.com/RepJeffries/status/2136993986506330119",
+          "https://x.com/RepCarlos/status/2136970485179277403"
+        ]
+      }
+    },
+    {
+      "id": "lebanon-israel-ceasefire-strikes-2026-12-27",
+      "eventId": "me-israel-hezbollah-ceasefire-escalation-2026",
+      "title": "Israeli strikes in eastern Lebanon prompt Aoun's warning of ceasefire breach",
+      "region": "Middle East",
+      "tags": [
+        "Lebanon",
+        "Israel",
+        "Hezbollah",
+        "ceasefire",
+        "sovereignty",
+        "civilian protection"
+      ],
+      "summary": "Israel carried out strikes in Lebanon's Bekaa Valley on Sunday after killing a senior Hezbollah military commander near Beirut on Saturday. President Joseph Aoun denounced both episodes as breaches of the US-backed framework. Israel said it was acting against Hezbollah threats; Al Jazeera reported damage to nearby homes.",
+      "whyItMatters": "The attacks threaten the fragile US-backed arrangement, civilian safety, Lebanon's efforts to bring weapons under state control and wider regional stability.",
+      "selectionRationale": "An international ceasefire under pressure, original reporting from both countries and risks of renewed regional conflict.",
+      "evidenceNote": "Three independent originating newsrooms report the events. Their accounts differ over legitimacy, not the fact of the strikes. No independent audit of target use or agreement interpretation. Earlier L'Orient Today lead had subscriber restrictions and was replaced by Al Jazeera.",
+      "articles": [
+        {
+          "id": "lb-r",
+          "role": "reference",
+          "headline": "Israel strikes east Lebanon after evacuation warning; Aoun condemns agreement violation",
+          "url": "https://www.khaleejtimes.com/world/mena/israel-strikes-east-lebanon-aoun-condemns-agreement-violation",
+          "publishedAt": "2026-12-27",
+          "publishedPrecision": "date",
+          "genre": "AFP wire report",
+          "outlet": {
+            "name": "Agence France-Presse via Khaleej Times",
+            "domain": "khaleejtimes.com",
+            "country": "France",
+            "ownership": "Statutory independent news agency",
+            "ownershipGroup": "agence-france-presse",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Events and competing official statements",
+            "rationale": "Records the strikes and both Lebanese condemnation and Israeli security justification."
+          },
+          "summary": "AFP reports eastern Lebanon strikes, the previous commander's killing and Aoun's condemnation.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-28T07:15:48.556Z",
+            "method": "research-tool",
+            "note": "Full wire readable; host displays Dec 27 1:02pm, timezone not explicit."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-28T07:15:48.556Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research session; no immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "lb-a",
+          "role": "contrast_a",
+          "headline": "Day after killing Hezbollah military chief, IDF carries out wave of strikes in east Lebanon",
+          "url": "https://www.timesofisrael.com/day-after-killing-hezbollah-military-chief-idf-carries-out-wave-of-strikes-in-east-lebanon/",
+          "publishedAt": "2026-12-27",
+          "publishedPrecision": "date",
+          "genre": "Original news report by Emanuel Fabian and Nava Freiberg",
+          "outlet": {
+            "name": "The Times of Israel",
+            "domain": "timesofisrael.com",
+            "country": "Israel",
+            "ownership": "Privately owned Times of Israel media organization",
+            "ownershipGroup": "times-of-israel",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Israeli prevention and ceasefire interpretation",
+            "rationale": "Foregrounds Israel's claim that action is permitted against Hezbollah threats and intended to prevent military rebuilding; also includes Aoun's objections."
+          },
+          "summary": "Reports Israel's stated rationale, claimed military use of sites, and the Lebanese president's opposing interpretation.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-28T07:15:48.556Z",
+            "method": "research-tool",
+            "note": "Full body visible; date Dec 27, displayed 12:51pm; timezone and update clock not explicit."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-28T07:15:48.556Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research session; no immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "lb-b",
+          "role": "contrast_b",
+          "headline": "Israel pounds Lebanon’s Bekaa after killing top Hezbollah commander",
+          "url": "https://www.aljazeera.com/news/2026/12/27/israel-pounds-lebanons-bekaa-after-killing-top-hezbollah-commander",
+          "publishedAt": "2026-12-27",
+          "publishedPrecision": "date",
+          "genre": "Original staff news report with on-the-ground correspondents",
+          "outlet": {
+            "name": "Al Jazeera",
+            "domain": "aljazeera.com",
+            "country": "Qatar",
+            "ownership": "Al Jazeera Media Network, publicly funded",
+            "ownershipGroup": "al-jazeera",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Lebanese sovereignty and civilian impact",
+            "rationale": "Foregrounds Aoun's objection and correspondents' reporting of harm to nearby homes, while acknowledging Israel's stated rationale."
+          },
+          "summary": "Reports the strikes, Lebanese condemnation and local observations of damage, without independent confirmation of the claimed military use.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-28T07:15:48.556Z",
+            "method": "research-tool",
+            "note": "Body and byline/date visible; original Dec 27; clock not shown."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-28T07:15:48.556Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research session; no immutable historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Israeli strikes took place in eastern Lebanon on Sunday following the killing of a Hezbollah military commander the previous day.",
+          "sourceIds": [
+            "lb-r",
+            "lb-a",
+            "lb-b"
+          ]
+        },
+        {
+          "text": "Aoun condemned the attacks as breaches of the US-backed framework.",
+          "sourceIds": [
+            "lb-r",
+            "lb-a",
+            "lb-b"
+          ]
+        },
+        {
+          "text": "Israel described the Sunday targets as Hezbollah facilities.",
+          "sourceIds": [
+            "lb-r",
+            "lb-a",
+            "lb-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Do the strikes constitute necessary security enforcement permitted by the ceasefire arrangement, or a violation of Lebanese sovereignty and the agreement? Position A: Israel's military and government maintain that they may act against Hezbollah threats, citing alleged military rebuilding and claimed military use of the targeted sites, reported by The Times of Israel. Position B: Aoun says the attacks exceed the agreed terms and infringe sovereignty; Al Jazeera reports his position and civilian-area damage observed by its correspondents.",
+          "sourceIds": [
+            "lb-a",
+            "lb-b"
+          ]
+        },
+        {
+          "text": "Evidence: AFP, The Times of Israel and Al Jazeera converge on the occurrence of strikes and competing statements. Local damage reporting is evidence of civilian impact, but does not establish military use or the legality of particular attacks. Neither side's interpretation of the framework is independently adjudicated by these articles.",
+          "sourceIds": [
+            "lb-r",
+            "lb-a",
+            "lb-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether the sites were used for the purposes claimed by Israel.",
+        "Whether the ceasefire framework will hold and whether further escalation or retaliation occurs.",
+        "Extent of civilian harm and restoration of normal activity."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Israeli military officials say the strikes were necessary to prevent Hezbollah rebuilding military capabilities.",
+          "sourceIds": [
+            "lb-a",
+            "lb-r"
+          ],
+          "reason": "The sites' claimed military use and the necessity of the attacks were not independently verified."
+        },
+        {
+          "text": "Aoun says Israel breached the framework.",
+          "sourceIds": [
+            "lb-r",
+            "lb-b"
+          ],
+          "reason": "Attributed diplomatic and legal interpretation; agreement compliance not independently adjudicated."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "An Israeli Air Force post reproduced in contemporaneous Times of Israel coverage presents the strikes as prevention of Hezbollah's renewed military production. Direct X access was unavailable; this is one official account's framing, not independent confirmation or platform-wide sentiment.",
+        "examples": [
+          "https://x.com/IAFsite/status/2137164715289653523"
+        ]
+      }
+    },
+    {
+      "id": "us-china-chip-bill-unsigned-2026-12-27",
+      "eventId": "gl-nvidia-leadership-export-controls-2026",
+      "title": "Trump reverses signing pledge but says chip export restrictions may become law",
+      "region": "Global",
+      "tags": [
+        "United States",
+        "China",
+        "semiconductors",
+        "AI",
+        "export controls",
+        "trade",
+        "Congress"
+      ],
+      "summary": "Trump said Sunday he would not sign the unanimously approved Export Controls Modernization Act but would allow it to proceed without his signature. The bill tightens controls on advanced chip exports and seeks coordination with allies. Lawmakers defend the restrictions on security grounds; Beijing and Trump argue that they threaten trade and cooperation.",
+      "whyItMatters": "The rules affect the global AI hardware supply chain, allied equipment makers and US–China relations, with potential implications for technological competition and trade retaliation.",
+      "selectionRationale": "Major legislative change with cross-border supply chain, economic and security implications; independent reporting across several newsrooms.",
+      "evidenceNote": "Reuters' accessible syndication has a Dec 27 dateline and pre-cutoff host timestamp but visibly includes Monday material. Only Sunday developments independently corroborated by the AP report or earlier AFP dispatch are used; the Monday Taiwan statement and other later material are excluded. The AFP Dec 25 article is within 72 hours and documents earlier opposition, not a second announcement on Sunday.",
+      "articles": [
+        {
+          "id": "ch-r",
+          "role": "reference",
+          "headline": "Trump will not sign China AI chip bill but will let it become law",
+          "url": "https://www.streetinsider.com/Reuters/Trump%2Bwon%27t%2Bsign%2BChina%2BAI%2Bchip%2Bbill%2Bbut%2Bwill%2Blet%2Bit%2Bbecome%2Blaw/27514938.html",
+          "publishedAt": "2026-12-27",
+          "publishedPrecision": "date",
+          "genre": "Reuters wire report by Christian Martinez with additional reporting",
+          "outlet": {
+            "name": "Reuters via StreetInsider",
+            "domain": "streetinsider.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Legislative mechanics and stated reversal",
+            "rationale": "Reports Trump's change of position and the process for legislation to take effect without signature."
+          },
+          "summary": "Trump says he will let the bill take effect without signing; the measure passed Congress without opposition and would tighten chip controls.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-28T07:15:48.556Z",
+            "method": "research-tool",
+            "note": "Body readable; Dec 27 original dateline and host 4:39pm EST; exact original wire clock uncertain. Current version contains later material."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-28T07:15:48.556Z",
+            "contentHash": null,
+            "evidenceNote": "Inspected the full body and pre-cutoff publication metadata. Excluded visible Monday material and used only pre-cutoff facts corroborated by AP or AFP; update clock unknown."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ch-a",
+          "role": "contrast_a",
+          "headline": "Trump says he won’t sign chips export control bill but it can become law without him",
+          "url": "https://cmg-cmg-tv-10080-prod.web.arc-cdn.net/news/national/trump-says-he-wont-sign-chips-export-control-bill-it-can-become-law-without-him/HB7INSZKGVBLNGVBPJQMY7UMPU/",
+          "publishedAt": "2026-12-27",
+          "publishedPrecision": "date",
+          "genre": "AP wire report",
+          "outlet": {
+            "name": "Associated Press via WPXI",
+            "domain": "cmg-cmg-tv-10080-prod.web.arc-cdn.net",
+            "country": "United States",
+            "ownership": "Independent news cooperative",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Bipartisan security and enforcement rationale",
+            "rationale": "Describes the new safeguards and quotes Senators Elizabeth Warren and Tim Scott arguing that they protect US security and AI leadership; also reports Trump's objections."
+          },
+          "summary": "Lawmakers cite prevention of diversion and protection of advanced technology; Trump says he will withhold his signature.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-28T07:15:48.556Z",
+            "method": "research-tool",
+            "note": "Full AP body readable; host date Dec 27 5:14pm EST, pre-cutoff; original wire clock uncertain."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-28T07:15:48.556Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research session; no immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ch-b",
+          "role": "contrast_b",
+          "headline": "Trump says will not veto US chip export control bill",
+          "url": "https://www.abs-cbn.com/news/business/2026/12/25/trump-says-will-not-veto-us-chip-export-control-bill-1701",
+          "publishedAt": "2026-12-25",
+          "publishedPrecision": "date",
+          "genre": "AFP wire report",
+          "outlet": {
+            "name": "Agence France-Presse via ABS-CBN News",
+            "domain": "abs-cbn.com",
+            "country": "France",
+            "ownership": "Statutory independent news agency",
+            "ownershipGroup": "agence-france-presse",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Chinese trade and supply-chain objection",
+            "rationale": "Foregrounds Beijing's warnings about broader controls and Trump's earlier concerns about overly broad restrictions."
+          },
+          "summary": "China argues the measure would disrupt trade and AI cooperation; Trump had indicated he would sign despite reservations.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-28T07:15:48.556Z",
+            "method": "research-tool",
+            "note": "Full body visible; Dec 25 publication, host clock 17:01; exact original AFP time uncertain."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-28T07:15:48.556Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research session; no immutable historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Trump said on Sunday he would allow the legislation to proceed but would not sign it.",
+          "sourceIds": [
+            "ch-r",
+            "ch-a"
+          ]
+        },
+        {
+          "text": "Congress approved the legislation without opposition.",
+          "sourceIds": [
+            "ch-r",
+            "ch-a"
+          ]
+        },
+        {
+          "text": "China opposed the new restrictions and threatened countermeasures.",
+          "sourceIds": [
+            "ch-r",
+            "ch-b",
+            "ch-a"
+          ]
+        },
+        {
+          "text": "The proposed measure strengthens export oversight and involves US allies.",
+          "sourceIds": [
+            "ch-r",
+            "ch-a",
+            "ch-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: Do stronger advanced-chip export controls improve national security, or damage economic and strategic interests through excessive restrictions? Position A: Senators Warren and Scott, quoted by AP, argue stronger oversight and anti-diversion safeguards protect US security and AI leadership. Position B: China's foreign ministry spokesperson Guo Jiakun, quoted by AFP, argues that broad restrictions destabilize semiconductor supply chains and cooperation; Trump's earlier criticism of their scope also appears in the AFP report. These are attributed policy arguments, not necessarily the newsrooms' positions.",
+          "sourceIds": [
+            "ch-a",
+            "ch-b"
+          ]
+        },
+        {
+          "text": "Evidence: Reuters and AP establish congressional approval and Trump's new stated intention; AFP documents pre-existing objections. The legislation and safeguards are documented, but their future efficacy and the projected economic harm remain uncertain. The change from a signing pledge to withholding signature is a chronological development, not the basis for the editorial contrast.",
+          "sourceIds": [
+            "ch-r",
+            "ch-a",
+            "ch-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether the president follows through and the legislation takes effect as expected.",
+        "How export rules and allied coordination will be implemented.",
+        "Whether China retaliates and what the economic or security effects will be."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Trump says the bill will harm US–China relations and US agricultural exports.",
+          "sourceIds": [
+            "ch-r",
+            "ch-a"
+          ],
+          "reason": "Predicted consequences, not independently established outcomes."
+        },
+        {
+          "text": "China says the controls will disrupt international semiconductor supply chains.",
+          "sourceIds": [
+            "ch-b"
+          ],
+          "reason": "Prospective official assessment, not demonstrated impact."
+        },
+        {
+          "text": "Lawmakers argue the controls will protect US leadership and security.",
+          "sourceIds": [
+            "ch-a"
+          ],
+          "reason": "Policy objective and anticipated result; effectiveness not yet established."
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-28T07:15:48.556Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Research and access review recorded 2026-12-28T07:15:48.556Z, during the Dec 28 research session, not a cutoff capture. Nine article bodies inspected with original dates; date precision used where wire or local timezone was uncertain. Lebanon L'Orient Today subscriber restriction: replaced with original Al Jazeera report. Chip CNN syndication hosts KVIA, KRDO and KTVZ and Yahoo Finance returned access errors; Fidelity body did not render. Reuters StreetInsider wire first published Dec 27 with host time 16:39 EST; current wire visibly includes Monday Taiwan response, excluded; only Sunday information cross-checked against AP/AFP is used. No archived snapshots or content hashes verified. Reused Cuba and semiconductor event IDs; new Lebanon ceasefire escalation ID after inspection of Oct 22–Dec 26 v1 editions (Dec 1 Lebanon UN investigation is a different event).\nX observation recorded 2026-12-28T07:15:48.556Z; native live search for Cuba OR Hezbollah OR chip export, since Dec 27 until Dec 28, returned access error; direct status pages also inaccessible. Cuba wider searches CARICOM, Trump, Cuba, Jeffries, Gimenez, X and adjacent dates: Guardian https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us first published Dec 27 14:52 EST, updated 16:47 EST before cutoff; substantive reproductions and exact links https://x.com/RepJeffries/status/2136993986506330119 (Snowflake 2026-12-27T01:14:04.468Z, 02:14 Paris) and https://x.com/RepCarlos/status/2136970485179277403 (2026-12-26T23:40:41.315Z, 00:40 Paris Dec 27); both direct clicks failed, but reproduction identifies authors and content. FoxNews post also in window but not needed for this two-position sample. Lebanon wider searches Hezbollah Abu Issa, Aoun, Bekaa and IAF: Times of Israel https://www.timesofisrael.com/day-after-killing-hezbollah-military-chief-idf-carries-out-wave-of-strikes-in-east-lebanon/ original Dec 27 includes attributed Hebrew text and exact link https://x.com/IAFsite/status/2137164715289653523 (2026-12-27T12:32:29.382Z, 13:32 Paris), direct click failed. Main article has date but no visible update clock; no visibly post-cutoff content used; current retrieval cannot establish immutable cutoff text. Discrete live entry did not reproduce exact post, so not used as reproduction. Chips wider searches Trump, export controls, Nvidia, Warren, Scott, Baumgartner, Boloor and Chang, X and adjacent dates: Benzinga https://www.benzinga.com/markets/tech/26/12/64443360/trump-lets-chip-export-bill-become-law-unsigned-lawmakers-analysts-react published Dec 27 23:29 ET = Dec 28 04:29Z, after cutoff, excluded regardless of posts' creation times; other accessible reports primarily cite Truth Social, not verified direct X status links; earlier Dec 24 record out of window. No usable chip X examples. No historical volume signal in any story; xAttention omitted independently. No inference of low attention. Reproductions are later retrievals, not preserved cutoff captures, and subsequent edits remain possible. X not used to establish news facts. Local repository access failed DNS; manual structural and semantic checks followed by CI."
+  }
+}
