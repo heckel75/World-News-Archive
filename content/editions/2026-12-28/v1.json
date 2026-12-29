@@ -1,0 +1,584 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-28T22:59:59Z",
+  "recordedAt": "2026-12-29T07:22:14.307Z",
+  "kind": "daily",
+  "selectionSummary": "Selected for cross-border consequences, breadth of independent contemporaneous reporting and durable humanitarian, security or economic significance. Cuba, Ukraine and Taiwan meet these criteria; Finnish missile-related developments, Serbia and Gaza were also considered. The selection is editorial, not an objective ranking.",
+  "snapshot": {
+    "summary": "Three international disputes illustrate the competing uses of national security arguments, sovereignty claims and negotiated restraint.",
+    "connections": [
+      "Washington's military action against Cuba and its remarks about Taiwan raise distinct questions about sovereignty and US foreign policy.",
+      "The Ukraine ceasefire dispute concerns whether military restraint should precede a broader political settlement."
+    ],
+    "uncertainties": [
+      "Risk of additional US military action against Cuba and diplomatic escalation.",
+      "Whether the next Ukraine holiday pause holds and a longer ceasefire becomes possible.",
+      "Whether US language concerning Taiwan translates into a substantive policy change."
+    ]
+  },
+  "stories": [
+    {
+      "id": "us-cuba-strikes-2026-12-28",
+      "eventId": "am-cuba-us-military-pressure-2026",
+      "title": "US strikes Cuba as Havana rejects Washington's security justification",
+      "summary": "The United States carried out strikes in Cuba on Monday. President Donald Trump described the targets as military infrastructure and argued that they posed a security threat. Cuba rejected the justification, reported one injury and announced a diplomatic rupture while seeking UN attention.",
+      "whyItMatters": "Direct military action risks escalating a regional conflict, exacerbating Cuba's economic and humanitarian difficulties and straining relations across the Americas.",
+      "region": "Americas",
+      "tags": [
+        "Cuba",
+        "United States",
+        "sovereignty",
+        "military action",
+        "diplomacy",
+        "Caribbean"
+      ],
+      "selectionRationale": "Direct interstate military escalation, regional repercussions and broad reporting across independent newsrooms.",
+      "evidenceNote": "The strike and competing official accounts are documented; alleged weapons capabilities, extent of damage and casualty details are not fully independently verified. Public evidence of an imminent attack was not established by the selected reporting.",
+      "articles": [
+        {
+          "id": "cu-r",
+          "role": "reference",
+          "headline": "Factbox-What we know so far about US strikes on Cuba",
+          "url": "https://www.investing.com/news/world-news/factboxus-strikes-on-cuba-what-we-know-so-far-5104337",
+          "publishedAt": "2026-12-28",
+          "publishedPrecision": "date",
+          "genre": "Reuters wire factbox",
+          "outlet": {
+            "name": "Reuters via Investing.com",
+            "domain": "investing.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Chronology and competing official accounts",
+            "rationale": "Summarizes the operation, Cuban response and diplomatic repercussions, with claims attributed."
+          },
+          "summary": "Reports the US operation, Cuban objections, diplomatic response and UN calls for restraint.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-29T07:22:14.307Z",
+            "method": "research-tool",
+            "note": "Full body inspected; original Dec 28 host publication and same-day update shown; original wire clock uncertain."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-29T07:22:14.307Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research run; no immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "cu-a",
+          "role": "contrast_a",
+          "headline": "US strikes Cuba and Trump suggests 'we may go all the way'",
+          "url": "https://abcnews.com/amp/International/us-launches-precision-strike-cuba-trump/story?id=139204908",
+          "publishedAt": "2026-12-28",
+          "publishedPrecision": "date",
+          "genre": "Original ABC News report by David Brennan, Nicholas Kerr, Luis Martinez and Isabella Murray",
+          "outlet": {
+            "name": "ABC News",
+            "domain": "abcnews.com",
+            "country": "United States",
+            "ownership": "The Walt Disney Company",
+            "ownershipGroup": "abc-news",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "US preventive security rationale, scrutinized",
+            "rationale": "Reports Trump's argument about alleged military capabilities while noting the absence of public evidence of an imminent attack; not an endorsement."
+          },
+          "summary": "Describes US officials' stated rationale, the operation and Trump's indication that further action was possible.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-29T07:22:14.307Z",
+            "method": "research-tool",
+            "note": "Body, bylines and Dec 28 afternoon Eastern time publication display inspected."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-29T07:22:14.307Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research run; no immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "cu-b",
+          "role": "contrast_b",
+          "headline": "Cuba dice estar lista para repeler una «agresión» tras el ataque de EEUU que causó un herido",
+          "url": "https://efe.com/mundo/2026-12-28/gobierno-cuba-ataque-eeuu-reaccion/",
+          "publishedAt": "2026-12-28",
+          "publishedPrecision": "date",
+          "genre": "Original EFE Havana wire report",
+          "outlet": {
+            "name": "Agencia EFE",
+            "domain": "efe.com",
+            "country": "Spain",
+            "ownership": "Spanish state-owned news agency",
+            "ownershipGroup": "agencia-efe",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Cuban rejection of aggression and threat allegations",
+            "rationale": "Foregrounds Havana's denial of a threat to the US and its claim of self-defense, with local witness reporting."
+          },
+          "summary": "Cuba rejects the justification for the strike, reports an injury and says it is prepared to defend itself; witnesses describe explosions.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-29T07:22:14.307Z",
+            "method": "research-tool",
+            "note": "Spanish-language body and Dec 28 publication date inspected; exact clock not established."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-29T07:22:14.307Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research run; no immutable historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "US military action against Cuba occurred on Monday and Trump publicly described the targets as military infrastructure.",
+          "sourceIds": [
+            "cu-r",
+            "cu-a",
+            "cu-b"
+          ]
+        },
+        {
+          "text": "Cuban officials rejected the US justification and reported one injury.",
+          "sourceIds": [
+            "cu-r",
+            "cu-b"
+          ]
+        },
+        {
+          "text": "The two governments offered conflicting accounts of the security threat.",
+          "sourceIds": [
+            "cu-r",
+            "cu-a",
+            "cu-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: was the strike justified by a Cuban security threat, or was it unjustified aggression? Position A: Trump describes alleged drone and missile capabilities as dangerous and presents the operation as preventive; ABC reports that rationale and the US account of the targets while noting the lack of public evidence of an imminent attack. Position B: Cuban officials, reported by EFE, deny developing weapons to attack the US and invoke self-defense; local witnesses attest to explosions, not the weapons claims. These are attributed positions, not newsroom endorsements.",
+          "sourceIds": [
+            "cu-a",
+            "cu-b"
+          ]
+        },
+        {
+          "text": "Evidence: Reuters, ABC and EFE establish the military action and official disagreement. Witness observations support the occurrence of explosions; the available evidence does not establish an imminent threat, the full military damage, or the legality of the operation. The opposing claims are not equally verified merely because both were reported.",
+          "sourceIds": [
+            "cu-r",
+            "cu-a",
+            "cu-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether further US action or Cuban retaliation will occur.",
+        "Actual military capabilities, damage and complete casualty information.",
+        "Whether diplomatic or UN efforts will avert escalation."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Trump argues Cuba's alleged weapons capabilities presented a direct security threat.",
+          "sourceIds": [
+            "cu-a",
+            "cu-r"
+          ],
+          "reason": "Public evidence establishing an imminent attack was not supplied in these reports."
+        },
+        {
+          "text": "Cuban officials say the strike injured one person and deny a weapons program aimed at the United States.",
+          "sourceIds": [
+            "cu-b",
+            "cu-r"
+          ],
+          "reason": "Official statements, not independent casualty or military-capability assessments."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A post by Miguel Díaz-Canel reproduced in contemporaneous Times of Israel coverage presents the strike as an attack on a Cuban military facility and rejects its justification. Direct X access was unavailable; this is one official's framing, not independent verification or a platform-wide measure.",
+        "examples": [
+          "https://x.com/DiazCanelB/status/2137504800149278968"
+        ]
+      }
+    },
+    {
+      "id": "ukraine-permanent-ceasefire-rejected-2026-12-28",
+      "eventId": "eu-russia-ukraine-war-2022",
+      "title": "Russia rejects permanent Ukraine ceasefire as Kyiv seeks extended restraint",
+      "summary": "Russian Foreign Minister Sergei Lavrov ruled out an indefinite ceasefire, arguing that it would allow Ukraine to regroup. Ukraine and European partners have advocated an extension of the holiday pauses. Another temporary pause was scheduled around New Year.",
+      "whyItMatters": "The duration and terms of restraint affect civilian protection, European security and the prospects for negotiations to end Russia's full-scale invasion.",
+      "region": "Europe",
+      "tags": [
+        "Ukraine",
+        "Russia",
+        "ceasefire",
+        "diplomacy",
+        "European security"
+      ],
+      "selectionRationale": "Material dispute over the path to peace in an ongoing international war with broad cross-border effects.",
+      "evidenceNote": "Reports converge on Lavrov's statement and Kyiv's earlier proposal. They do not independently establish either side's future negotiating conduct or alleged intentions during a ceasefire.",
+      "articles": [
+        {
+          "id": "uk-r",
+          "role": "reference",
+          "headline": "Russia won't agree to a permanent ceasefire, Lavrov tells TASS",
+          "url": "https://www.streetinsider.com/Reuters/Russia%2Bwont%2Bagree%2Bto%2Ba%2Bpermanent%2Bceasefire,%2BLavrov%2Btells%2BTASS/27514982.html",
+          "publishedAt": "2026-12-28",
+          "publishedPrecision": "date",
+          "genre": "Reuters wire report by Jekaterina Golubkova",
+          "outlet": {
+            "name": "Reuters via StreetInsider",
+            "domain": "streetinsider.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Negotiating positions and timeline",
+            "rationale": "Places Lavrov's statement beside Zelenskyy's proposal to extend restraint."
+          },
+          "summary": "Reports Moscow's rejection of an indefinite ceasefire and Ukraine's proposal to extend the holiday pause.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-29T07:22:14.307Z",
+            "method": "research-tool",
+            "note": "Body and Dec 28 dateline inspected; host Dec 27 23:06 Eastern time corresponds to Dec 28 UTC."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-29T07:22:14.307Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research run; no immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-a",
+          "role": "contrast_a",
+          "headline": "Moscow rules out permanent ceasefire 'regardless of the talks,' Lavrov says",
+          "url": "https://kyivindependent.com/moscow-rules-out-permanent-ceasefire-regardless-of-the-talks-lavrov-says/",
+          "publishedAt": "2026-12-28",
+          "publishedPrecision": "date",
+          "genre": "Original news report by Yevgeniya Doluda",
+          "outlet": {
+            "name": "The Kyiv Independent",
+            "domain": "kyivindependent.com",
+            "country": "Ukraine",
+            "ownership": "Independent Ukrainian newsroom",
+            "ownershipGroup": "kyiv-independent",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Kyiv and European advocacy of prolonged restraint",
+            "rationale": "Places the refusal against Ukraine's and partners' efforts to extend ceasefire arrangements and the context of the invasion."
+          },
+          "summary": "Describes Lavrov's rejection and Ukrainian and European efforts to extend the pause.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-29T07:22:14.307Z",
+            "method": "research-tool",
+            "note": "Body, byline and Dec 28 date inspected."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-29T07:22:14.307Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research run; no immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-b",
+          "role": "contrast_b",
+          "headline": "Лавров исключил бессрочное прекращение огня на Украине",
+          "url": "https://www.kommersant.ru/doc/9225413",
+          "publishedAt": "2026-12-28",
+          "publishedPrecision": "date",
+          "genre": "Original Russian-language staff news report on TASS interview",
+          "outlet": {
+            "name": "Kommersant",
+            "domain": "kommersant.ru",
+            "country": "Russia",
+            "ownership": "Kommersant publishing house; ultimate ownership not independently established in this review",
+            "ownershipGroup": "kommersant",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Moscow's military and settlement conditions",
+            "rationale": "Foregrounds Lavrov's argument that an indefinite pause would restore Ukrainian fighting capacity and his insistence on a broader settlement."
+          },
+          "summary": "Reports the Russian refusal and rationale, Ukraine's extension proposal and the scheduled next holiday pause.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-29T07:22:14.307Z",
+            "method": "research-tool",
+            "note": "Body and Dec 28 09:07 display inspected; clock timezone not established."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-29T07:22:14.307Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research run; no immutable historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Lavrov publicly rejected an indefinite ceasefire in an interview with TASS.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Ukraine had proposed prolonging the holiday ceasefire into January.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should temporary pauses become sustained restraint, or should Moscow reject an indefinite ceasefire pending settlement? Position A: Ukraine's president and European partners support extending restraint, as reported by The Kyiv Independent, to continue negotiations and avoid renewed fighting. Position B: Lavrov, reported by Kommersant, argues a lasting pause would give Ukraine time to restore military capacity and insists on settlement conditions. These are the actors' positions rather than attributed beliefs of the newsrooms.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Evidence: independent newsrooms corroborate the existence of the proposals and refusal; much of the reporting on Lavrov derives from the same interview, which does not establish that Kyiv intends to exploit a ceasefire. The next temporary pause and a permanent ceasefire are different proposals. Russia's full-scale invasion is the established context.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether the next holiday pause will be observed.",
+        "Whether an extension can be agreed and what monitoring arrangements might apply.",
+        "Whether broader settlement negotiations will make progress."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Lavrov claims an indefinite ceasefire would enable Ukrainian military regrouping.",
+          "sourceIds": [
+            "uk-b",
+            "uk-r"
+          ],
+          "reason": "An asserted future consequence and intention, not independently established."
+        }
+      ]
+    },
+    {
+      "id": "taiwan-us-chip-bill-sovereignty-2026-12-28",
+      "eventId": "gl-nvidia-leadership-export-controls-2026",
+      "title": "Taiwan rejects Trump's characterization of island as part of China",
+      "summary": "Taiwan's government objected on Monday to President Trump's characterization of the island as part of China amid controversy over US semiconductor export-control legislation. Beijing reiterated its sovereignty claim. Taiwan is self-governed, and the reported remarks did not by themselves establish a formal US policy change.",
+      "whyItMatters": "The language of US policy on Taiwan has implications for deterrence, regional security, US–China relations and semiconductor supply chains.",
+      "region": "Asia-Pacific",
+      "tags": [
+        "Taiwan",
+        "China",
+        "United States",
+        "semiconductors",
+        "sovereignty",
+        "diplomacy"
+      ],
+      "selectionRationale": "A major-power sovereignty dispute connected to strategic technology controls, with consequences for regional security and the global economy.",
+      "evidenceNote": "The story follows the existing chip-controls event because the remarks arose in discussion of that legislation. The selected reports distinguish Taiwan's practical self-government, Beijing's claim and US diplomatic policy. No final determination of sovereignty is asserted.",
+      "articles": [
+        {
+          "id": "tw-r",
+          "role": "reference",
+          "headline": "Taiwan rejects ‘erroneous remarks’ after Trump calls it part of China",
+          "url": "https://www.aljazeera.com/news/2026/12/28/taiwan-rejects-erroneous-remarks-after-trump-post-calls-it-part-of-china",
+          "publishedAt": "2026-12-28",
+          "publishedPrecision": "date",
+          "genre": "Original Al Jazeera staff news report",
+          "outlet": {
+            "name": "Al Jazeera",
+            "domain": "aljazeera.com",
+            "country": "Qatar",
+            "ownership": "Al Jazeera Media Network, publicly funded",
+            "ownershipGroup": "al-jazeera",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Diplomatic reaction and status context",
+            "rationale": "Reports Taipei's objection, Beijing's claim and the US policy context."
+          },
+          "summary": "Summarizes Taiwan's response to the US remarks and explains the island's self-government and competing positions.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-29T07:22:14.307Z",
+            "method": "research-tool",
+            "note": "Body and Dec 28 publication date inspected."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-29T07:22:14.307Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research run; no immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "tw-a",
+          "role": "contrast_a",
+          "headline": "Trump calls Taiwan part of China in social media post",
+          "url": "https://www.investing.com/news/stock-market-news/trump-calls-taiwan-part-of-china-in-social-media-post-5104249",
+          "publishedAt": "2026-12-27",
+          "publishedPrecision": "date",
+          "genre": "Original Reuters wire report",
+          "outlet": {
+            "name": "Reuters via Investing.com",
+            "domain": "investing.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "US wording and Beijing's sovereignty claim",
+            "rationale": "Reports Trump's wording and Beijing's invocation of its one-China principle alongside Taipei's response and the distinction from US policy."
+          },
+          "summary": "Documents the president's remarks in the chip-bill discussion and Beijing's position; also reports Taipei's objection.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-29T07:22:14.307Z",
+            "method": "research-tool",
+            "note": "Body inspected; Dec 27 original publication display, Dec 28 update; no post-cutoff material used. Original clock timezone not established."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-29T07:22:14.307Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research run; no immutable historical capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "tw-b",
+          "role": "contrast_b",
+          "headline": "Taiwan pushes back against Trump's reported claim that it is part of China",
+          "url": "https://focustaiwan.tw/politics/202612280007",
+          "publishedAt": "2026-12-28",
+          "publishedPrecision": "date",
+          "genre": "Original CNA news report by Joseph Yeh",
+          "outlet": {
+            "name": "Central News Agency via Focus Taiwan",
+            "domain": "focustaiwan.tw",
+            "country": "Taiwan",
+            "ownership": "Publicly funded statutory national news agency",
+            "ownershipGroup": "central-news-agency-taiwan",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Taipei's rejection of subordination",
+            "rationale": "Foregrounds Taiwan's foreign ministry response, including its position that the two governments are not subordinate to one another."
+          },
+          "summary": "Reports Taiwan's rejection of the characterization and its emphasis on its relationship with Washington.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-29T07:22:14.307Z",
+            "method": "research-tool",
+            "note": "Body, byline and Dec 28 13:21 publication display inspected."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-29T07:22:14.307Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and publication metadata inspected during this research run; no immutable historical capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Trump's reported characterization of Taiwan arose in discussion of US chip export-control legislation.",
+          "sourceIds": [
+            "tw-r",
+            "tw-a",
+            "tw-b"
+          ]
+        },
+        {
+          "text": "Taiwan's foreign ministry rejected the characterization on Monday.",
+          "sourceIds": [
+            "tw-r",
+            "tw-a",
+            "tw-b"
+          ]
+        },
+        {
+          "text": "Taiwan operates under its own government while Beijing claims it as part of China.",
+          "sourceIds": [
+            "tw-r",
+            "tw-a"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should Taiwan be characterized as part of China or as a separately governed polity not subordinate to the PRC? Position A: Trump used language grouping Taiwan under China, and Beijing's spokesperson Mao Ning reiterated China's sovereignty claim and invoked the one-China principle and diplomatic communiques, reported by Reuters. Position B: Taiwan's foreign ministry, reported by CNA, rejects the wording and maintains the Republic of China and People's Republic of China are not subordinate to each other, citing its own governing status. These are attributed diplomatic positions, not necessarily newsroom judgments.",
+          "sourceIds": [
+            "tw-a",
+            "tw-b"
+          ]
+        },
+        {
+          "text": "Evidence: Reuters, CNA and Al Jazeera establish the remarks and objection. Taiwan's practical self-government is distinct from the disputed sovereignty claims; US acknowledgment of Beijing's position is not the same as endorsing it. The reports do not establish that the wording constitutes a formal policy change or resolve Taiwan's legal status.",
+          "sourceIds": [
+            "tw-r",
+            "tw-a",
+            "tw-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether Washington clarifies the remarks or changes formal policy.",
+        "Whether Beijing responds with further diplomatic or military pressure.",
+        "Effects of the chip legislation and diplomatic dispute on regional stability."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Beijing maintains Taiwan is an internal Chinese matter.",
+          "sourceIds": [
+            "tw-a"
+          ],
+          "reason": "An attributed sovereignty position, not an independent legal determination."
+        },
+        {
+          "text": "The president's characterization could imply a change in US policy.",
+          "sourceIds": [
+            "tw-r",
+            "tw-a"
+          ],
+          "reason": "The selected reports do not establish a formal policy change."
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-29T07:22:14.307Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Research recorded 2026-12-29T07:22:14.307Z; all nine bodies and original publication dates inspected in this run. Date precision retained where wire clock or timezone uncertain. RTVE Cuba candidate visibly updated Dec 29 and excluded; Taiwan Axios lead had updated-only metadata, NBC4 failed access, and Clash Report was dated Dec 29, so not selected. No archive captures or actual fingerprints verified. Reused Cuba, Ukraine and chip-control event IDs. X observation 2026-12-29T07:22:14.307Z: native live search https://x.com/search?q=%28Cuba%20OR%20Lavrov%20OR%20Taiwan%29%20since%3A2026-12-28%20until%3A2026-12-29&f=live returned access error. Cuba wider searches Cuba strikes, Diaz-Canel, EFE and Times of Israel: discrete Dec 28 Reuters update https://www.timesofisrael.com/liveblog_entry/cuban-leader-says-army-ready-to-fight-off-us-attacks-but-does-not-seek-escalation/ displayed 3:32pm and reproduced author/content and original https://x.com/DiazCanelB/status/2137504800149278968; direct page failed; Snowflake 2026-12-28T11:03:51.931Z (12:03 Paris). EFE also reproduced the post. Current retrieval is not immutable; later edits cannot be excluded. Ukraine wider searches Lavrov, Zelensky, holiday truce and X: Yahoo reproduction https://nz.news.yahoo.com/ukraine-russia-war-latest-putin-041047677.html returned access error; Independent liveblog https://www.independent.co.uk/news/world/europe/ukraine-russia-war-live-trump-putin-zelensky-finland-missile-b3109375.html?page=2 Dec 28 19:02 entry lacked exact X status link and substantive post reproduction; presidency address and YouTube not X; no eligible example established. Taiwan wider searches Trump, Taiwan, chips, Josh Rogin, MOFA and X: https://whatthefact.app/fact-checks/2026-12-28-trump-text-gop-chip-export-bill-will-cause-china-attack-taiwan/ linked https://x.com/joshrogin/status/2137312073839215090; direct page failed and Snowflake 2026-12-27T22:18:02.398Z (23:18 Paris Dec 27) excludes it. Other leads centered on Truth Social or lacked verified direct status links; Dec 29 coverage excluded. No eligible Taiwan discourse sample. No historical volume signal in any story; xAttention omitted independently, no inference of low attention. X not used to establish news facts. Direct validator unavailable: ReferenceError: URL is not defined; manual structural and semantic checks passed; CI required."
+  }
+}
