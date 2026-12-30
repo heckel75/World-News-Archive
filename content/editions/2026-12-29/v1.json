@@ -1,0 +1,604 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-29",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-29T22:59:59Z",
+  "recordedAt": "2026-12-30T08:21:35.972Z",
+  "kind": "daily",
+  "selectionSummary": "Selected by cross-border consequences, breadth of independent contemporaneous reporting and durable humanitarian, security or economic significance. The Cuba Council meeting, Finnish airspace investigation and South Korean maritime mandate illustrate direct military escalation, NATO spillover risks and global shipping security. Ukraine prisoner exchanges, Sudan–Ethiopia fighting, Taiwan and Gaza were also considered. The selection is editorial rather than an objective ranking.",
+  "snapshot": {
+    "summary": "The three disputes concern the limits of national-security claims and international military restraint, including the risk of wider involvement by third countries.",
+    "connections": [
+      "The Cuba debate tests rules on the use of force; Finland's investigation tests whether a territorial breach was inadvertent.",
+      "South Korea's mandate illustrates how a regional war can affect international shipping security and draw distant states into difficult policy choices."
+    ],
+    "uncertainties": [
+      "Prospects for de-escalation between Washington and Havana.",
+      "Cause and intent of the Russian incursion into Finland.",
+      "Whether the expanded Korean maritime mission remains outside hostilities."
+    ]
+  },
+  "stories": [
+    {
+      "id": "cuba-security-council-2026-12-29",
+      "eventId": "am-cuba-us-military-pressure-2026",
+      "title": "UN Security Council debates US strikes on Cuba but takes no action",
+      "summary": "On Tuesday the Security Council held an emergency meeting on the previous day's American strikes in Cuba. UN Secretary-General António Guterres condemned the action as contrary to international law. US ambassador Mike Waltz defended it as protection against an alleged offensive military threat; Cuba rejected that allegation. The Council concluded without taking action.",
+      "whyItMatters": "The dispute tests international rules governing the use of force, exposes divisions among major powers and threatens Caribbean stability amid Cuba's economic and humanitarian difficulties.",
+      "region": "Americas",
+      "tags": [
+        "Cuba",
+        "United States",
+        "United Nations",
+        "Security Council",
+        "international law",
+        "diplomacy"
+      ],
+      "selectionRationale": "Direct interstate military escalation and a multilateral response with international legal and diplomatic implications, covered by independent newsrooms.",
+      "evidenceNote": "The emergency meeting and opposing official statements are documented. US assertions about offensive capabilities and Cuban denials do not independently settle the threat assessment. The Secretary-General's legal judgment is attributed, not a court ruling.",
+      "articles": [
+        {
+          "id": "cu-r",
+          "role": "reference",
+          "headline": "UN Security Council airs condemnations but takes no action on Cuba strike as US defends it",
+          "url": "https://www.itv.com/news/2026-12-29/un-security-council-airs-condemnations-but-takes-no-action-on-cuba-strike-as-us-defends-it",
+          "publishedAt": "2026-12-29",
+          "publishedPrecision": "date",
+          "genre": "Associated Press wire report, updated",
+          "outlet": {
+            "name": "Associated Press via ITV News",
+            "domain": "itv.com",
+            "country": "United States",
+            "ownership": "Associated Press, news cooperative",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Council proceedings and competing positions",
+            "rationale": "Reports the outcome and the US and Cuban accounts; notes the absence of substantiation for the alleged direct threat."
+          },
+          "summary": "The Council ended the emergency meeting without action. The US defended the operation while Cuba denied the alleged offensive capabilities.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-30T08:21:35.972Z",
+            "method": "research-tool",
+            "note": "Readable body and Dec 29 host date; displayed clock lacks timezone and article contains an on-day breaking update. Date-only precision."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-30T08:21:35.972Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and metadata inspected in the December 30 research session; timestamps record completion of the verification pass, not an archived cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "cu-a",
+          "role": "contrast_a",
+          "headline": "UN chief condemns US strikes against Cuba, Waltz responds with sharp defense",
+          "url": "https://www.aol.co.uk/articles/un-chief-condemns-us-strikes-172438000.html",
+          "publishedAt": "2026-12-29T17:24:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original Fox News reporting by James Cirrone, syndicated",
+          "outlet": {
+            "name": "Fox News via AOL",
+            "domain": "aol.co.uk",
+            "country": "United States",
+            "ownership": "Fox Corporation",
+            "ownershipGroup": "fox-news",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "US homeland-defense argument",
+            "rationale": "Foregrounds Waltz's defense of the operation while also reporting Guterres's objections; the justification is Waltz's."
+          },
+          "summary": "Waltz argues that preventing an alleged offensive military threat justified Trump's order and rejects criticism from the Council.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-30T08:21:35.972Z",
+            "method": "research-tool",
+            "note": "Readable body and Fox News attribution, byline and explicit 17:24 UTC host timestamp."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-30T08:21:35.972Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and metadata inspected in the December 30 research session; timestamps record completion of the verification pass, not an archived cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "cu-b",
+          "role": "contrast_b",
+          "headline": "UN chief urges US, Cuba to avoid further military escalation",
+          "url": "https://www.dailysabah.com/world/americas/un-chief-urges-us-cuba-to-avoid-further-military-escalation",
+          "publishedAt": "2026-12-29T16:02:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Anadolu Agency news dispatch, syndicated",
+          "outlet": {
+            "name": "Anadolu via Daily Sabah",
+            "domain": "dailysabah.com",
+            "country": "Türkiye",
+            "ownership": "Anadolu Agency, Turkish state news agency",
+            "ownershipGroup": "anadolu",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "UN Charter and diplomatic restraint",
+            "rationale": "Centers Guterres's condemnation and calls for negotiation and humanitarian safeguards, rather than endorsing a party's military rationale."
+          },
+          "summary": "Guterres argues that the strikes violate the Charter and urges both governments to halt escalation and protect civilians' access to essentials.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-30T08:21:35.972Z",
+            "method": "research-tool",
+            "note": "Readable body; agency credit and Dec 29 19:02 GMT+3 host timestamp inspected."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-30T08:21:35.972Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and metadata inspected in the December 30 research session; timestamps record completion of the verification pass, not an archived cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "The Security Council met on December 29 to discuss US military strikes carried out in Cuba the preceding day.",
+          "sourceIds": [
+            "cu-r",
+            "cu-a",
+            "cu-b"
+          ]
+        },
+        {
+          "text": "Guterres condemned the strikes as contrary to international law and urged restraint and diplomatic engagement.",
+          "sourceIds": [
+            "cu-r",
+            "cu-a",
+            "cu-b"
+          ]
+        },
+        {
+          "text": "US officials defended the strikes on the basis of alleged offensive military capabilities.",
+          "sourceIds": [
+            "cu-r",
+            "cu-a",
+            "cu-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: was the US use of force justified as preventive homeland defense or contrary to international law? Position A: Waltz, reported by Fox News, argues the alleged threat near Florida warranted the order. The AP account notes his presentation of purported supporting material. Position B: Guterres, foregrounded by Anadolu, rejects military action as inconsistent with the Charter's rules on force and calls for negotiation. These are attributed positions, not newsroom endorsements.",
+          "sourceIds": [
+            "cu-a",
+            "cu-b",
+            "cu-r"
+          ]
+        },
+        {
+          "text": "Evidence: the meeting, statements and lack of Council action are documented. The available reporting does not establish that the alleged weapons posed an imminent threat; the display of purported evidence is not independent verification. The legal objection is a substantive competing assessment, not a judicial determination.",
+          "sourceIds": [
+            "cu-r",
+            "cu-a",
+            "cu-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether Washington authorizes further military action or engages in diplomacy.",
+        "Independent assessment of Cuba's military capabilities and the claimed threat.",
+        "Whether multilateral or regional mediation can produce de-escalation."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Waltz says Cuba developed offensive capabilities threatening the American homeland.",
+          "sourceIds": [
+            "cu-a",
+            "cu-r"
+          ],
+          "reason": "The reports establish the assertion and presentation, not independently verified capabilities or imminent intent."
+        },
+        {
+          "text": "Cuba denies possessing weapons intended to attack the United States.",
+          "sourceIds": [
+            "cu-r"
+          ],
+          "reason": "The denial is an official statement, not an independent inventory."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A UN News post reproduced in contemporaneous News9 Live reporting frames the crisis as a matter for emergency Security Council deliberation. Direct X access was unavailable; this single institutional example is not a measure of public opinion or independent verification.",
+        "examples": [
+          "https://x.com/UN_News_Centre/status/2137712201406587268"
+        ]
+      }
+    },
+    {
+      "id": "finland-russian-missile-investigation-2026-12-29",
+      "eventId": "eu-russia-ukraine-war-2022",
+      "title": "Finland missile incursion: Putin attributes breach to malfunction, expert questions explanation",
+      "summary": "After Russia acknowledged that its missile entered Finnish airspace on December 23, independent analysis on Tuesday challenged President Vladimir Putin's explanation of a technical malfunction. Finnish authorities continued investigating whether the incursion was deliberate. Both governments had acknowledged the seriousness of the breach.",
+      "whyItMatters": "The incident illustrates the danger of Russia's war against Ukraine spilling into NATO territory and the difficulty of judging intent before deciding on a diplomatic or collective-security response.",
+      "region": "Europe",
+      "tags": [
+        "Finland",
+        "Russia",
+        "Ukraine",
+        "NATO",
+        "airspace",
+        "investigation"
+      ],
+      "selectionRationale": "A breach of a NATO member's territory, a contested cause and implications for alliance security; selected as a distinct development of the ongoing Russia–Ukraine war.",
+      "evidenceNote": "The incursion, Russian origin and Finnish response are documented. Putin's explanation and an expert's alternative interpretation are not equivalent to a completed forensic investigation. Finnish officials have not established deliberate targeting.",
+      "articles": [
+        {
+          "id": "fi-r",
+          "role": "reference",
+          "headline": "Russia’s Putin admits Finland missile incursion, blames technical fault",
+          "url": "https://www.investing.com/news/world-news/finland-says-putin-acknowledged-missile-incursion-blamed-technical-fault-5104856",
+          "publishedAt": "2026-12-28",
+          "publishedPrecision": "date",
+          "genre": "Original Reuters report by Essi Lehto, updated December 29",
+          "outlet": {
+            "name": "Reuters via Investing.com",
+            "domain": "investing.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Diplomatic chronology and investigation",
+            "rationale": "Reports both presidents' statements, Russian responsibility and Finland's investigation of intent."
+          },
+          "summary": "Putin acknowledged the incursion and blamed a fault. Stubb demanded accountability and Finland continued investigating.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-30T08:21:35.972Z",
+            "method": "research-tool",
+            "note": "Readable body and Dec 28 original host date, Dec 29 update inspected; original wire clock uncertain."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-30T08:21:35.972Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and metadata inspected in the December 30 research session; timestamps record completion of the verification pass, not an archived cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "fi-a",
+          "role": "contrast_a",
+          "headline": "Putin confirms Russian missile crossed into Finland, calls it 'unintentional'",
+          "url": "https://abcnews.com/International/wireStory/putin-confirms-russian-missile-crossed-finland-week-unintentional-139215568",
+          "publishedAt": "2026-12-28",
+          "publishedPrecision": "date",
+          "genre": "Associated Press wire report",
+          "outlet": {
+            "name": "Associated Press via ABC News",
+            "domain": "abcnews.com",
+            "country": "United States",
+            "ownership": "Associated Press, news cooperative",
+            "ownershipGroup": "associated-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Moscow's accidental-incursion explanation",
+            "rationale": "Foregrounds Putin's categorical explanation and promise to investigate, while including Finland's earlier provisional assessment."
+          },
+          "summary": "Putin called the breach accidental. Finnish President Stubb said there was not yet reason to conclude it was deliberately directed at Finland.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-30T08:21:35.972Z",
+            "method": "research-tool",
+            "note": "Readable body with AP credit and Dec 28 clock display, timezone uncertain."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-30T08:21:35.972Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and metadata inspected in the December 30 research session; timestamps record completion of the verification pass, not an archived cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "fi-b",
+          "role": "contrast_b",
+          "headline": "A rare near-apology from Putin – but was Finland incursion really an accident?",
+          "url": "https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia",
+          "publishedAt": "2026-12-29T10:51:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original analysis by Pjotr Sauer",
+          "outlet": {
+            "name": "The Guardian",
+            "domain": "theguardian.com",
+            "country": "United Kingdom",
+            "ownership": "Guardian Media Group, owned by Scott Trust",
+            "ownershipGroup": "guardian",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Skepticism about accidental incursion",
+            "rationale": "Tests Putin's explanation against expert analysis and other possible causes; does not establish intentional targeting."
+          },
+          "summary": "A missile researcher argues observed flight characteristics are difficult to reconcile with a simple malfunction and suggests deliberate programming as a possibility.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-30T08:21:35.972Z",
+            "method": "research-tool",
+            "note": "Readable analysis and original Dec 29 05:51 EST time; same-day update shown."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-30T08:21:35.972Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and metadata inspected in the December 30 research session; timestamps record completion of the verification pass, not an archived cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "A Russian missile entered Finnish airspace on December 23 and Finland shot it down.",
+          "sourceIds": [
+            "fi-r",
+            "fi-a",
+            "fi-b"
+          ]
+        },
+        {
+          "text": "Putin acknowledged Russian responsibility and attributed the incident to a malfunction in his December 28 contact with Stubb.",
+          "sourceIds": [
+            "fi-r",
+            "fi-a",
+            "fi-b"
+          ]
+        },
+        {
+          "text": "The incident occurred against the background of Russia's full-scale invasion of Ukraine and heightened NATO security concerns.",
+          "sourceIds": [
+            "fi-r",
+            "fi-a",
+            "fi-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: was the breach accidental because of a malfunction or potentially deliberate? Position A: Putin, reported by AP, says the breach was unintentional and blames a technical fault; Finland's earlier provisional view did not find evidence of deliberate targeting. Position B: the Guardian's analysis cites researcher Fabian Hoffmann, who argues observed flight characteristics are hard to reconcile with a simple malfunction and are suggestive of deliberate programming. He also considers human error. This is a material challenge to the categorical official explanation, not proof of hostile intent.",
+          "sourceIds": [
+            "fi-a",
+            "fi-b"
+          ]
+        },
+        {
+          "text": "Evidence: all three accounts establish the incursion and Putin's admission, while Reuters documents an ongoing Finnish investigation. None establishes the causal mechanism or intent conclusively. The Guardian's expert assessment is a reason for scrutiny, not a definitive finding.",
+          "sourceIds": [
+            "fi-r",
+            "fi-a",
+            "fi-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Technical cause and intended destination of the missile.",
+        "Whether Finnish and Russian investigations will establish intent and prevent recurrence.",
+        "What further measures Finland and its NATO and EU partners will adopt."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Putin attributes the breach to an accidental technical malfunction.",
+          "sourceIds": [
+            "fi-r",
+            "fi-a"
+          ],
+          "reason": "A government explanation pending independent technical findings."
+        },
+        {
+          "text": "Fabian Hoffmann considers deliberate programming a plausible explanation.",
+          "sourceIds": [
+            "fi-b"
+          ],
+          "reason": "Expert inference from observed characteristics rather than completed forensic proof."
+        }
+      ]
+    },
+    {
+      "id": "south-korea-hormuz-naval-mandate-2026-12-29",
+      "eventId": "me-iran-us-israel-war-hormuz-2026",
+      "title": "South Korea expands naval mandate near Hormuz amid dispute over risk of entering Iran war",
+      "summary": "South Korea's parliament approved extending its Cheonghae naval mission through the end of 2027 and expanding its operating area to waters south of Oman. The government presented the change as maritime protection; opposition lawmakers warned it could draw the country into the Iran war. The measure passed 215 to 14, with five abstentions.",
+      "whyItMatters": "The move highlights international pressure to secure shipping near the Strait of Hormuz, a critical energy and trade route, and the risk that a regional war draws in additional countries.",
+      "region": "Middle East and Asia",
+      "tags": [
+        "South Korea",
+        "Iran",
+        "Oman",
+        "Hormuz",
+        "shipping",
+        "naval mission",
+        "parliament"
+      ],
+      "selectionRationale": "An international maritime-security decision with energy and trade consequences, broad reporting and a documented substantive policy dispute.",
+      "evidenceNote": "The parliamentary approval and expanded mandate are documented. The future operational effect, degree of neutrality and risk of involvement in hostilities are disputed forecasts, not established outcomes.",
+      "articles": [
+        {
+          "id": "ko-r",
+          "role": "reference",
+          "headline": "S. Korea approves expansion of Cheonghae naval mission",
+          "url": "https://m.ajupress.com/view/20261229163203521",
+          "publishedAt": "2026-12-29",
+          "publishedPrecision": "date",
+          "genre": "Original Aju Press report by Kim Hee-su",
+          "outlet": {
+            "name": "Aju Press",
+            "domain": "ajupress.com",
+            "country": "South Korea",
+            "ownership": "Aju Press / Aju media group; ultimate ownership not independently established",
+            "ownershipGroup": "aju-press",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Mandate and legislative safeguards",
+            "rationale": "Describes the vote, mission expansion, government's reasoning and opposition concerns."
+          },
+          "summary": "Parliament extended the mandate and widened the mission area. Lawmakers attached safeguards intended to keep the unit out of interstate fighting.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-30T08:21:35.972Z",
+            "method": "research-tool",
+            "note": "Readable body, author profile and Dec 29 16:39 publication and update display; timezone not explicit."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-30T08:21:35.972Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and metadata inspected in the December 30 research session; timestamps record completion of the verification pass, not an archived cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ko-a",
+          "role": "contrast_a",
+          "headline": "South Korean parliament approves expanded naval mission near Hormuz, draws Iranian ire",
+          "url": "https://www.investing.com/news/world-news/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-5105780",
+          "publishedAt": "2026-12-29",
+          "publishedPrecision": "date",
+          "genre": "Original Reuters reporting by Kyu-seok Shim and Joyce Lee",
+          "outlet": {
+            "name": "Reuters via Investing.com",
+            "domain": "investing.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Government defense of maritime-security mandate",
+            "rationale": "Quotes ruling-party lawmaker Kim Byung-joo denying that this is a disguised wartime deployment, and reports the government's piracy and conditional mine-clearance rationale."
+          },
+          "summary": "Seoul argues the extension is needed for maritime protection rather than entry into the war. The wire also reports objections.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-30T08:21:35.972Z",
+            "method": "research-tool",
+            "note": "Readable body; original Dec 29 02:06 and update 16:48 host displays lack explicit timezone. Same wire version appears in ThePrint at Dec 30 03:30 IST (Dec 29 22:00 UTC), before cutoff."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-30T08:21:35.972Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and metadata inspected in the December 30 research session; timestamps record completion of the verification pass, not an archived cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ko-b",
+          "role": "contrast_b",
+          "headline": "National Assembly passes 4 troop deployment extensions, 3 sunset bills; PPP launches filibuster",
+          "url": "https://mbiz.heraldcorp.com/article/10983313",
+          "publishedAt": "2026-12-29",
+          "publishedPrecision": "date",
+          "genre": "Original Herald Business parliamentary reporting by Lee WooJung, publisher AI-assisted English translation",
+          "outlet": {
+            "name": "The Herald Business",
+            "domain": "heraldcorp.com",
+            "country": "South Korea",
+            "ownership": "Herald Corporation; ultimate ownership not independently established",
+            "ownershipGroup": "herald-corp",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Opposition warning of indirect wartime involvement",
+            "rationale": "Reports named opposition lawmakers challenging the government's non-involvement assurances and the placement of safeguards outside the core motion."
+          },
+          "summary": "Opposition lawmakers argue the revised mission risks involvement in a war and criticize the form of its non-involvement provisions.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-30T08:21:35.972Z",
+            "method": "research-tool",
+            "note": "Readable body, Dec 29 17:05:48 display, named author and Herald Corporation copyright; AI translation explicitly disclosed by publisher."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-30T08:21:35.972Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and metadata inspected in the December 30 research session; timestamps record completion of the verification pass, not an archived cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "On December 29, parliament approved the Cheonghae extension by 215 votes to 14, with five abstentions.",
+          "sourceIds": [
+            "ko-r",
+            "ko-a",
+            "ko-b"
+          ]
+        },
+        {
+          "text": "The revised mission extends the operating area to waters south of Oman and adds maritime capabilities.",
+          "sourceIds": [
+            "ko-r",
+            "ko-a",
+            "ko-b"
+          ]
+        },
+        {
+          "text": "Opposition lawmakers raised concerns that the expanded mission might draw South Korea into the conflict.",
+          "sourceIds": [
+            "ko-r",
+            "ko-a",
+            "ko-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: is the widened mandate a maritime protection mission consistent with staying out of the Iran war, or a disguised deployment that risks involvement? Position A: ruling-party lawmaker Kim Byung-joo, quoted by Reuters, denies indirect troop deployment to Hormuz; the government cites increased piracy and a conditional approach to mine clearance. Position B: opposition leaders Kim Jun-hyung and Yun Jong-o, quoted by Herald Business, argue the geographic expansion exposes personnel to war; Yun points to the non-involvement safeguard being an accompanying opinion rather than part of the central motion. The positions are attributed, not newsroom endorsements.",
+          "sourceIds": [
+            "ko-a",
+            "ko-b"
+          ]
+        },
+        {
+          "text": "Evidence: the vote, extended area and supplementary safeguards are documented by all three newsrooms. The mandate does not itself establish that South Korea has joined the war or that future operations will remain outside it. Both positions acknowledge the expanded mission; they differ about its practical and political consequences.",
+          "sourceIds": [
+            "ko-r",
+            "ko-a",
+            "ko-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "When and how the wider mission will be implemented.",
+        "Whether the accompanying non-involvement safeguards will prevent participation in hostilities.",
+        "Effects on commercial shipping, crew safety and regional escalation."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "The Korean government argues increased piracy justifies the wider mission and that it is not an indirect deployment to war.",
+          "sourceIds": [
+            "ko-a",
+            "ko-r"
+          ],
+          "reason": "Policy rationale and predicted conduct are not proof of future neutrality."
+        },
+        {
+          "text": "Opposition lawmakers argue the deployment effectively exposes Korean troops to the Iran war.",
+          "sourceIds": [
+            "ko-b",
+            "ko-a"
+          ],
+          "reason": "A prospective risk assessment, not evidence that the unit has entered combat."
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-30T08:21:35.972Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Research and source verification completed 2026-12-30T08:21:35.972Z. Nine readable article bodies inspected, independently originated within each trio; wire hosts retain originating ownership groups. Original dates checked; explicit times on syndicated copies refer to host publication, not independently known first wire transmission. Date-only precision used where clock or timezone uncertain; AP ITV report has a same-day breaking update and ambiguous host clock; same-day AP outcome is corroborated by the separate AP video reporting at 20:25 UTC (not an additional independent source). Chosun article was iframe-only and Infomax inaccessible; replaced with readable Aju Press. Reuters Korea later same-day version cross-checked against the identical ThePrint wire at 03:30 IST Dec 30 = 22:00 UTC Dec 29, https://theprint.in/world/south-korean-parliament-approves-expanded-naval-mission-near-hormuz-draws-iranian-ire/3139769/; no post-cutoff facts used. The Herald Business publisher identifies AI-assisted translation; ultimate Herald and Aju ownership not separately established; distinct originating newsrooms identified. No archive captures or fingerprints claimed. Prior IDs reused for Cuba, Ukraine/NATO spillover and Iran/Hormuz. Local Git access blocked by DNS; full repository CI required before asserting validation/deployment success. X research observation completed 2026-12-30T08:21:35.972Z (later retrieval, not historical capture). Historical daily volume unavailable for all three; xAttention omitted, not low attention. Cuba: native X searches Cuba Waltz UN since Dec29 until Dec30 returned inaccessible; wider searches Waltz, Guterres, UN, Cuba Security Council and status links. News9 Live https://www.news9live.com/world/united-nations-calls-emergency-meeting-after-us-strikes-on-cuba-3037662 readable, Dec29 07:08 morning publication display, reproduces UN News meeting notice and links https://x.com/UN_News_Centre/status/2137712201406587268; original direct status inaccessible; Snowflake 2026-12-29T00:48:00.244Z = 01:48 Paris. The article anticipates the 15:00 UTC meeting, before cutoff; current copy may have been edited. Guterres https://x.com/antonioguterres/status/2137936140321652859 (15:37:51.442Z) and UN https://x.com/UN/status/2137951021334753343 (16:36:59.352Z) date-eligible but direct access failed and GeoXAxis, The World's Update and Ey Boricua reproductions display date only with unresolved precise cutoff chronology; excluded. SABC, La Raza and Yahoo reproductions inaccessible; Eastern Herald reproduction date-only and no precise pre-cutoff publication verified. Finland: native X search Finland Putin missile unavailable; wider Stubb, Hoffmann, Putin missile, Reuters X status searches. Reuters https://x.com/Reuters/status/2137800785178325223 (06:40:00.261Z) directly inaccessible and only mirror lead, no qualifying contemporaneous reproduction; Stubb https://x.com/i/status/2137600572379353366 decoded Dec28 17:24:25.810Z, out of window; Inkl reproduction inaccessible. Guardian Frolov quote lacks exact status link. No discourse retained. Korea: native X search Cheonghae Hormuz Baghaei unavailable; wider Cheonghae, IRIMFA_SPOX, Baghaei, Hormuz searches. https://x.com/IRIMFA_SPOX/status/2138001082152354206 (19:55:54.781Z Dec29 = 20:55 Paris) directly inaccessible; Middle East Eye reproduction at https://www.middleeasteye.net/live-blog/live-blog-update/iran-warns-south-korea-over-decision-expand-naval-mission-near-hormuz inaccessible, KhanList https://www.khanlist.com/story/iran-warns-south-korea-over-decision-to-expand-naval-0996acc2 shows pre-cutoff text at 22:58 UTC but no exact original status link, LiveQuote mirror observed Dec30 and Airpress reproduction published Dec30; no qualifying pre-cutoff inspected reproduction with exact status link. No discourse retained. No inference of low attention from absent results."
+  }
+}
