@@ -1,0 +1,610 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-30",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-30T22:59:59Z",
+  "recordedAt": "2026-12-31T07:44:12.042Z",
+  "kind": "daily",
+  "selectionSummary": "Three distinct stories selected for cross-border consequences, breadth of independent contemporaneous coverage and lasting humanitarian, economic or security significance. Hormuz, Taiwan and trade/semiconductor developments were also considered. The selection is editorial judgment, not an objective ranking.",
+  "snapshot": {
+    "summary": "Security claims and disputed responsibility shape three international crises at year's end.",
+    "connections": [
+      "In Cuba and Ukraine, asserted military rationales confront documented diplomatic or civilian consequences.",
+      "Sudan's border dispute risks extending a civil war into interstate conflict.",
+      "Official assertions, independent observations and unresolved causal questions require different evidentiary treatment."
+    ],
+    "uncertainties": [
+      "Whether diplomatic engagement prevents further escalation in each conflict.",
+      "Whether independent investigations can establish disputed threats, target functions and state responsibility."
+    ]
+  },
+  "stories": [
+    {
+      "id": "cuba-security-justification-2026-12-30",
+      "eventId": "am-cuba-us-military-pressure-2026",
+      "title": "China condemns US attack on Cuba as Washington defends its security rationale",
+      "summary": "China joined international condemnation of the December 28 US strikes on Cuba. Trump defended the operation and renewed his call for political change on the island, while Cuban representatives rejected the alleged threat. Trump described ongoing contacts; Havana said communication did not amount to formal negotiations.",
+      "whyItMatters": "The crisis tests limits on interstate force, Caribbean security and prospects for diplomacy between Washington and Havana.",
+      "region": "Americas",
+      "tags": [
+        "Cuba",
+        "United States",
+        "China",
+        "sovereignty",
+        "diplomacy",
+        "international law"
+      ],
+      "selectionRationale": "Direct interstate force, international diplomatic reaction and risk of further regional escalation.",
+      "evidenceNote": "The strikes and official statements are established; the claimed offensive capability and imminence are not. Reuters reports contrary intelligence assessments attributed to anonymous US officials. Communication and structured negotiations are not equivalent.",
+      "articles": [
+        {
+          "id": "cu-r",
+          "role": "reference",
+          "headline": "China joins global condemnation of US attack as Trump vows a 'free Cuba'",
+          "url": "https://www.reuters.com/world/americas/trump-vows-free-cuba-he-defends-attack-summit-latin-american-allies-2026-12-30/",
+          "publishedAt": "2026-12-30",
+          "publishedPrecision": "date",
+          "genre": "Original wire reporting by Bo Erickson, Xiuhao Chen and Ayose Naranjo",
+          "outlet": {
+            "name": "Reuters",
+            "domain": "reuters.com",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "International reaction and evidence checks",
+            "rationale": "Reports diplomatic reaction, contact claims and intelligence accounts questioning the asserted threat."
+          },
+          "summary": "China condemned the US attack; Reuters reports Cuba's rejection of the threat and US officials saying intelligence did not show a capability to attack the United States with drones.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-31T07:44:12.042Z",
+            "method": "research-tool",
+            "note": "Full body and byline readable; December 30 6:03 AM display without explicit timezone. Same-day developments in inspected text; later edits cannot be ruled out."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-31T07:44:12.042Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and visible metadata inspected during this research pass; timestamp records completion of verification, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "cu-a",
+          "role": "contrast_a",
+          "headline": "Trump hails 'extremely good' Cuba talks as world warns against more strikes",
+          "url": "https://www.dawn.com/news/2054744",
+          "publishedAt": "2026-12-30",
+          "publishedPrecision": "date",
+          "genre": "AFP wire report hosted by Dawn",
+          "outlet": {
+            "name": "Agence France-Presse via Dawn",
+            "domain": "dawn.com",
+            "country": "France",
+            "ownership": "AFP, statutory news agency",
+            "ownershipGroup": "afp",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "US preventive-security and political-change rationale",
+            "rationale": "Reports Trump's allegations and Mike Waltz's justification alongside criticism and an expert's qualifications; this is an attributed position, not AFP endorsement."
+          },
+          "summary": "Trump describes weapons concerns and contacts led by Rubio; the US ambassador defends the strikes as homeland protection. An expert interviewed by AFP questions the sophistication of the pictured drones.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-31T07:44:12.042Z",
+            "method": "research-tool",
+            "note": "Readable AFP body, date December 30 and same-day update shown; exact timezone not stated."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-31T07:44:12.042Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and visible metadata inspected during this research pass; timestamp records completion of verification, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "cu-b",
+          "role": "contrast_b",
+          "headline": "US case for Cuba strike echoes the war on Iraq, Cuba's ambassador tells Euronews",
+          "url": "https://www.euronews.com/2026/12/30/us-case-for-cuba-strike-echoes-the-war-on-iraq-cubas-ambassador-tells-euronews",
+          "publishedAt": "2026-12-30T11:08:00Z",
+          "publishedPrecision": "datetime",
+          "genre": "Original interview reporting by Toby Gregory and Jane Witherspoon",
+          "outlet": {
+            "name": "Euronews",
+            "domain": "euronews.com",
+            "country": "France / European newsroom",
+            "ownership": "Euronews; ultimate ownership not independently rechecked",
+            "ownershipGroup": "euronews",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Cuban rejection of security justification",
+            "rationale": "Interview gives Cuba's ambassador's explicit rebuttal of the American threat claims and objection to coercion."
+          },
+          "summary": "Cuba's ambassador rejects the stated justification for the strike and compares it with earlier disputed US justifications for military action; she presents dialogue as conditional on mutual respect.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-31T07:44:12.042Z",
+            "method": "research-tool",
+            "note": "Readable interview text, named authors and December 30 12:08 GMT+1 publication."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-31T07:44:12.042Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and visible metadata inspected during this research pass; timestamp records completion of verification, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "US forces struck Cuba on December 28; the operation prompted international condemnation.",
+          "sourceIds": [
+            "cu-r",
+            "cu-a",
+            "cu-b"
+          ]
+        },
+        {
+          "text": "US officials publicly justified the strike on security grounds; Cuban representatives rejected the asserted threat.",
+          "sourceIds": [
+            "cu-r",
+            "cu-a",
+            "cu-b"
+          ]
+        },
+        {
+          "text": "Trump described contacts through Secretary of State Marco Rubio.",
+          "sourceIds": [
+            "cu-r",
+            "cu-a"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: was the strike necessary to protect the United States from a Cuban military threat, or unjustified aggression? Position A: Trump and US ambassador Mike Waltz, reported by AFP, allege offensive capabilities and argue for preventive protection. Position B: Cuba's ambassador, interviewed by Euronews, rejects the alleged threat and describes the justification as a pretext, comparing it with the Iraq war. These positions are attributed to the officials, not necessarily the reporting newsrooms.",
+          "sourceIds": [
+            "cu-a",
+            "cu-b"
+          ]
+        },
+        {
+          "text": "Evidence: Reuters reports unnamed US officials saying intelligence did not show a Cuban capability to carry out a drone attack on the US; AFP quotes an expert who describes pictured drones as relatively rudimentary. These observations challenge but do not definitively disprove every possible threat. No selected report independently establishes an imminent attack or adjudicates legality. The existence of diplomatic contacts does not establish structured negotiations.",
+          "sourceIds": [
+            "cu-r",
+            "cu-a",
+            "cu-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether further strikes will occur.",
+        "Whether any formal negotiations will begin and on what terms.",
+        "Actual Cuban offensive capabilities and whether an imminent threat existed."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Trump and Waltz argue Cuba's alleged military capabilities warranted force.",
+          "sourceIds": [
+            "cu-a",
+            "cu-r"
+          ],
+          "reason": "No independent evidence of an imminent attack established by the selected reporting."
+        },
+        {
+          "text": "Cuban officials reject the US security allegations.",
+          "sourceIds": [
+            "cu-b",
+            "cu-r"
+          ],
+          "reason": "An attributed denial; the full intelligence and capabilities assessments are not publicly established."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "Posts reproduced in contemporaneous Le360 coverage, rather than directly accessible on X, show the White House highlighting allied recognition of US security concerns and Fox News emphasizing Trump's demands and asserted progress in contacts. These are two named accounts' public framings, not proof of the alleged threat, progress in negotiations or platform-wide opinion.",
+        "examples": [
+          "https://x.com/WhiteHouse/status/2138141595257946189",
+          "https://x.com/FoxNews/status/2138072802502787271"
+        ]
+      }
+    },
+    {
+      "id": "ukraine-new-year-truce-strikes-2026-12-30",
+      "eventId": "eu-russia-ukraine-war-2022",
+      "title": "Russian strikes disrupt Ukrainian energy supplies ahead of New Year ceasefire",
+      "summary": "Russia launched widespread attacks on Ukraine before the US-mediated New Year pause. Independent reporting documented residential damage and disruptions to basic services. Ukraine's president accused Moscow of undermining diplomacy, while Russia described the targets as supporting Ukraine's war effort. The next 48-hour ceasefire was scheduled for late December 30.",
+      "whyItMatters": "Winter utility disruptions threaten civilians, while the credibility of temporary ceasefires affects European security and negotiations to end Russia's full-scale invasion.",
+      "region": "Europe",
+      "tags": [
+        "Ukraine",
+        "Russia",
+        "energy",
+        "ceasefire",
+        "civilian protection",
+        "diplomacy"
+      ],
+      "selectionRationale": "Large-scale civilian infrastructure disruption and a time-sensitive diplomatic development with European and international consequences.",
+      "evidenceNote": "The civilian damage is independently observed. Military use of specific facilities and intentional targeting of civilians are different questions that the selected reports do not conclusively resolve. The selected articles cover the attacks before the scheduled truce; supplementary contemporaneous reporting confirmed that the pause began, without establishing compliance.",
+      "articles": [
+        {
+          "id": "uk-r",
+          "role": "reference",
+          "headline": "Russia pounds Ukraine on eve of US-backed New Year truce",
+          "url": "https://theprint.in/world/russia-pounds-ukraine-on-eve-of-us-backed-new-year-truce/3140242/",
+          "publishedAt": "2026-12-30",
+          "publishedPrecision": "date",
+          "genre": "Original Reuters wire reporting by Olena Harmash",
+          "outlet": {
+            "name": "Reuters via ThePrint",
+            "domain": "theprint.in",
+            "country": "United Kingdom",
+            "ownership": "Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Civilian impacts and ceasefire context",
+            "rationale": "Documents damage, outages, rescue reports and both sides' stated rationales."
+          },
+          "summary": "Reuters reporters observed damage in Kyiv; local authorities reported miners rescued after a power outage. The report situates the attacks ahead of the scheduled temporary ceasefire.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-31T07:44:12.042Z",
+            "method": "research-tool",
+            "note": "Full wire text readable; host publication Dec 30 17:00 IST (11:30 UTC), initial wire transmission time not separately established."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-31T07:44:12.042Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and visible metadata inspected during this research pass; timestamp records completion of verification, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-a",
+          "role": "contrast_a",
+          "headline": "Casualties, blackouts reported as Russia targets Kyiv with missiles, drones hours before New Year's ceasefire begins",
+          "url": "https://kyivindependent.com/russia-attacks-kyiv-with-ballistic-missiles-strikes-building/",
+          "publishedAt": "2026-12-30",
+          "publishedPrecision": "date",
+          "genre": "Original news reporting by Volodymyr Ivanyshyn and Dmytro Basmat",
+          "outlet": {
+            "name": "The Kyiv Independent",
+            "domain": "kyivindependent.com",
+            "country": "Ukraine",
+            "ownership": "Independent Ukrainian newsroom; ultimate ownership not rechecked",
+            "ownershipGroup": "kyiv-independent",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Civilian harm and Ukrainian criticism",
+            "rationale": "Reports direct observations of residential damage, disruptions to essential services and Zelenskyy's criticism of the pattern of strikes around ceasefires."
+          },
+          "summary": "The report documents blasts, damage and power and water disruptions, and quotes Zelenskyy arguing that Russia's escalation undermines efforts to negotiate restraint.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-31T07:44:12.042Z",
+            "method": "research-tool",
+            "note": "Readable body and byline; Dec 30 original 1:18 am and update 2:33 pm displayed, timezone not explicit."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-31T07:44:12.042Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and visible metadata inspected during this research pass; timestamp records completion of verification, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-b",
+          "role": "contrast_b",
+          "headline": "Russian forces strike defense industry, power facilities in, outside Kiev, Lvov Region",
+          "url": "https://tass.com/politics/2243171",
+          "publishedAt": "2026-12-30",
+          "publishedPrecision": "date",
+          "genre": "Russian state wire reporting of Defense Ministry statement",
+          "outlet": {
+            "name": "TASS",
+            "domain": "tass.com",
+            "country": "Russia",
+            "ownership": "Russian state news agency",
+            "ownershipGroup": "tass",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Russian military-support rationale",
+            "rationale": "Reports the ministry's claim that targeted energy and industrial facilities supported Ukraine's armed forces; not independent verification."
+          },
+          "summary": "Russia's Defense Ministry acknowledges strikes and characterizes the energy and industrial sites as military-support infrastructure.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-31T07:44:12.042Z",
+            "method": "research-tool",
+            "note": "Readable body and original Dec 30 date; precise timezone not established."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-31T07:44:12.042Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and visible metadata inspected during this research pass; timestamp records completion of verification, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Russia conducted widespread strikes on Ukraine overnight and on December 30, before a scheduled New Year pause.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Residential damage in Kyiv and widespread disruption of electricity were reported and independently observed by journalists.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a"
+          ]
+        },
+        {
+          "text": "The reports describe a second temporary holiday ceasefire scheduled to start late on December 30.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: were the strikes justified as attacks on infrastructure serving Ukraine's military, or intended to inflict civilian hardship and undermine diplomacy? Position A: Zelenskyy, quoted by The Kyiv Independent, argues the timing and destruction undermine the ceasefire and diplomacy; the newsroom documents damage to homes and services. Position B: Russia's Defense Ministry, reported by TASS, characterizes the targets as military-industrial and power facilities supporting Ukraine's armed forces. These are opposing attributed rationales, not permanent outlet labels.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Evidence: Reuters and The Kyiv Independent independently document civilian-area damage and disrupted utilities, while TASS reports Russian acknowledgement of infrastructure strikes. The selected accounts do not independently establish the military function of each site or the specific intent and legality of every strike. Russia's full-scale invasion remains the established context.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Extent and duration of disruptions to power, heating and water.",
+        "Compliance with the temporary New Year ceasefire.",
+        "Military use of specific targeted facilities and intent behind individual strikes.",
+        "Prospects for a longer-lasting agreement."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Ukraine's president attributes the pattern of attacks to a desire to undermine diplomacy.",
+          "sourceIds": [
+            "uk-a",
+            "uk-r"
+          ],
+          "reason": "The timing and civilian impacts are documented, but specific decision-making intent is not independently established."
+        },
+        {
+          "text": "Russia's Defense Ministry says the targeted energy infrastructure supported the Ukrainian military.",
+          "sourceIds": [
+            "uk-b",
+            "uk-r"
+          ],
+          "reason": "The claimed function of particular facilities is not independently verified."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A Zelenskyy post reproduced in contemporaneous Dnes.bg coverage, rather than directly accessible on X, frames the attacks as destroying civilian relief and undermining diplomacy. This is the president's public interpretation, not independent evidence of intent or broader public opinion.",
+        "examples": [
+          "https://x.com/ZelenskyyUa/status/2138208049613459953"
+        ]
+      }
+    },
+    {
+      "id": "sudan-ethiopia-border-accusations-2026-12-30",
+      "eventId": "af-sudan-civil-war-2023",
+      "title": "Sudan renews accusations of Ethiopian involvement as Addis Ababa rejects Arab League condemnation",
+      "summary": "Sudan's foreign minister claimed to possess evidence that RSF attacks originated in Ethiopia. Ethiopia rejected an Arab League resolution condemning alleged Ethiopian attacks and blamed Sudanese army leaders for escalating tensions. Fighting near the border has displaced civilians, and the UN warned of a wider conflict.",
+      "whyItMatters": "Escalation could internationalize Sudan's civil war, endanger refugees and disrupt border trade and humanitarian access across the Horn of Africa.",
+      "region": "Africa",
+      "tags": [
+        "Sudan",
+        "Ethiopia",
+        "RSF",
+        "Gedaref",
+        "Arab League",
+        "displacement",
+        "civil war"
+      ],
+      "selectionRationale": "Risk of interstate escalation and worsening humanitarian consequences, with independently originated reporting and directly opposing diplomatic positions.",
+      "evidenceNote": "Accounts of cross-border fighting and displacement are documented, but the origin of an attack, Ethiopian state knowledge or support, and direct Ethiopian military involvement are distinct propositions. The officials' statements alone establish none of those contested propositions.",
+      "articles": [
+        {
+          "id": "sd-r",
+          "role": "reference",
+          "headline": "Ethiopia accuses Sudan’s army of trying to drag it into civil war as thousands flee border fighting",
+          "url": "https://www.audacy.com/talk980am/news/world/sudan-ethiopia-border-fighting-rsf-civil-war-refugees-un-regional-conflict-ab66da704291e699f00a6cb680a9f368",
+          "publishedAt": "2026-12-30",
+          "publishedPrecision": "date",
+          "genre": "Original Associated Press wire report",
+          "outlet": {
+            "name": "Associated Press via Audacy",
+            "domain": "audacy.com",
+            "country": "United States",
+            "ownership": "Associated Press cooperative",
+            "ownershipGroup": "ap",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Border fighting and humanitarian context",
+            "rationale": "Reports both governments' accusations and UN humanitarian warnings, explicitly noting verification limits."
+          },
+          "summary": "AP reports competing allegations over cross-border attacks and UN warnings of widespread civilian displacement and risk of interstate conflict.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-31T07:44:12.042Z",
+            "method": "research-tool",
+            "note": "Readable wire text and AP credit; host timestamp Dec 30 05:20 AM ET (10:20 UTC); initial wire time not separately established."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-31T07:44:12.042Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and visible metadata inspected during this research pass; timestamp records completion of verification, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "sd-a",
+          "role": "contrast_a",
+          "headline": "Sudan’s FM: Ethiopia has allowed its territory to be used by rebel groups",
+          "url": "https://www.aljazeera.com/news/2026/12/30/sudans-fm-ethiopia-has-allowed-its-territory-to-be-used-by-rebel-groups",
+          "publishedAt": "2026-12-30",
+          "publishedPrecision": "date",
+          "genre": "Original interview by Al Jazeera Staff",
+          "outlet": {
+            "name": "Al Jazeera",
+            "domain": "aljazeera.com",
+            "country": "Qatar",
+            "ownership": "Al Jazeera Media Network, state-funded",
+            "ownershipGroup": "al-jazeera",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Sudanese attribution of aggression",
+            "rationale": "Direct interview with Sudan's foreign minister advancing allegations of Ethiopian facilitation; also notes Ethiopia's denial."
+          },
+          "summary": "Sudan's foreign minister alleges Ethiopian involvement, says his government has documentation and seeks stronger international action.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-31T07:44:12.042Z",
+            "method": "research-tool",
+            "note": "Readable interview body and Dec 30 date; exact clock not shown."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-31T07:44:12.042Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and visible metadata inspected during this research pass; timestamp records completion of verification, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "sd-b",
+          "role": "contrast_b",
+          "headline": "Ethiopia rejects Arab League resolution accusing it of attacks on Sudan",
+          "url": "https://sudantribune.com/article/322923",
+          "publishedAt": "2026-12-30",
+          "publishedPrecision": "date",
+          "genre": "Original news reporting from Addis Ababa",
+          "outlet": {
+            "name": "Sudan Tribune",
+            "domain": "sudantribune.com",
+            "country": "Sudan-focused outlet; newsroom base not independently rechecked",
+            "ownership": "Sudan Tribune; ultimate ownership not independently established",
+            "ownershipGroup": "sudan-tribune",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Ethiopian denial and counter-attribution",
+            "rationale": "Reports the Ethiopian foreign ministry's rejection of state aggression and its claim that Sudan's army is provoking conflict."
+          },
+          "summary": "Ethiopia denies attacking Sudan, criticizes the Arab League resolution and calls for dialogue while blaming Sudanese army leaders for escalating tensions.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2026-12-31T07:44:12.042Z",
+            "method": "research-tool",
+            "note": "Readable body and Dec 30 dateline; precise clock not shown."
+          },
+          "provenance": {
+            "retrievedAt": "2026-12-31T07:44:12.042Z",
+            "contentHash": null,
+            "evidenceNote": "Article body and visible metadata inspected during this research pass; timestamp records completion of verification, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Fighting near the Gallabat-Metema border crossing began in late December and raised bilateral tensions.",
+          "sourceIds": [
+            "sd-r",
+            "sd-a",
+            "sd-b"
+          ]
+        },
+        {
+          "text": "Sudanese officials accused Ethiopia of involvement in attacks; Ethiopian officials rejected state responsibility.",
+          "sourceIds": [
+            "sd-r",
+            "sd-a",
+            "sd-b"
+          ]
+        },
+        {
+          "text": "Thousands were reported to have fled fighting near the border.",
+          "sourceIds": [
+            "sd-r",
+            "sd-a"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: is Ethiopian state involvement responsible for the cross-border escalation, or is Sudan's army provoking an interstate conflict through unsupported accusations? Position A: Sudan's foreign minister, interviewed by Al Jazeera, alleges that Ethiopia allowed attacks from its territory and describes state involvement, citing documentation he says exists. Position B: Ethiopia's foreign ministry, reported by Sudan Tribune, denies attacking Sudan, rejects the Arab League's condemnation and alleges Sudanese army leaders are manufacturing a pretext to escalate. AP separately reports Ethiopia's explicit rejection of responsibility for RSF actions. The positions are attributed, not newsroom endorsements.",
+          "sourceIds": [
+            "sd-a",
+            "sd-b",
+            "sd-r"
+          ]
+        },
+        {
+          "text": "Evidence: border clashes, the diplomatic dispute and reported displacement are corroborated. AP explicitly could not independently verify the rival allegations. The claimed documentation was not independently audited; an attack originating across a border would not alone establish state direction or consent.",
+          "sourceIds": [
+            "sd-r",
+            "sd-a",
+            "sd-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether Ethiopian state actors facilitated the RSF offensive or Sudanese forces attacked Ethiopian territory.",
+        "Whether the two governments will de-escalate or enter direct conflict.",
+        "Territorial control near the border and extent of displacement and humanitarian access."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Sudan's foreign minister says documentation proves that the attacks originated in Ethiopia and alleges state involvement.",
+          "sourceIds": [
+            "sd-a",
+            "sd-r"
+          ],
+          "reason": "The material was not independently examined in the selected reports; origin alone would not prove state direction."
+        },
+        {
+          "text": "Ethiopian authorities claim Sudan's army is attempting to provoke interstate conflict and has attacked Ethiopian territory.",
+          "sourceIds": [
+            "sd-b",
+            "sd-r"
+          ],
+          "reason": "AP could not independently verify either government's accusations."
+        }
+      ]
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2026-12-31T07:44:12.042Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Source verification completed 2026-12-31T07:44:12.042Z. Nine readable article bodies and original publication dates inspected without payment/login; independent originating newsrooms within each trio. Syndication host times are not assumed to be first transmission. Date-only precision where clock or timezone is unverified. No archive captures or fingerprints claimed; current pages may have been edited after cutoff, visible same-day updates checked. Ownership groups identify distinct originators; ultimate ownership of Euronews, Kyiv Independent and Sudan Tribune not independently rechecked. Prior event IDs reused. Ukraine selected reporting concerns strikes before the scheduled pause; supplementary CNN coverage https://kesq.com/news/national-world/cnn-world/2026/12/30/tens-of-thousands-left-without-power-as-russia-strikes-ukraine-ahead-of-new-year-ceasefire/ and Euronews reporting observed the pause start before cutoff; not additional selected articles. No later compliance claims used. X observations completed 2026-12-31T07:44:12.042Z, not immutable historical captures. Historical volume data unavailable for all three; xAttention omitted without inferring low attention. Cuba: native X search for Cuba/Rubio/White House inaccessible; wider web searches for Trump, Rubio, Cuba, Cossio and original status links. Le360 https://fr.le360.ma/monde/trump-dit-negocier-avec-cuba-les-nations-unies-appellent-a-la-retenue_NE4UUE54XBECTHVILIMO7M4AUU/ shows Dec 30 08h20 publication and both reproduced posts linked to original https://x.com/WhiteHouse/status/2138141595257946189 (Snowflake 05:14:15.716Z, 06:14 Paris) and https://x.com/FoxNews/status/2138072802502787271 (00:40:54.245Z, 01:40 Paris). Direct statuses inaccessible. Cossio https://x.com/CarlosFdeCossio/status/2138367381973897295 (20:11:27.464Z, 21:11 Paris) direct inaccessible; El Centavo reproduction had unresolved publication time and Al Mayadeen Spanish reproduction clock/timezone unresolved, excluded. Ukraine: native X search Zelensky/ceasefire unavailable; wider web searches ZelenskyyUa, New Year truce, electricity and GeneralStaffUA. Dnes.bg https://www.dnes.bg/a/581-voynata-v-ukrayna/747579-zelenski-rusiya-izpolzva-severnokoreyski-balistichni-raketi-sreshtu-nas displayed Dec 30 20:28 publication (Bulgarian outlet, no explicit timezone), reproduced and linked https://x.com/ZelenskyyUa/status/2138208049613459953 (09:38:19.669Z, 10:38 Paris); direct page inaccessible. CNN KESQ reproduction of https://x.com/ZelenskyyUa/status/2138231222073512337 (11:10:24.414Z) direct inaccessible, not retained because host publication and update displays ambiguous; GeneralStaffUA https://x.com/GeneralStaffUA/status/2138349409427460264 (19:00:02.475Z) direct inaccessible and mirror lacked established pre-cutoff reproduction chronology. Dec 31 coverage excluded. Sudan: native X searches Sudan/Ethiopia/Gedaref inaccessible; wider web searches Gallabat, RSF, SAF, Arab League and Ethiopian foreign ministry. https://x.com/AJABreaking/status/2138324989300425129 (17:23:00.263Z, 18:23 Paris) direct inaccessible, Reddit reproduction inaccessible, snippets insufficient; earlier SAF-linked post ID 2136894371085558253 decoded Dec 26 18:38:14.301Z, out of window. No eligible Sudan discourse retained. Current reproduction pages have no verified immutable historical snapshots; possible subsequent edits acknowledged."
+  }
+}
