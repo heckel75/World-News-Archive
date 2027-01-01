@@ -1,0 +1,586 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-31",
+  "timezone": "Europe/Paris",
+  "cutoff": "2026-12-31T22:59:59Z",
+  "recordedAt": "2027-01-01T07:57:07.156Z",
+  "kind": "daily",
+  "selectionSummary": "Editorial selection based on cross-border consequences, enduring humanitarian, security or economic significance, and independent contemporaneous reporting with substantive disagreement. Iran, Ukraine and Taiwan were selected; Lebanon's UNIFIL transition, Sudan, Cuba and Kashmir were also considered. The selection is not an objective ranking.",
+  "snapshot": {
+    "summary": "Year-end developments exposed differing approaches to military pressure, ceasefire compliance and disputed sovereignty.",
+    "connections": [
+      "Iran and Ukraine illustrate the fragility of negotiated restraint amid military pressure.",
+      "Taiwan's sovereignty dispute has wider implications for US-China relations, regional deterrence and semiconductor supply chains."
+    ],
+    "uncertainties": [
+      "Whether Washington will resume major operations against Iran and whether diplomacy can prevent escalation.",
+      "Whether the New Year truce will be respected throughout its agreed duration.",
+      "Whether Taiwan-related diplomatic statements will translate into formal policy or military changes."
+    ]
+  },
+  "stories": [
+    {
+      "id": "iran-renewed-war-deliberations-2026-12-31",
+      "eventId": "me-iran-us-israel-war-hormuz-2026",
+      "title": "Trump weighs renewed Iran strikes as Tehran warns of regional escalation",
+      "summary": "President Trump said he had not decided whether to resume major military operations against Iran after consulting senior advisers on Wednesday. Iran's foreign minister warned that further US attacks would endanger the region and said Tehran was prepared to respond, while describing efforts toward regional diplomacy.",
+      "whyItMatters": "Renewed warfare could destabilize the Gulf, threaten shipping through Hormuz, deepen energy-market disruption and undermine civilian security across the region.",
+      "region": "Middle East",
+      "tags": [
+        "Iran",
+        "United States",
+        "Hormuz",
+        "diplomacy",
+        "energy",
+        "regional security"
+      ],
+      "selectionRationale": "Potential expansion of war involving major powers and a critical maritime trade route, with independent reporting and opposing approaches to military pressure.",
+      "evidenceNote": "The reports document officials' positions and deliberations, not a confirmed decision to strike. Assertions about military readiness, diplomatic motives and the effectiveness of coercion remain attributed.",
+      "articles": [
+        {
+          "id": "ir-r",
+          "role": "reference",
+          "headline": "Iran says it is ready for renewed war as Trump weighs resuming strikes",
+          "url": "https://www.al-monitor.com/originals/2026/12/iran-says-it-ready-renewed-war-trump-weighs-resuming-strikes",
+          "publishedAt": "2026-12-31",
+          "publishedPrecision": "date",
+          "genre": "Reuters wire reporting",
+          "outlet": {
+            "name": "Reuters via Al-Monitor",
+            "domain": "al-monitor.com",
+            "country": "United Kingdom",
+            "ownership": "Reuters, part of Thomson Reuters",
+            "ownershipGroup": "reuters",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Diplomatic and security developments",
+            "rationale": "Reports Trump's undecided position, Iranian warnings and regional diplomatic contacts in a broader conflict context."
+          },
+          "summary": "Reuters reports deliberations over renewed US operations, Iran's response and the prospect of regional talks.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2027-01-01T07:57:07.156Z",
+            "method": "research-tool",
+            "note": "Readable wire body and December 31 dateline; inspected this syndication rather than Reuters' later updated January 1 version. Original wire clock not established."
+          },
+          "provenance": {
+            "retrievedAt": "2027-01-01T07:57:07.156Z",
+            "contentHash": null,
+            "evidenceNote": "Body and visible publication metadata inspected during this research pass; timestamp records completion of verification, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ir-a",
+          "role": "contrast_a",
+          "headline": "Trump meets with national security team to weigh fresh strikes on Iran",
+          "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team",
+          "publishedAt": "2026-12-30",
+          "publishedPrecision": "date",
+          "genre": "Original sourced political reporting by Barak Ravid",
+          "outlet": {
+            "name": "Axios",
+            "domain": "axios.com",
+            "country": "United States",
+            "ownership": "Axios, part of Cox Enterprises",
+            "ownershipGroup": "axios",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Military pressure as negotiating leverage",
+            "rationale": "Reports a US official's account that renewed strikes are being considered as a means to induce negotiations, without endorsing that rationale."
+          },
+          "summary": "The report describes a national security meeting and an unnamed official's explanation of the potential coercive purpose of renewed operations.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2027-01-01T07:57:07.156Z",
+            "method": "research-tool",
+            "note": "Readable article and byline; URL date and displayed December 30 update corroborated by contemporaneous December 30 reporting of Axios's initial account; exact original clock not established."
+          },
+          "provenance": {
+            "retrievedAt": "2027-01-01T07:57:07.156Z",
+            "contentHash": null,
+            "evidenceNote": "Body and visible publication metadata inspected during this research pass; timestamp records completion of verification, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "ir-b",
+          "role": "contrast_b",
+          "headline": "Araghchi warns US that Iran’s armed forces are ‘locked and loaded’",
+          "url": "https://www.iranintl.com/en/202612310477",
+          "publishedAt": "2026-12-31",
+          "publishedPrecision": "date",
+          "genre": "Original news reporting on Iranian official statements",
+          "outlet": {
+            "name": "Iran International",
+            "domain": "iranintl.com",
+            "country": "United Kingdom",
+            "ownership": "Volant Media UK Ltd; ultimate ownership not independently rechecked",
+            "ownershipGroup": "iran-international",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Iranian warning against coercive escalation",
+            "rationale": "Reports the foreign minister's argument that renewed threats undermine regional diplomatic initiatives, alongside his warning of retaliation."
+          },
+          "summary": "Araghchi warns that a US attack would have regional consequences and characterizes military pressure as a threat to regional diplomacy.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2027-01-01T07:57:07.156Z",
+            "method": "research-tool",
+            "note": "Readable body, December 31 publication time displayed as 14:00 GMT; date precision retained."
+          },
+          "provenance": {
+            "retrievedAt": "2027-01-01T07:57:07.156Z",
+            "contentHash": null,
+            "evidenceNote": "Body and visible publication metadata inspected during this research pass; timestamp records completion of verification, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "US officials were considering renewed major operations against Iran; no final decision was publicly established in the selected reports.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a"
+          ]
+        },
+        {
+          "text": "Iran's foreign minister warned against renewed US attacks and described regional diplomatic efforts.",
+          "sourceIds": [
+            "ir-r",
+            "ir-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: could renewed US strikes induce negotiations, or would military pressure undermine diplomacy and expand conflict? Position A: an unnamed US official quoted by Axios describes possible military action as leverage to bring Iran back to talks, in the context of high-level deliberations. Position B: Iran's foreign minister, reported by Iran International, warns that further threats endanger the region and accuses advocates of escalation of undermining regional diplomatic efforts. These are attributed positions, not newsroom endorsements.",
+          "sourceIds": [
+            "ir-a",
+            "ir-b"
+          ]
+        },
+        {
+          "text": "Evidence: Reuters corroborates the existence of the deliberations and Iranian warnings. Neither the unnamed official's prediction about leverage nor Araghchi's account of motives and expected consequences is independently established; a renewed operation had not been confirmed.",
+          "sourceIds": [
+            "ir-r",
+            "ir-a",
+            "ir-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether the US will authorize renewed military operations.",
+        "Whether regional talks can produce de-escalation.",
+        "Nature and extent of any Iranian response and consequences for navigation and civilian security."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "An unnamed US official portrays further military action as potential leverage for negotiations.",
+          "sourceIds": [
+            "ir-a"
+          ],
+          "reason": "A prediction of diplomatic effects, not evidence that force will succeed."
+        },
+        {
+          "text": "Iran's foreign minister says renewed threats undermine regional diplomacy and warns of retaliation.",
+          "sourceIds": [
+            "ir-b",
+            "ir-r"
+          ],
+          "reason": "The statements are documented; motives, readiness and future outcomes are not independently established."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "An Araghchi post reproduced in contemporaneous Dawn coverage, rather than directly accessible on X, presents renewed US attacks as a threat to the wider region and warns of a response. This is the foreign minister's public position, not verification of military readiness or broader opinion.",
+        "examples": [
+          "https://x.com/araghchi/status/2138633585846366299"
+        ]
+      }
+    },
+    {
+      "id": "ukraine-new-year-truce-2026-12-31",
+      "eventId": "eu-russia-ukraine-war-2022",
+      "title": "Ukraine and Russia trade allegations during New Year ceasefire",
+      "summary": "The second US-mediated holiday pause brought an apparent reduction in large-scale attacks, but Ukrainian officials reported continuing Russian attacks and civilian harm. Russia's Defense Ministry maintained that its forces were respecting the agreement and accused Ukraine of violations.",
+      "whyItMatters": "The effectiveness of temporary pauses affects civilian protection during winter, European security and the prospects for durable negotiations.",
+      "region": "Europe",
+      "tags": [
+        "Ukraine",
+        "Russia",
+        "ceasefire",
+        "civilian protection",
+        "European security",
+        "diplomacy"
+      ],
+      "selectionRationale": "Ongoing international conflict and a test of diplomatic restraint, with directly conflicting attributed claims and independent observations.",
+      "evidenceNote": "Military incident counts cover different reporting times and categories. They are not comparable measures or independent evidence of responsibility. Russia's full-scale invasion remains the established context.",
+      "articles": [
+        {
+          "id": "uk-r",
+          "role": "reference",
+          "headline": "Russia-Ukraine New Year truce appears to hold",
+          "url": "https://www.abs-cbn.com/news/world/2026/12/31/russia-ukraine-new-year-truce-appears-to-hold-2301",
+          "publishedAt": "2026-12-31",
+          "publishedPrecision": "date",
+          "genre": "AFP wire reporting by Florent Vergnes",
+          "outlet": {
+            "name": "AFP via ABS-CBN",
+            "domain": "abs-cbn.com",
+            "country": "France",
+            "ownership": "Agence France-Presse",
+            "ownershipGroup": "afp",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Observed reduction and competing claims",
+            "rationale": "Distinguishes reduced intensity and journalists' observations from conflicting official allegations."
+          },
+          "summary": "AFP reports a quieter period in Kyiv, local reports of civilian harm elsewhere and military allegations of ceasefire violations.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2027-01-01T07:57:07.156Z",
+            "method": "research-tool",
+            "note": "Readable AFP body and credit; host publication December 31 at 23:01 Philippine time (15:01 UTC); original wire clock not separately established."
+          },
+          "provenance": {
+            "retrievedAt": "2027-01-01T07:57:07.156Z",
+            "contentHash": null,
+            "evidenceNote": "Body and visible publication metadata inspected during this research pass; timestamp records completion of verification, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-a",
+          "role": "contrast_a",
+          "headline": "Russia has violated New Year ceasefire nearly 4,000 times – Ukraine's General Staff",
+          "url": "https://www.pravda.com.ua/eng/news/2026/12/31/8070293/",
+          "publishedAt": "2026-12-31",
+          "publishedPrecision": "date",
+          "genre": "Original news reporting by Ivan Diakonov",
+          "outlet": {
+            "name": "Ukrainska Pravda",
+            "domain": "pravda.com.ua",
+            "country": "Ukraine",
+            "ownership": "Ukrainska Pravda; ultimate ownership not independently rechecked",
+            "ownershipGroup": "ukrainska-pravda",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Ukrainian allegations of continued attacks",
+            "rationale": "Reports the Ukrainian General Staff's accumulated violation claims while noting absence of major aerial attacks."
+          },
+          "summary": "Ukraine's military reports 3,940 alleged Russian breaches by its evening reporting point and acknowledges reduced large-scale strikes.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2027-01-01T07:57:07.156Z",
+            "method": "research-tool",
+            "note": "Readable body, byline and December 31 20:37 displayed; exact timezone not stated."
+          },
+          "provenance": {
+            "retrievedAt": "2027-01-01T07:57:07.156Z",
+            "contentHash": null,
+            "evidenceNote": "Body and visible publication metadata inspected during this research pass; timestamp records completion of verification, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "uk-b",
+          "role": "contrast_b",
+          "headline": "Минобороны РФ заявило, что российская армия соблюдает режим прекращения огня",
+          "url": "https://www.interfax.ru/russia/1139945",
+          "publishedAt": "2026-12-31",
+          "publishedPrecision": "date",
+          "genre": "Original Russian-language wire reporting",
+          "outlet": {
+            "name": "Interfax",
+            "domain": "interfax.ru",
+            "country": "Russia",
+            "ownership": "Interfax news agency; ultimate ownership not independently rechecked",
+            "ownershipGroup": "interfax",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Russian military claim of compliance",
+            "rationale": "Reports Russia's Defense Ministry asserting observance of the ceasefire and describing its actions as responses to Ukrainian violations."
+          },
+          "summary": "The ministry claims Russian forces have complied with the pause and says they respond to attacks by Ukraine.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2027-01-01T07:57:07.156Z",
+            "method": "research-tool",
+            "note": "Readable Russian-language body and December 31 12:29 timestamp; timezone not explicit."
+          },
+          "provenance": {
+            "retrievedAt": "2027-01-01T07:57:07.156Z",
+            "contentHash": null,
+            "evidenceNote": "Body and visible publication metadata inspected during this research pass; timestamp records completion of verification, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "A temporary New Year ceasefire was in effect on December 31, following its start late on December 30.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Reports describe reduced large-scale aerial activity during the pause, without establishing an end to all fighting.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: did Russian forces observe the New Year pause, or continue attacks that violated it? Position A: Ukraine's General Staff, reported by Ukrainska Pravda, alleges continued Russian attacks since the start of the pause and cites its accumulated incident count. Position B: Russia's Defense Ministry, reported earlier by Interfax, asserts Russian adherence to the pause and describes actions as responses to Ukrainian attacks. The disagreement concerns claimed compliance, not a comparison of the two totals or reporting times.",
+          "sourceIds": [
+            "uk-a",
+            "uk-b"
+          ]
+        },
+        {
+          "text": "Evidence: AFP observes a reduction in activity in Kyiv and reports local accounts of civilian harm elsewhere. Reduced large-scale strikes do not demonstrate full compliance, and the respective military statements are not independent incident investigations. The claims' exact temporal overlap and individual responsibility cannot be conclusively established.",
+          "sourceIds": [
+            "uk-r",
+            "uk-a",
+            "uk-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Independent attribution and precise timing of alleged violations.",
+        "Civilian casualties and damage beyond the reported assessments.",
+        "Compliance throughout the agreed pause and prospects for its extension."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Ukraine's General Staff alleges 3,940 Russian breaches by its evening reporting point.",
+          "sourceIds": [
+            "uk-a"
+          ],
+          "reason": "Military accounting was not independently audited."
+        },
+        {
+          "text": "Russia's Defense Ministry asserts compliance and blames Ukraine for violations.",
+          "sourceIds": [
+            "uk-b",
+            "uk-r"
+          ],
+          "reason": "The official account does not independently establish compliance or responsibility for individual incidents."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A Ukrainian General Staff post reproduced in contemporaneous Ukrainska Pravda coverage, rather than directly accessible on X, emphasizes alleged Russian violations while acknowledging reduced large-scale aerial attacks. The observation describes an official account's framing, not independent verification or wider public sentiment.",
+        "examples": [
+          "https://x.com/GeneralStaffUA/status/2138704709774966890"
+        ]
+      }
+    },
+    {
+      "id": "taiwan-xi-new-year-address-2026-12-31",
+      "eventId": "gl-nvidia-leadership-export-controls-2026",
+      "title": "Xi renews Taiwan reunification appeal as Taipei rejects subordination",
+      "summary": "Chinese President Xi Jinping used his New Year address to call for broader Taiwanese participation in Beijing's reunification project and peaceful cross-strait development. Taiwan's leaders had rejected President Trump's recent characterization of Taiwan as part of China and emphasized continued self-government.",
+      "whyItMatters": "The dispute affects US-China relations, Asian security and global semiconductor supply chains. Competing sovereignty positions carry consequences for regional deterrence and diplomacy.",
+      "region": "Asia-Pacific",
+      "tags": [
+        "Taiwan",
+        "China",
+        "United States",
+        "sovereignty",
+        "semiconductors",
+        "diplomacy"
+      ],
+      "selectionRationale": "Internationally consequential dispute with a fresh presidential address and directly contrasting official positions, linked to the earlier US-Taiwan diplomatic controversy.",
+      "evidenceNote": "The People's Republic of China claims sovereignty over Taiwan, which is self-governed. Statements by officials do not independently adjudicate sovereignty or establish a change in US policy.",
+      "articles": [
+        {
+          "id": "tw-r",
+          "role": "reference",
+          "headline": "Xi calls on more people in Taiwan to join the 'reunification' cause in New Year message",
+          "url": "https://www.audacy.com/wccoradio/news/world/china-xi-new-year-address-acba983f8ed38049053ad720c378c5ed",
+          "publishedAt": "2026-12-31",
+          "publishedPrecision": "date",
+          "genre": "Associated Press wire reporting",
+          "outlet": {
+            "name": "Associated Press via Audacy",
+            "domain": "audacy.com",
+            "country": "United States",
+            "ownership": "Associated Press cooperative",
+            "ownershipGroup": "ap",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Xi address and cross-strait context",
+            "rationale": "Reports the address in the context of the sovereignty dispute and US-Taiwan relations."
+          },
+          "summary": "AP reports Xi's appeal for participation in reunification and contextualizes it with Taipei's response to recent US remarks.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2027-01-01T07:57:07.156Z",
+            "method": "research-tool",
+            "note": "Readable body and AP attribution; December 31 host timestamp 08:04 ET (13:04 UTC); initial wire clock not separately established."
+          },
+          "provenance": {
+            "retrievedAt": "2027-01-01T07:57:07.156Z",
+            "contentHash": null,
+            "evidenceNote": "Body and visible publication metadata inspected during this research pass; timestamp records completion of verification, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "tw-a",
+          "role": "contrast_a",
+          "headline": "China's Xi says he hopes Taiwan will promote peaceful cross-strait relations, 'reunification' with mainland",
+          "url": "https://www.aa.com.tr/en/asia-pacific/chinas-xi-says-he-hopes-taiwan-will-promote-peaceful-cross-strait-relations-reunification-with-mainland/4176979",
+          "publishedAt": "2026-12-31",
+          "publishedPrecision": "date",
+          "genre": "Original news reporting by Waleed Tariq and Saadet Gokce",
+          "outlet": {
+            "name": "Anadolu",
+            "domain": "aa.com.tr",
+            "country": "Türkiye",
+            "ownership": "Anadolu Agency",
+            "ownershipGroup": "anadolu",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Beijing's reunification appeal",
+            "rationale": "Reports Xi's emphasis on common ties, peaceful development and participation in reunification; also notes Taiwan's position."
+          },
+          "summary": "The report describes Xi's New Year appeal for closer cross-strait ties and reunification with the mainland.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2027-01-01T07:57:07.156Z",
+            "method": "research-tool",
+            "note": "Readable article and byline; December 31 publication and same-day update shown."
+          },
+          "provenance": {
+            "retrievedAt": "2027-01-01T07:57:07.156Z",
+            "contentHash": null,
+            "evidenceNote": "Body and visible publication metadata inspected during this research pass; timestamp records completion of verification, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        },
+        {
+          "id": "tw-b",
+          "role": "contrast_b",
+          "headline": "'Taiwan is Taiwan,' Lai, Cho reiterate after Trump says it is part of China",
+          "url": "https://focustaiwan.tw/politics/202612290005",
+          "publishedAt": "2026-12-29",
+          "publishedPrecision": "date",
+          "genre": "Original Central News Agency reporting",
+          "outlet": {
+            "name": "Central News Agency via Focus Taiwan",
+            "domain": "focustaiwan.tw",
+            "country": "Taiwan",
+            "ownership": "Central News Agency",
+            "ownershipGroup": "cna-taiwan",
+            "ownershipSource": null
+          },
+          "lens": {
+            "label": "Taipei's self-government and status quo",
+            "rationale": "Reports President Lai and Premier Cho's rejection of subordination and emphasis on preserving the status quo."
+          },
+          "summary": "Taiwan's leaders reject Trump's characterization and defend Taiwan's self-governance, including its place in international technology supply chains.",
+          "access": {
+            "status": "readable",
+            "checkedAt": "2027-01-01T07:57:07.156Z",
+            "method": "research-tool",
+            "note": "Readable body and December 29 12:51 timestamp; within permitted 72-hour window, original timezone not explicit."
+          },
+          "provenance": {
+            "retrievedAt": "2027-01-01T07:57:07.156Z",
+            "contentHash": null,
+            "evidenceNote": "Body and visible publication metadata inspected during this research pass; timestamp records completion of verification, not a preserved cutoff-time capture."
+          },
+          "archivedUrl": null
+        }
+      ],
+      "commonFacts": [
+        {
+          "text": "Xi used his December 31 New Year address to call for participation in reunification and peaceful cross-strait relations.",
+          "sourceIds": [
+            "tw-r",
+            "tw-a"
+          ]
+        },
+        {
+          "text": "Taiwan's leaders rejected recent US remarks characterizing Taiwan as part of China.",
+          "sourceIds": [
+            "tw-r",
+            "tw-a",
+            "tw-b"
+          ]
+        }
+      ],
+      "framingDifferences": [
+        {
+          "text": "Disputed question: should Taiwan join Beijing's reunification project or preserve its separately governed status quo? Position A: Xi, reported by Anadolu, invokes shared ties and peaceful cross-strait development in advocating reunification. Position B: Lai and Cho, reported by Central News Agency, reject subordination, citing Taiwan's self-government and its international role. The positions concern the same sovereignty question; they are attributed political arguments, not newsroom endorsements.",
+          "sourceIds": [
+            "tw-a",
+            "tw-b"
+          ]
+        },
+        {
+          "text": "Evidence: AP corroborates the address and the dispute surrounding recent US remarks. Taiwan's practical self-government is distinct from contested legal sovereignty. Neither Xi's address nor the recent US remarks independently establishes a formal US policy change, an agreed timetable or a change in the island's governance.",
+          "sourceIds": [
+            "tw-r",
+            "tw-a",
+            "tw-b"
+          ]
+        }
+      ],
+      "uncertainties": [
+        "Whether Washington clarifies or changes formal policy.",
+        "Whether Beijing's appeal is followed by military or diplomatic pressure.",
+        "Prospects for cross-strait dialogue and effects on technology trade."
+      ],
+      "unverifiedClaims": [
+        {
+          "text": "Xi presents reunification as a desirable common project for people on both sides of the strait.",
+          "sourceIds": [
+            "tw-a",
+            "tw-r"
+          ],
+          "reason": "The speech documents his position, not consent among Taiwan's population."
+        },
+        {
+          "text": "Taiwan's leaders reject the characterization of Taiwan as subordinate to China.",
+          "sourceIds": [
+            "tw-b",
+            "tw-r"
+          ],
+          "reason": "The statements document their position; selected reporting does not adjudicate the disputed legal status."
+        }
+      ],
+      "xDiscourse": {
+        "summary": "A Clash Report post reproduced in contemporaneous ZeroHedge coverage, rather than directly accessible on X, foregrounds Xi's appeal for peaceful cross-strait ties and reunification by sharing a speech extract. This reflects the selected account's framing, not a measure of support for reunification or broader platform sentiment.",
+        "examples": [
+          "https://x.com/clashreport/status/2138607477633822775"
+        ]
+      }
+    }
+  ],
+  "revision": {
+    "number": 1,
+    "at": "2027-01-01T07:57:07.156Z",
+    "author": "ChatGPT",
+    "reason": "Initial daily edition."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewer": "ChatGPT",
+    "note": "Source verification completed 2027-01-01T07:57:07.156Z. Nine readable article bodies and visible metadata inspected without payment or login, with distinct originating newsrooms in each trio. Date-only precision where original publication clocks were not established; syndication host timestamps not assumed to be original wire transmission. Axios December 30 original publication supported by the dated URL and contemporaneous Alghad reporting of the initial Axios account; updated same-day version inspected. Later January 1 Reuters version excluded in favor of pre-cutoff Al-Monitor syndication; later-updated Ukraine Reuters and AFP direct version excluded, readable AFP ABS-CBN syndication retained. Ownership groups identify distinct originating newsrooms; ultimate ownership of some outlets not independently rechecked. Prior event IDs reused, including Taiwan diplomatic controversy under existing semiconductor-related ID. No immutable captures or fingerprints claimed; present retrieval may differ from cutoff-time text. X observations completed 2027-01-01T07:57:07.156Z, not immutable captures. Historical volume data unavailable for all three; xAttention omitted without inferring low attention. Iran: native X search for Iran/Araghchi/Trump unavailable; wider web searches Araghchi, US strikes, Iran war and regional talks. Dawn discrete December 31 7:12 pm live entry https://www.dawn.com/live/iran-israel-war/v reproduced and linked https://x.com/araghchi/status/2138633585846366299 (Snowflake 13:49:15.413Z, 14:49 Paris); direct status inaccessible. Live page has later entries; only dated pre-cutoff entry used. Indian Economic Observer reproduction https://www.indianeconomicobserver.com/news/iran-fm-araghchi-warns-us-of-prompt-decisive-response-to-any-aggression20270101030756/ excluded for unresolved December 31/January 1 chronology. Ukraine: wider web searches GeneralStaffUA, New Year truce, 3940 violations and Ukrainian military. Ukrainska Pravda https://www.pravda.com.ua/eng/news/2026/12/31/8070293/ reproduced and linked https://x.com/GeneralStaffUA/status/2138704709774966890 (18:31:52.679Z, 19:31 Paris), published December 31 20:37 with no visible later update; direct post inaccessible. Other reporting cited Telegram/Facebook rather than eligible X posts. Taiwan: native X searches Xi/Taiwan/reunification unavailable; wider web searches Xi Jinping New Year speech, Taiwan/Lai and Clash Report. ZeroHedge https://www.zerohedge.com/geopolitical/xi-rings-new-year-taiwan-reunification-talk-chip-bill-donroe-doctrine-push-world displayed December 31 11:40 am publication and reproduced/linked https://x.com/clashreport/status/2138607477633822775 (12:05:30.730Z, 13:05 Paris); direct post inaccessible. Display timezone not explicit, both US local and UTC interpretations pre-cutoff and post creation timestamp constrains chronology. January 1 Lai coverage excluded as post-cutoff. Current reproductions not immutable and subsequent edits cannot be excluded."
+  }
+}
